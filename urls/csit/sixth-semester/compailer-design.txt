@@ -1,0 +1,40 @@
+## Unit 1 - Introduction To Compilers
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/compiler-analysis-synthesis-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/compiler-vs-interpreter-execution-paths.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/expression-through-compiler-phases.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/front-end-and-back-end.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/macro-expansion-before-compilation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/shared-compiler-support-tables.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u1-introduction-to-compilers/single-pass-compiler-flow.webp
+
+## Unit 2 - Lexical Analysis And Syntax Analysis
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/annotated-arithmetic-expression-tree.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/canonical-lr-zero-item-sets.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/direct-dfa-state-construction.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/first-follow-propagation-rules.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/infix-to-postfix-actions.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/inherited-synthesized-attribute-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/predictive-ll-one-table.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/recursive-descent-call-trace.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/shift-reduce-conflict-choices.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u2-lexical-analysis-and-syntax-analysis/token-recognition-state-trace.webp
+
+## Unit 3 - Runtime Environment
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/hash-based-symbol-table.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/nested-scope-symbol-lookup.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/procedure-activation-record-anatomy.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/recursive-procedure-activation-tree.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/runtime-memory-segment-layout.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u3-runtime-environment/symbol-table-operation-sequence.webp
+
+## Unit 4 - Intermediate Code Generation
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/arithmetic-expression-into-tac.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/backpatching-jump-target-resolution.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/basic-blocks-and-flow-edges.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/boolean-short-circuit-translation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/common-subexpression-elimination-example.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/dynamic-programming-code-selection.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/for-loop-three-address-translation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/loop-invariant-code-motion.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/quadruple-triple-field-mapping.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/compailer-design/u4-intermediate-code-generation/syntax-tree-versus-dag.webp

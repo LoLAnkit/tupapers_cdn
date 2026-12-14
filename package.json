@@ -11,6 +11,7 @@
   },
   "scripts": {
     "build": "tsx src/index.ts build",
+    "urls": "tsx src/index.ts urls",
     "upload": "tsx src/index.ts upload",
     "sync": "tsx src/index.ts sync",
     "migrate:hashed-source": "tsx scripts/migrate-hashed-source.ts",

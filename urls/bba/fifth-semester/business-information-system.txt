@@ -1,0 +1,66 @@
+## Unit 1 - Introduction To Information Systems
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/computer-based-system-components.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/decision-support-analysis-flow.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/information-system-feedback-cycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/information-systems-social-services.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/organization-workflow-before-after.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/organizational-information-system-levels.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u1-introduction-to-information-systems/reservation-system-booking-flow.webp
+
+## Unit 2 - Organizational Strategy Competitive Advantage And Information Systems
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/business-pressures-response-map.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/business-process-improvement-cycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/business-process-management-lifecycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/business-process-reengineering-redesign.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/cross-department-business-process.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u2-organizational-strategy-competitive-advantage-and-information-systems/strategic-information-system-advantage.webp
+
+## Unit 3 - Data And Knowledge Management
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/big-data-processing-pipeline.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/centralized-database-sharing-model.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/data-lifecycle-quality-checks.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/data-warehouse-etl-pipeline.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/departmental-data-mart-views.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/knowledge-management-sharing-cycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u3-data-and-knowledge-management/tacit-explicit-knowledge-exchange.webp
+
+## Unit 4 - Wireless Mobile Computing And Mobile Commerce
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/iot-sensor-to-action-loop.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/mobile-commerce-checkout-flow.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/mobile-computing-service-layers.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/smart-irrigation-iot-example.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/wireless-lan-connectivity-path.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/wireless-network-scope-types.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u4-wireless-mobile-computing-and-mobile-commerce/wireless-signal-transmission-paths.webp
+
+## Unit 5 - Social Computing
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/social-computing-business-interactions.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/social-crm-response-process.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/social-marketing-engagement-loop.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/social-recruiting-hiring-funnel.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/social-shopping-influence-journey.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u5-social-computing/web-one-versus-web-two.webp
+
+## Unit 6 - Information Systems Within Organizations
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u6-information-systems-within-organizations/erp-order-to-cash-integration.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u6-information-systems-within-organizations/erp-shared-database-architecture.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u6-information-systems-within-organizations/functional-department-information-flows.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u6-information-systems-within-organizations/legacy-silos-versus-erp.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u6-information-systems-within-organizations/transaction-processing-validation-flow.webp
+
+## Unit 7 - Customer Relationship Management And Supply Chain Management
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/analytical-collaborative-crm-connections.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/customer-relationship-management-lifecycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/inventory-replenishment-information-loop.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/operational-crm-customer-touchpoints.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/supply-chain-goods-information-flows.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/supply-chain-planning-execution.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u7-customer-relationship-management-and-supply-chain-management/supply-chain-shipment-visibility.webp
+
+## Unit 8 - Business Analytics
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/business-analytics-process-workflow.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/business-chart-selection-guide.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/descriptive-analytics-kpi-dashboard.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/managerial-decision-making-stages.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/predictive-sales-forecast-pattern.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/business-information-system/u8-business-analytics/prescriptive-analytics-choice-engine.webp

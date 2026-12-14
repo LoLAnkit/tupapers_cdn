@@ -1,0 +1,44 @@
+## Unit 1 - Digital Design Fundamentals And Number System
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/analog-and-digital-signals.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/bcd-ascii-excess3-gray-code-overview.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/binary-arithmetic-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/ieee-754-double-precision-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/number-system-conversion-map.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/ones-twos-complement-process.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u1-digital-design-fundamentals-and-number-system/place-value-representation.webp
+
+## Unit 2 - Boolean Algebra And Its Simplification
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/basic-and-derived-logic-gates.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/boolean-expression-to-logic-circuit.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/canonical-sop-pos-structure.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/de-morgans-theorems-visually.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/karnaugh-map-grouping.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/nand-nor-universal-gates.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u2-boolean-algebra-and-its-simplification/quine-mccluskey-tabulation-flow.webp
+
+## Unit 3 - Combinational Logic Design
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/4-bit-parallel-adder.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/encoder-and-decoder-structures.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/full-adder-using-two-half-adders.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/half-adder-and-full-adder-circuits.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/magnitude-comparator.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/multiplexer-and-demultiplexer-data-paths.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u3-combinational-logic-design/programmable-logic-rom-pal-pla.webp
+
+## Unit 4 - Sequential Logic Design
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/d-flip-flop-operation.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/jk-flip-flop-race-around-condition.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/master-slave-jk-flip-flop.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/sr-latch-and-clocked-sr-flip-flop.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/state-diagram-and-state-table-relationship.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/state-reduction-process.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u4-sequential-logic-design/synchronous-sequential-circuit-design-flow.webp
+
+## Unit 5 - Counters And Registers
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/asynchronous-ripple-counter.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/bidirectional-shift-register.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/counter-state-sequence.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/parallel-load-shift-register.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/ring-counter.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/shift-register-types.webp
+https://cdn.tupapers.com/course/bca/first-semester/digital-logics/u5-counters-and-registers/synchronous-counter.webp

@@ -1,0 +1,47 @@
+## Unit 1 - Logic Relations Functions And Graphs
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/bijective-function-mapping.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/contrapositive-and-negation.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/domain-and-range-from-graph.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/inverse-function-reflection.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/modulus-on-complex-plane.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u1-logic-relations-functions-and-graphs/quadratic-inequality-intervals.webp
+
+## Unit 2 - Sequence And Series
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/arithmetic-and-geometric-patterns.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/arithmetico-geometric-series.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/comparing-three-means.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/harmonic-and-arithmetic-terms.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/infinite-geometric-sum.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u2-sequence-and-series/sum-of-first-integers.webp
+
+## Unit 3 - Matrices And Determinants
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/compatible-matrix-multiplication.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/determinant-as-signed-area.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/directions-preserved-by-matrix.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/matrix-maps-basis-vectors.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/rank-and-independent-rows.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u3-matrices-and-determinants/rows-become-columns.webp
+
+## Unit 4 - Analytical Geometry
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/conics-by-eccentricity.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/ellipse-axes-and-foci.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/focus-and-directrix-distance.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/hyperbola-foci-and-asymptotes.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/parabola-focus-and-directrix.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u4-analytical-geometry/polar-to-cartesian-point.webp
+
+## Unit 5 - Vector And Vector Space
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/cross-product-and-area.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/dependence-and-independent-directions.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/dot-product-and-angle.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/magnitude-and-unit-direction.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/scalar-triple-product-volume.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u5-vector-and-vector-space/vector-addition-parallelogram.webp
+
+## Unit 6 - Permutations And Combinations
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/circular-arrangements-by-rotation.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/committee-cases-by-girls.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/from-orders-to-selections.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/permutation-slots-and-choices.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/repeated-letters-and-blocks.webp
+https://cdn.tupapers.com/course/bca/first-semester/math-i/u6-permutations-and-combinations/three-digit-number-choices.webp

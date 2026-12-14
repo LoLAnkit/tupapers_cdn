@@ -1,0 +1,12 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/cryptography.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/design-and-analysis-of-algorithms.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/image-processing.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/knowledge-management.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/microprocessor-based-design.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/multimedia-computing.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/simulation-and-modeling.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/society-and-ethics-in-information-technology.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/system-analysis-and-design.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/web-technology.pdf
+https://cdn.tupapers.com/syllabus/csit/fifth-semester/wireless-networking.pdf

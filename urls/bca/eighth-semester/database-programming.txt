@@ -1,0 +1,53 @@
+## Unit 1 - Introduction Of Rdbms
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/cross-join-cartesian-product.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/nested-subquery-execution.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/oracle-database-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/oracle-sql-execution-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/parent-child-key-integrity.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/runtime-value-substitution.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/sql-join-row-matching.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u1-introduction-of-rdbms/sql-plus-buffer-workflow.webp
+
+## Unit 2 - Pl Sql
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/conditional-branching-paths.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/nested-loop-control-transfer.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/pl-sql-block-sections.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/pl-sql-collection-structures.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/pl-sql-engine-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/pl-sql-loop-execution.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u2-pl-sql/transaction-savepoint-and-rollback.webp
+
+## Unit 3 - Pl Sql Exception
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u3-pl-sql-exception/application-error-reporting.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u3-pl-sql-exception/exception-scope-and-visibility.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u3-pl-sql-exception/nested-exception-propagation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u3-pl-sql-exception/oracle-error-name-mapping.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u3-pl-sql-exception/user-defined-exception-flow.webp
+
+## Unit 4 - Database Cursors
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u4-database-cursors/cursor-for-loop-automation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u4-database-cursors/explicit-cursor-lifecycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u4-database-cursors/implicit-and-explicit-cursors.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u4-database-cursors/nested-cursor-iteration.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u4-database-cursors/parameterized-cursor-result-sets.webp
+
+## Unit 5 - Database Triggers
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u5-database-triggers/instead-of-view-trigger.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u5-database-triggers/old-and-new-values.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u5-database-triggers/row-and-statement-firing.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u5-database-triggers/trigger-execution-timing.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u5-database-triggers/trigger-validation-and-audit.webp
+
+## Unit 6 - Record And Procedures
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u6-record-and-procedures/anonymous-and-named-blocks.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u6-record-and-procedures/nested-record-field-access.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u6-record-and-procedures/pl-sql-record-fields.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u6-record-and-procedures/procedure-parameter-data-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u6-record-and-procedures/stored-procedure-call-flow.webp
+
+## Unit 7 - Functions And Package
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u7-functions-and-package/function-and-procedure-calls.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u7-functions-and-package/package-extension-and-overloading.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u7-functions-and-package/package-session-initialization.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u7-functions-and-package/package-specification-and-body.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/database-programming/u7-functions-and-package/stored-function-return-flow.webp

@@ -1,0 +1,51 @@
+## Unit 1 - Foundations For Systems Development 10 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/agile-increment-delivery.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/analysis-design-code-test.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/pert-critical-path.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/project-management-phase-handoffs.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/prototype-feedback-loop.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/risk-driven-spiral-cycles.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/shared-case-repository.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u1-foundations-for-systems-development-10-hrs/waterfall-phases-and-deliverables.webp
+
+## Unit 2 - Planning 5 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u2-planning-5-hrs/baseline-project-plan-review.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u2-planning-5-hrs/discounted-payback-crossing.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u2-planning-5-hrs/initiation-to-baseline-plan.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u2-planning-5-hrs/screening-and-selecting-projects.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u2-planning-5-hrs/strategy-to-systems-projects.webp
+
+## Unit 3 - Analysis 13 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/balanced-context-and-level-zero.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/cardinality-in-course-enrollment.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/comparing-requirements-evidence.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/decision-table-rule-reduction.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/from-evidence-to-entities.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/joint-application-design-workshop.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/radical-process-redesign.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u3-analysis-13-hrs/tracing-decision-tree-branches.webp
+
+## Unit 4 - Design 7 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/dependencies-through-third-normal-form.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/dialogue-paths-for-booking.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/er-relationships-into-relations.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/from-form-to-report.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/inline-validation-and-recovery.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/interaction-paths-for-search.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/physical-table-and-index.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u4-design-7-hrs/tracing-a-usability-test.webp
+
+## Unit 5 - Implementation And Maintenance 4 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/black-box-and-white-box-testing.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/four-installation-cutover-strategies.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/maintenance-change-request-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/support-handoff-after-launch.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/testing-across-system-boundaries.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u5-implementation-and-maintenance-4-hrs/tracking-maintenance-effectiveness.webp
+
+## Unit 6 - Introduction To Object Oriented Development 6 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u6-introduction-to-object-oriented-development-6-hrs/classes-and-multiplicity.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u6-introduction-to-object-oriented-development-6-hrs/object-state-and-behavior.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u6-introduction-to-object-oriented-development-6-hrs/ordering-messages-over-time.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u6-introduction-to-object-oriented-development-6-hrs/tracing-object-oriented-design-decisions.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/system-analysis-and-design/u6-introduction-to-object-oriented-development-6-hrs/uml-structure-and-behavior.webp

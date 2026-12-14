@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/fourth-semester/artificial-intelligence.pdf
+https://cdn.tupapers.com/syllabus/csit/fourth-semester/computer-networks.pdf
+https://cdn.tupapers.com/syllabus/csit/fourth-semester/database-management-system.pdf
+https://cdn.tupapers.com/syllabus/csit/fourth-semester/operating-systems.pdf
+https://cdn.tupapers.com/syllabus/csit/fourth-semester/theory-of-compution.pdf

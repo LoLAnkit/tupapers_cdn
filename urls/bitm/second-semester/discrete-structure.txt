@@ -1,0 +1,34 @@
+## Unit 2 - Set Theory And Functions
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u2-set-theory-and-functions/floor-and-ceiling-graphs.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u2-set-theory-and-functions/one-to-one-onto-bijection-mappings.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u2-set-theory-and-functions/venn-diagram-of-set-operations.webp
+
+## Unit 4 - Mathematical Induction And Recursion
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u4-mathematical-induction-and-recursion/induction-structure.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u4-mathematical-induction-and-recursion/recursive-call-chain-power-a-n.webp
+
+## Unit 5 - Basics Of Counting
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u5-basics-of-counting/inclusion-exclusion-regions.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u5-basics-of-counting/pigeonhole-principle.webp
+
+## Unit 6 - Discrete Probability
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u6-discrete-probability/conditional-probability-tree.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u6-discrete-probability/union-and-complement-of-events.webp
+
+## Unit 8 - Relations
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u8-relations/digraph-and-matrix-of-a-relation.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u8-relations/hasse-diagram-of-divisibility.webp
+
+## Unit 9 - Graph Theory
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/euler-circuit-versus-hamilton-cycle.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/isomorphic-graphs.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/planar-embedding.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/proper-graph-coloring.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/three-representations-of-one-graph.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u9-graph-theory/types-of-graphs.webp
+
+## Unit 10 - Trees
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u10-trees/binary-search-tree-from-6-5-8-10-2-100.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u10-trees/prefix-code-tree.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u10-trees/spanning-tree-of-a-graph.webp
+https://cdn.tupapers.com/course/bitm/second-semester/discrete-structure/u10-trees/tree-terminology.webp

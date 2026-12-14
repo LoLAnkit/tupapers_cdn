@@ -1,0 +1,66 @@
+## Unit 1 - Introduction To Data Structures Algorithms
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/adt-and-implementation-layers.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/algorithm-execution-flow.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/asymptotic-bound-curves.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/asymptotic-growth-rates.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/dynamic-memory-lifecycle.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/input-dependent-running-time.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u1-introduction-to-data-structures-algorithms/memory-reallocation-process.webp
+
+## Unit 2 - Stack
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u2-stack/infix-to-postfix-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u2-stack/infix-to-prefix-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u2-stack/prefix-evaluation-stack.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u2-stack/stack-push-and-pop.webp
+
+## Unit 3 - Queue
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u3-queue/circular-queue-wraparound.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u3-queue/linear-queue-false-overflow.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u3-queue/priority-queue-service-order.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u3-queue/queue-boundary-conditions.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u3-queue/queue-enqueue-and-dequeue.webp
+
+## Unit 4 - Recursion
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u4-recursion/euclidean-gcd-recursion.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u4-recursion/fibonacci-recursion-tree.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u4-recursion/recursive-call-stack-unwinding.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u4-recursion/tail-and-non-tail-recursion.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u4-recursion/tower-of-hanoi-moves.webp
+
+## Unit 5 - Lists
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/array-versus-linked-storage.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/circular-list-boundary-updates.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/doubly-linked-list-updates.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/linked-list-node-creation.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/linked-list-node-structures.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/queue-using-linked-nodes.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/singly-linked-list-updates.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u5-lists/stack-using-linked-nodes.webp
+
+## Unit 6 - Sorting
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/bubble-sort-passes.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/heap-sort-tree-updates.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/insertion-sort-shifts.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/merge-sort-split-merge.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/quick-sort-partition-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/selection-sort-passes.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/shell-sort-gap-passes.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u6-sorting/sorting-complexity-growth.webp
+
+## Unit 7 - Searching And Hashing
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/double-hashing-probe-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/linear-probing-collision-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/quadratic-probing-collision-trace.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/search-complexity-growth.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/separate-chaining-hash-table.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u7-searching-and-hashing/sequential-versus-binary-search.webp
+
+## Unit 8 - Trees And Graphs
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/binary-tree-traversal-orders.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/breadth-and-depth-traversal.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/bst-insertion-and-deletion.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/dijkstra-distance-relaxation.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/four-avl-rotation-cases.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/graph-representation-methods.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/prim-and-kruskal-trees.webp
+https://cdn.tupapers.com/course/csit/third-semester/dsa/u8-trees-and-graphs/tree-height-depth-level.webp

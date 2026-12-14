@@ -1,0 +1,57 @@
+## Unit 1 - Introduction To C Programming Language And Basics
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/c-data-type-hierarchy.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/c-token-map.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/compilation-and-execution-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/implicit-vs-explicit-type-conversion.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/operator-precedence-and-associativity.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/structure-of-a-c-program.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u1-introduction-to-c-programming-language-and-basics/variable-scope-and-lifetime.webp
+
+## Unit 2 - Input Output And Control Structures
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/decision-control-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/do-while-loop-flowchart.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/for-loop-execution-cycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/jump-statements-in-loops.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/nested-loop-pattern-grid.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/switch-statement-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u2-input-output-and-control-structures/while-loop-flowchart.webp
+
+## Unit 3 - Functions Arrays And String
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/array-of-strings-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/c-string-and-null-terminator.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/call-by-value-vs-reference.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/function-call-lifecycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/one-dimensional-array-memory-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/passing-arrays-to-functions.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/recursion-call-stack.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u3-functions-arrays-and-string/two-dimensional-array-layout.webp
+
+## Unit 4 - Structures Unions And Enumerations
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/array-of-structures.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/enum-and-typedef-relationship.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/nested-structure-relationship.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/passing-structure-to-function.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/structure-memory-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u4-structures-unions-and-enumerations/structure-vs-union-memory.webp
+
+## Unit 5 - Pointers And Memory Management
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/dangling-pointer.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/dynamic-memory-lifecycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/memory-leak.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/pointer-address-and-dereference.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/pointer-arithmetic-on-arrays.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/pointer-to-function.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/pointer-to-structure.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u5-pointers-and-memory-management/pointer-with-strings.webp
+
+## Unit 6 - File Handling Command Line Arguments And Graphics
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/colors-and-fill-styles.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/command-line-arguments.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/file-handling-lifecycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/file-pointer-and-io-functions.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/graphics-coordinate-system.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/graphics-drawing-primitives.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/random-file-access.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/simple-animation-cycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/text-in-graphics-mode.webp
+https://cdn.tupapers.com/course/bca/first-semester/c-programming/u6-file-handling-command-line-arguments-and-graphics/text-vs-binary-file-representation.webp

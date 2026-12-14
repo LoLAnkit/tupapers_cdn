@@ -1,0 +1,49 @@
+## Unit 1 - Introduction To Operations Research
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u1-introduction-to-operations-research/decision-problems-and-models.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u1-introduction-to-operations-research/factory-resource-allocation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u1-introduction-to-operations-research/manager-and-or-specialist.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u1-introduction-to-operations-research/or-model-solving-process.webp
+
+## Unit 2 - Linear Programming Problem
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/feasible-region-and-optimum.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/primal-dual-matrix-mapping.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/shadow-price-resource-change.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/simplex-optimality-decision-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/simplex-pivot-and-update.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u2-linear-programming-problem/special-linear-programming-outcomes.webp
+
+## Unit 3 - Transportation And Assignment Problem
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/hungarian-zero-assignment-steps.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/modi-closed-adjustment-loop.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/north-west-corner-allocation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/transportation-supply-demand-network.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/transshipment-through-intermediate-nodes.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u3-transportation-and-assignment-problem/vogel-penalty-allocation-steps.webp
+
+## Unit 4 - Queuing Theory
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u4-queuing-theory/customer-queuing-process.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u4-queuing-theory/kendall-notation-decoded.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u4-queuing-theory/queue-channels-and-phases.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u4-queuing-theory/single-server-birth-death.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u4-queuing-theory/waiting-time-and-utilization.webp
+
+## Unit 5 - Inventory Control
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u5-inventory-control/abc-inventory-value-distribution.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u5-inventory-control/continuous-periodic-inventory-review.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u5-inventory-control/deterministic-inventory-replenishment-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u5-inventory-control/eoq-cost-curve-intersection.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u5-inventory-control/quantity-discount-cost-breaks.webp
+
+## Unit 6 - Replacement Theory
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u6-replacement-theory/cumulative-and-monthly-failures.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u6-replacement-theory/defender-challenger-cost-comparison.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u6-replacement-theory/equipment-economic-replacement-age.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u6-replacement-theory/individual-versus-group-replacement.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u6-replacement-theory/replacement-failure-cohort-flow.webp
+
+## Unit 7 - Game Theory
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u7-game-theory/dominance-matrix-reduction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u7-game-theory/graphical-game-upper-envelope.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u7-game-theory/maximin-minimax-saddle-point.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u7-game-theory/mixed-strategy-indifference-point.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/operational-research/u7-game-theory/zero-sum-payoff-relationship.webp

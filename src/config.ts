@@ -8,8 +8,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 /** Project root (the folder containing src/, source/, dist/). */
 export const ROOT = path.resolve(__dirname, "..");
 
-/** Raw input images live here, mirroring the bucket taxonomy. */
+/** Source images and PDFs live here, mirroring the bucket taxonomy. */
 export const SOURCE_DIR = path.join(ROOT, "source");
+export const SYLLABUS_SOURCE_DIR = path.join(SOURCE_DIR, "syllabus");
 
 /** Build outputs are written here before upload. */
 export const DIST_DIR = path.join(ROOT, "dist");
@@ -20,26 +21,13 @@ export const SHARP_BUILD_CACHE_PATH = path.join(ROOT, ".sharp-build-cache.json")
 /** Default watermark applied to raster output during build. */
 export const DEFAULT_WATERMARK_PATH = path.join(ROOT, "watermark.webp");
 
-/**
- * Sharded manifest files live here.
- * manifests/
- *   index.json
- *   course.bca.first-semester.json
- *   course.csit.third-semester.json
- *   ...
- */
-export const MANIFEST_DIR = path.join(ROOT, "manifests");
-
-/** Legacy flat manifest — kept during migration, written alongside shards. */
-export const MANIFEST_PATH = path.join(ROOT, "manifest.json");
-
 /** Immutable cache header for content-addressed assets. */
 export const CACHE_CONTROL = "public, max-age=31536000, immutable";
 
 /** Short cache for normal (non-hashed) asset URLs, which can be replaced. */
 export const MUTABLE_ASSET_CACHE_CONTROL = "public, max-age=300, must-revalidate";
 
-/** manifest.json changes over time, so it must NOT be cached forever. */
+/** Folder manifests use a short revalidating cache. */
 export const MANIFEST_CACHE_CONTROL = "public, max-age=60, must-revalidate";
 
 function required(name: string): string {

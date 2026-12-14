@@ -1,0 +1,60 @@
+## Unit 1 - Introduction And Classical Ciphers 7 Hr
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/block-and-stream-processing.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/caesar-alphabet-shift.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/hill-cipher-block-mapping.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/one-time-pad-reversal.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/playfair-digraph-rules.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/rail-fence-writing-order.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/secure-communication-model.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u1-introduction-and-classical-ciphers-7-hr/vigenere-key-alignment.webp
+
+## Unit 2 - Symmetric Ciphers 10 Hr
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/aes-round-key-expansion.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/aes-state-transformations.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/block-cipher-mode-dependencies.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/double-and-triple-des.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/feistel-and-spn-rounds.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/finite-field-polynomial-division.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u2-symmetric-ciphers-10-hr/idea-round-data-paths.webp
+
+## Unit 3 - Asymmetric Ciphers 8 Hr
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/diffie-hellman-shared-secret.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/discrete-exponentiation-and-logarithms.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/elgamal-ciphertext-components.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/extended-euclidean-back-substitution.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/miller-rabin-test-round.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/public-key-encryption-roles.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u3-asymmetric-ciphers-8-hr/rsa-key-and-message-flow.webp
+
+## Unit 4 - Cryptographic Hash Functions And Digital Signatures 8 Hr
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/direct-and-arbitrated-signatures.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/dsa-signing-and-verification.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/hash-resistance-challenge-types.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/md4-three-passes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/message-authentication-code-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/rsa-signature-verification-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u4-cryptographic-hash-functions-and-digital-signatures-8-hr/sha-1-block-processing.webp
+
+## Unit 5 - Authentication 3 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/biometric-enrollment-and-matching.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/fresh-challenge-and-response.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/kerberos-ticket-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/needham-schroeder-session-ticket.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/one-way-and-mutual-authentication.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u5-authentication-3-hrs/salted-password-verification-flow.webp
+
+## Unit 6 - Network Security And Public Key Infrastructure 6 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/certificate-life-cycle.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/firewall-inspection-paths.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/ipsec-transport-and-tunnel-modes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/pgp-hybrid-message-protection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/pkix-certificate-trust-chain.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/tls-handshake-to-application-data.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u6-network-security-and-public-key-infrastructure-6-hrs/x-509-certificate-fields.webp
+
+## Unit 7 - Malicious Logic 3 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u7-malicious-logic-3-hrs/denial-of-service-availability-signals.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u7-malicious-logic-3-hrs/host-and-network-ids.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u7-malicious-logic-3-hrs/signature-and-anomaly-detection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u7-malicious-logic-3-hrs/trojan-behavior-and-indicators.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/cryptography/u7-malicious-logic-3-hrs/virus-and-worm-dependencies.webp

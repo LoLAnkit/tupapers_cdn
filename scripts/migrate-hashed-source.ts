@@ -6,7 +6,7 @@ import { Command } from "commander";
 import { DIST_DIR, SOURCE_DIR } from "../src/config.js";
 import { discover } from "../src/discover.js";
 import { buildNormalKey, logicalKeyForOutput } from "../src/keys.js";
-import { collectFolderUploadTargets, type FolderManifest } from "../src/manifest.js";
+import { collectFolderUploadTargets } from "../src/manifest.js";
 
 interface MigrationItem {
   logicalKey: string;
@@ -60,8 +60,7 @@ async function collectMigration(): Promise<{
   const conflicts: string[] = [];
   let alreadyCopied = 0;
 
-  for (const target of await collectFolderUploadTargets()) {
-    const manifest = JSON.parse(await fs.readFile(target.localPath, "utf8")) as FolderManifest;
+  for (const { manifest } of await collectFolderUploadTargets()) {
     for (const [filename, entry] of Object.entries(manifest.assets)) {
       if (!entry.key || !isHashedKey(entry.key)) continue;
 

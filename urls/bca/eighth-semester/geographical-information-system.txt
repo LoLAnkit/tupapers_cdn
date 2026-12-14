@@ -1,0 +1,42 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/agricultural-gis-decision-layers.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/core-gis-functional-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/five-components-working-together.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/gis-information-system-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/live-gis-data-updates.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/smart-city-gis-integration.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u1-introduction/spatial-and-attribute-linkage.webp
+
+## Unit 2 - Gis And Map
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/essential-map-elements.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/geodetic-reference-frame-basics.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/map-theme-layer-assembly.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/projection-distortion-across-latitudes.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/scale-and-feature-generalization.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u2-gis-and-map/three-map-projection-families.webp
+
+## Unit 3 - Gis Data Sources Structures
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/geodatabase-feature-relationships.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/gis-data-capture-methods.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/gis-data-modeling-stages.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/gps-signal-error-sources.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/gps-three-segment-system.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/remote-sensing-data-acquisition.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/tin-terrain-triangulation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u3-gis-data-sources-structures/vector-raster-and-tin.webp
+
+## Unit 4 - Spatial Data Modeling And Analysis
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/raster-map-algebra-operations.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/raster-versus-vector-analysis.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/shortest-route-through-network.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/spatial-suitability-modeling-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/vector-buffer-and-proximity.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u4-spatial-data-modeling-and-analysis/vector-overlay-set-operations.webp
+
+## Unit 5 - Gis Data Modeling Creating Maps
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/dem-to-drainage-network.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/elevation-surface-representation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/map-design-to-print.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/slope-aspect-and-contours.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/terrain-surface-interpolation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/geographical-information-system/u5-gis-data-modeling-creating-maps/watershed-and-flood-zones.webp

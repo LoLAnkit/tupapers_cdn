@@ -1,0 +1,38 @@
+## Unit 1 - Linear Equations In Linear Algebra
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/consistent-linear-systems.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/echelon-and-pivot-positions.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/independent-versus-dependent.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/linear-system-application.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/row-reduction-steps.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/seeing-ax-equals-b.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/three-equations-in-space.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u1-linear-equations-in-linear-algebra/vector-equation-geometry.webp
+
+## Unit 2 - Transformation
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u2-transformation/business-linear-model.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u2-transformation/image-and-preimage.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u2-transformation/matrix-columns-as-images.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u2-transformation/science-linear-model.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u2-transformation/what-a-transformation-does.webp
+
+## Unit 3 - Matrix Algebra
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/from-elimination-to-lu.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/how-matrix-products-form.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/inverse-undoes-a-matrix.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/invertible-versus-singular.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/leontief-input-output-model.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u3-matrix-algebra/partitioning-a-matrix.webp
+
+## Unit 4 - Determinants
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u4-determinants/cramers-rule-replacement.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u4-determinants/determinant-as-area-scale.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u4-determinants/determinant-as-volume-scale.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u4-determinants/determinant-sign-and-orientation.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u4-determinants/row-operations-and-determinants.webp
+
+## Unit 5 - Vector Spaces
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u5-vector-spaces/basis-without-redundancy.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u5-vector-spaces/column-space-as-reachable-set.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u5-vector-spaces/coordinates-in-a-new-basis.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u5-vector-spaces/null-space-maps-to-zero.webp
+https://cdn.tupapers.com/course/csit/second-semester/math-ii/u5-vector-spaces/subspaces-through-the-origin.webp

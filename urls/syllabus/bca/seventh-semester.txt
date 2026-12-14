@@ -1,0 +1,9 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/advanced-net-technology.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/artificial-intelligence.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/cloud-computing.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/cyber-law-and-professional-ethics.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/database-administration.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/e-governance.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/image-processing.pdf
+https://cdn.tupapers.com/syllabus/bca/seventh-semester/network-administration.pdf

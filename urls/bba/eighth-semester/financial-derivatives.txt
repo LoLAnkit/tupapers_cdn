@@ -1,0 +1,65 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/derivative-misuse-exposure-cascade.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/futures-spot-price-discovery.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/hedger-risk-transfer-chain.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/leverage-magnifies-trading-outcomes.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/long-short-zero-sum-payoffs.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/major-derivative-instrument-families.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u1-introduction/spot-versus-derivative-settlement.webp
+
+## Unit 2 - Structure Of Options Markets
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/exchange-option-trading-cycle.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/long-call-payoff-and-profit.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/long-put-payoff-and-profit.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/option-buyers-versus-writers.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/option-quote-price-components.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u2-structure-of-options-markets/otc-versus-exchange-options.webp
+
+## Unit 3 - Valuation Of Option
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/binomial-delta-hedge-replication.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/black-scholes-pricing-inputs.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/call-put-lower-price-bounds.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/dividend-adjustment-in-binomial-trees.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/one-period-option-pricing-tree.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/option-price-versus-volatility.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/strike-price-and-option-value.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u3-valuation-of-option/two-period-american-exercise.webp
+
+## Unit 4 - Option Strategies
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/bull-call-spread-profit.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/butterfly-spread-profit-profile.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/covered-call-upside-tradeoff.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/protective-put-downside-floor.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/straddle-profit-at-expiration.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/strangle-strip-strap-profiles.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u4-option-strategies/synthetic-forward-using-options.webp
+
+## Unit 5 - Structure Of Future Market
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u5-structure-of-future-market/daily-mark-to-market-cycle.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u5-structure-of-future-market/forward-futures-settlement-paths.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u5-structure-of-future-market/initial-and-maintenance-margin-thresholds.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u5-structure-of-future-market/long-short-futures-gain.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u5-structure-of-future-market/organized-futures-clearing-structure.webp
+
+## Unit 6 - Pricing And Valuation Of Forward And Future
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/cash-and-carry-arbitrage.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/cost-of-carry-forward-pricing.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/currency-forward-interest-parity.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/dividend-adjusted-forward-price.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/reverse-cash-carry-arbitrage.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u6-pricing-and-valuation-of-forward-and-future/short-forward-mark-to-market.webp
+
+## Unit 7 - Swaps
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u7-swaps/currency-swap-principal-exchanges.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u7-swaps/equity-return-swap-settlement.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u7-swaps/fixed-floating-swap-payments.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u7-swaps/floating-floating-basis-swap.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u7-swaps/interest-swap-cashflow-valuation.webp
+
+## Unit 8 - Financial Risk Management
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/currency-forward-versus-option-hedge.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/equity-portfolio-swap-hedge.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/fixed-liability-to-floating.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/imperfect-futures-hedge-basis.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/long-futures-purchase-hedge.webp
+https://cdn.tupapers.com/course/bba/eighth-semester/financial-derivatives/u8-financial-risk-management/portfolio-insurance-downside-floor.webp

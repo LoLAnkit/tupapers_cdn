@@ -1,0 +1,56 @@
+## Unit 1 - Introduction 4 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u1-introduction-4-hrs/different-forms-of-data.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u1-introduction-4-hrs/four-scales-of-measurement.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u1-introduction-4-hrs/statistical-population-in-context.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u1-introduction-4-hrs/statistics-in-computer-science.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u1-introduction-4-hrs/variables-in-a-dataset.webp
+
+## Unit 2 - Descriptive Statistics 6 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/comparing-kurtosis-shapes.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/five-number-summary.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/mean-median-and-mode.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/reading-a-box-plot.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/same-center-different-spread.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/shapes-of-skewness.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u2-descriptive-statistics-6-hrs/stem-and-leaf-display.webp
+
+## Unit 3 - Introduction To Probability 8 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u3-introduction-to-probability-8-hrs/addition-law-of-probability.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u3-introduction-to-probability-8-hrs/bayes-theorem-in-action.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u3-introduction-to-probability-8-hrs/multiplication-law-in-stages.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u3-introduction-to-probability-8-hrs/prior-to-posterior-update.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u3-introduction-to-probability-8-hrs/probability-experiment-and-outcomes.webp
+
+## Unit 4 - Sampling 3 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u4-sampling-3-hrs/census-versus-sample-survey.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u4-sampling-3-hrs/common-types-of-sampling.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u4-sampling-3-hrs/how-sampling-error-appears.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u4-sampling-3-hrs/population-and-sample.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u4-sampling-3-hrs/sources-of-non-sampling-error.webp
+
+## Unit 5 - Random Variables And Mathematical Expectation 5 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/addition-theorem-of-expectation.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/discrete-and-continuous-variables.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/expected-value-as-long-run-average.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/from-outcome-to-random-variable.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/multiplicative-expectation-for-independence.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u5-random-variables-and-mathematical-expectation-5-hrs/probability-distribution-of-x.webp
+
+## Unit 6 - Probability Distributions 12 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/bernoulli-trial-outcomes.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/binomial-distribution-scenario.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/exponential-waiting-time.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/gamma-waiting-time.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/normal-approximation-of-counts.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/normal-distribution-and-areas.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/poisson-counts-over-time.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u6-probability-distributions-12-hrs/standardizing-to-z-scores.webp
+
+## Unit 7 - Correlation And Linear Regression 7 Hrs
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/bivariate-data-as-pairs.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/bivariate-frequency-distribution.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/coefficient-of-determination.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/least-squares-regression-line.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/pearson-correlation-patterns.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/spearman-rank-correlation.webp
+https://cdn.tupapers.com/course/csit/second-semester/statistics/u7-correlation-and-linear-regression-7-hrs/two-lines-of-regression.webp

@@ -1,0 +1,34 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-introduction/administrator-change-management-cycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-introduction/ai-assisted-network-management.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-introduction/responsible-administrative-access.webp
+
+## Unit 1 - Work Station Server And Services
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/client-network-service-interactions.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/cooperating-enterprise-server-roles.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/disaster-recovery-time-objectives.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/operating-system-deployment-workflow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/redundant-server-hardware.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/server-resource-bottlenecks.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/service-launch-validation-gates.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u1-work-station-server-and-services/workstation-hardware-architecture.webp
+
+## Unit 2 - Infrastructure
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/datacentre-facility-architecture.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/datacentre-hot-cold-aisles.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/enterprise-datacentre-deployment-options.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/network-connectivity-troubleshooting.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/network-infrastructure-models.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/physical-and-logical-networks.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/research-laboratory-network-design.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u2-infrastructure/secure-remote-administration-paths.webp
+
+## Unit 3 - Service Recommendation
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/dns-namespace-resolution.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/email-delivery-across-servers.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/full-incremental-differential-backups.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/network-print-job-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/network-service-monitoring-loop.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/protected-backup-and-recovery.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/shared-file-storage-access.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/network-administration/u3-service-recommendation/software-repository-update-flow.webp

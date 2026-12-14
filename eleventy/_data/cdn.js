@@ -1,12 +1,12 @@
 /**
  * Eleventy global data loader — TUpapers folder-structured asset CDN.
  *
- * Reads from `manifests/<folderPath>/assets.json` matching the source structure.
+ * Reads `<folderPath>/assets.json` manifests matching the source structure.
  * Manifests are loaded lazily per directory and cached in memory.
  *
  * Copy to: _src/_data/cdn.js in your Eleventy site.
- * Ensure: manifests/ folder (committed) lives at the project root,
- *         OR set CDN_MANIFEST_DIR env var to its absolute path.
+ * Set CDN_MANIFEST_DIR to this asset project's dist/ or your copied manifest directory.
+ * The default checks for a local manifests/ directory and otherwise reads dist/.
  *
  * Usage in templates (Nunjucks):
  *   {% cdnImg "course/bca/fifth-semester/computer-networking/notes/chapter-1/dda-vsbresenham-line.webp",
@@ -20,31 +20,37 @@ import path from "node:path";
 // Paths & Cache
 // ---------------------------------------------------------------------------
 
+const COPIED_MANIFEST_DIR = path.resolve("manifests");
 const MANIFEST_DIR = process.env.CDN_MANIFEST_DIR
   ? path.resolve(process.env.CDN_MANIFEST_DIR)
-  : path.resolve("./manifests");
+  : fs.existsSync(COPIED_MANIFEST_DIR)
+    ? COPIED_MANIFEST_DIR
+    : path.resolve("dist");
+const legacyPath = path.resolve(MANIFEST_DIR, "../src/legacy-manifests.json");
+const legacy = fs.existsSync(legacyPath) ? JSON.parse(fs.readFileSync(legacyPath, "utf8")) : null;
 
 const CDN_BASE = (process.env.CDN_BASE || "https://cdn.tupapers.com").replace(/\/+$/, "");
 
 const folderCache = new Map();
 
 /**
- * Load a folder asset manifest (e.g., manifests/course/bca/.../assets.json).
+ * Load the assets from one folder manifest.
  */
 function loadFolderManifest(dirPath) {
   if (folderCache.has(dirPath)) return folderCache.get(dirPath);
 
   const filePath = path.join(MANIFEST_DIR, dirPath, "assets.json");
+  const archivedAssets = legacy?.folders[dirPath]?.assets;
+  let assets = archivedAssets ?? {};
   try {
     const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
-    const assets = data.assets ?? {};
-    folderCache.set(dirPath, assets);
-    return assets;
+    const superseded = legacy?.supersededDist[dirPath];
+    if (!superseded || superseded !== data.generatedAt) assets = data.assets ?? {};
   } catch {
-    console.warn(`[cdn] could not load folder manifest: ${filePath}`);
-    folderCache.set(dirPath, {});
-    return {};
+    if (!archivedAssets) console.warn(`[cdn] could not load folder manifest: ${filePath}`);
   }
+  folderCache.set(dirPath, assets);
+  return assets;
 }
 
 function getDirPath(logicalKey) {

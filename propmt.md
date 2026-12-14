@@ -4,7 +4,9 @@ Generate textbook-style educational images generation for below source folder.
 
 Source subject folder:
 
-`source/course/bca/second-semester/discrete-structure`
+`source/course/course/semester/subject`
+
+Example: `source/course/bba/first-semester/english`
 
 I will paste one or more units below. For each unit:
 
@@ -16,7 +18,7 @@ Example: `u1-introduction`
 
 2. Generate one separate image for every listed figure. Do not combine multiple figures into one image.
 
-3. Save each final image in its matching chapter folder with a meaningful kebab-case filename based on its content.
+3. Save each final image in its matching chapter folder with a meaningful kebab-case filename based on its content. It is in the following pattern -  Style: [style string] | [Short Title] — Placement: [placement]. [Description.] [Icons: …]. Make sort title as the name of images.
 
 Example:
 
@@ -26,41 +28,33 @@ Example:
 
 4. Use the built-in image generator. Do not use placeholder images.
 
-5. Preserve the figure’s requested layout, curves, labels, arrows, and relationships. Use exact quoted text for important labels, formulas, and titles. White background color only.
+5. Preserve the figure’s requested layout, curves, labels, arrows, and relationships. Use exact quoted text for important labels, formulas, and titles. White background color only, can slightly improve prompt if needed, no unnexessary ehphasis marks.
 
 6. Generate exactly one image per figure—no variants, previews, retries, or alternate versions.
 
-7. Use this consistent visual style unless the figure specifies otherwise:
+7. Generate and save all requested images for the subject accurately Do not mismatch the name of images.
 
-* handwritten educational textbook diagram
 
-* warm cream/white paper background
 
-* clean dark axes and labels
+# Generate images only for the following units and figures.**
 
-* hand-lettered but fully legible English text
 
-* subtle pencil/sketch texture
+Source subject folder: source/course/bba/fifth-semester/business-environment
 
-* spacious, uncluttered composition
+Unit 7: Global Business Environment and Nepalese Business
+/handwrittenimages relationship diagram, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | South Asian Cooperation Trade Agreements — SAARC links to SAPTA preferential trade and SAFTA free trade arrangements, while BIMSTEC appears as a separate regional cooperation grouping with overlapping interests.
+/handwrittenimages market access flowchart, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Regional Integration Business Benefits — Trade cooperation leads to reduced barriers and broader market access, followed by export opportunities, more competition and domestic adjustment pressures.
+/handwrittenimages international network diagram with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Globalization Nepal Business Connections — Nepalese firms connect to foreign markets through trade, capital, technology, information and labour flows, with arrows in both directions. Icons: globe on foreign markets, laptop on technology.
+/handwrittenimages entry routes tree, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Foreign Direct Investment Entry Methods — A branching tree distinguishes new foreign-owned projects, joint ventures and acquisition or equity participation as conceptual entry routes.
+/handwrittenimages constraint causal map, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Barriers To Nepal FDI — Infrastructure limits, regulatory complexity, policy uncertainty and market-access constraints converge toward higher investor costs and reduced project attractiveness.
+/handwrittenimages impact pathway diagram, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | WTO Membership Business Effects — WTO trade commitments connect to overseas market access and foreign competition, then to export potential, compliance demands and domestic firm adjustment.
+Source subject folder: source/course/bba/fifth-semester/business-environment
 
-8. Generate and save all requested images for the subject accurately Do not mismatch the name of images.
-
-**# Generate images only for the following units and figures.**
-Unit 1: Set Theory
-Figure Recommendations
-Set Notation Comparison — Side-by-side hand-drawn illustration contrasting roster notation (listing elements) vs. set-builder notation (rule-based), with annotated curly braces, element symbols, and a vertical bar separator, clarifying when each form is used. Style: /handwrittenimages illustration, white background
-Set Relationships Hierarchy — Labeled diagram showing the containment relationship among Universal set, proper subsets, subsets, and the empty set, drawn as nested regions with annotations showing the distinctions. Style: /handwrittenimages diagram, white background
-Venn Diagram Operations — Four-panel hand-drawn Venn diagram showing Union (A∪B), Intersection (A∩B), Difference (A−B), and Complement (A′), each with shaded regions and set notation labels. Style: /handwrittenimages illustration, white background
-Symmetric Difference Illustrated — Venn diagram of two sets with both exclusive regions highlighted and the symmetric difference formula (A△B = (A−B)∪(B−A)) annotated, clearly distinguishing it from union and intersection. Style: /handwrittenimages diagram, white background
-Set Identities Proof Methods — Comparison diagram of two proof approaches side-by-side: algebraic law manipulation (chain of set identity steps) vs. Venn diagram shading method, for the same identity. Style: /handwrittenimages comparison illustration, white background
-Cartesian Product as Ordered Pairs — Grid-style illustration of A×B where A={a,b} and B={1,2,3}, showing arrows from each A-element to each B-element forming ordered pairs, with the resulting set listed. Style: /handwrittenimages diagram, white background
-Power Set Structure — Tree diagram showing a set {a,b,c} expanding into its 8 subsets (power set), illustrating cardinality 2^n and the subset-of relationship between levels. Style: /handwrittenimages diagram, white background
-Unit 2: Logic and Propositional Calculus
-Figure Recommendations
-Logical Connectives Summary — Illustrated reference chart mapping each connective (AND, OR, NOT, IMPLICATION, BICONDITIONAL) to its symbol, natural-language reading, and a miniature 2-row truth table, arranged as a hand-drawn reference card. Style: /handwrittenimages illustration, white background
-Truth Table Construction Process — Step-by-step flowchart of how to build a truth table for a compound proposition: enumerate rows → evaluate sub-expressions → evaluate full expression, with a worked example column. Style: /handwrittenimages flowchart, white background
-Tautology vs. Contradiction vs. Contingency — Three-panel diagram showing a truth table column that is all-T (tautology), all-F (contradiction), and mixed (contingency), with labeled examples of each formula type. Style: /handwrittenimages comparison illustration, white background
-De Morgan's Laws Visualized — Dual Venn diagram side-by-side: ¬(A∨B) = ¬A∧¬B and ¬(A∧B) = ¬A∨¬B, with shading that traces how negation distributes, plus the algebraic equivalence written below each panel. Style: /handwrittenimages diagram, white background
-Rules of Inference Flowchart — Hand-drawn flowchart summarizing Modus Ponens, Modus Tollens, Hypothetical Syllogism, and Disjunctive Syllogism as numbered inference patterns with premise/conclusion format and brief annotations on when each applies. Style: /handwrittenimages flowchart, white background
-Proof Methods Comparison — Four-quadrant diagram contrasting Direct, Indirect, Contradiction, and Contrapositive proof methods, showing the starting assumption, reasoning direction, and what is ultimately proved for each method. Style: /handwrittenimages comparison illustration, white background
+Unit 8: Understanding Business Support Agencies in Nepal
+/handwrittenimages service process flowchart with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Department Industry Support Path — A business inquiry passes through information gathering, applicable industry registration services, facilitation and follow-up support via the Department of Industry. Icons: document on registration services.
+/handwrittenimages export support flowchart with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | TEPC Export Promotion Journey — An exporter moves from market intelligence and export readiness to product promotion, buyer connections and market entry, with TEPC support labeled alongside. Icons: globe on market entry.
+/handwrittenimages enterprise support pathway with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Cottage Industry Development Support — Entrepreneurs connect to skill training, technical guidance, business development and market linkages before reaching enterprise growth outcomes. Icons: book on skill training.
+/handwrittenimages financial transmission diagram with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | NRB Business Finance Influence — NRB monetary and regulatory directions connect to banking conditions, payment services and credit access, which then influence business investment and operations. Icons: bank on NRB, coin on credit access.
+/handwrittenimages representation network with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Chambers Business Advocacy Network — Member firms feed concerns and suggestions to NCC and FNCCI, which connect through networking, policy dialogue and information services to business support outcomes. Icons: people on member firms.
+/handwrittenimages information access flowchart with small icons, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Nepal Trade Information Search — A business user searches NTIP for trade procedures, tariffs and requirements, checks relevant guidance and applies the information to trade planning. Icons: magnifier on searches.
+/handwrittenimages interagency network, white background and clean title; no flat vector, poster, unnecessary emphasis marks, or PowerPoint look | Nepal Business Support Coordination — The Ministry of Industry, Commerce, and Supplies connects with industry services, trade-information institutions and business associations through policy and coordination channels.

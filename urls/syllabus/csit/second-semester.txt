@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/second-semester/discrete-structures.pdf
+https://cdn.tupapers.com/syllabus/csit/second-semester/mathematics-ii.pdf
+https://cdn.tupapers.com/syllabus/csit/second-semester/microprocessor.pdf
+https://cdn.tupapers.com/syllabus/csit/second-semester/object-oriented-programming.pdf
+https://cdn.tupapers.com/syllabus/csit/second-semester/statistics-i.pdf

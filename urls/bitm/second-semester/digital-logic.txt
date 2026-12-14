@@ -1,0 +1,57 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/binary-arithmetic-and-complements.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/digital-code-relationships.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/digital-ic-integration-levels.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/digital-vs-analog-signals.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/gray-code-conversion-path.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/number-system-conversion-map.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u1-introduction/signed-number-representation.webp
+
+## Unit 2 - Logic Gates
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u2-logic-gates/basic-and-derived-logic-gates.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u2-logic-gates/equivalent-gate-realizations.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u2-logic-gates/logic-gate-application-network.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u2-logic-gates/nand-as-a-universal-gate.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u2-logic-gates/nor-as-a-universal-gate.webp
+
+## Unit 3 - Boolean Algebra And Logic Simplification
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/boolean-laws-as-signal-transformations.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/four-variable-karnaugh-map.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/minterms-and-maxterms.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/quine-mccluskey-tabulation.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/sop-and-pos-canonical-forms.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u3-boolean-algebra-and-logic-simplification/using-dont-care-conditions.webp
+
+## Unit 4 - Combinational Logic Circuits
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/adder-and-subtractor-family.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/binary-adder-structure.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/demultiplexer-routing.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/encoder-and-decoder.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/multiplexer-function-implementation.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/pla-and-pal-architecture.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u4-combinational-logic-circuits/seven-segment-decoder.webp
+
+## Unit 5 - Sequential Logic Circuits
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/characteristic-and-excitation-relationships.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/d-flip-flop-operation.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/latch-vs-edge-triggered-flip-flop.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/master-slave-flip-flop.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/sr-flip-flop-and-invalid-state.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u5-sequential-logic-circuits/t-and-jk-flip-flop-comparison.webp
+
+## Unit 6 - Registers And Counters
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/asynchronous-ripple-counter.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/bidirectional-shift-register.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/mod-n-counter-design.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/shift-register-timing.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/shift-register-transfer-modes.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/synchronous-counter.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u6-registers-and-counters/synchronous-up-down-counter.webp
+
+## Unit 7 - Sequential Machine Designs
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/binary-state-assignment.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/flip-flop-input-function-derivation.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/redundant-state-reduction.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/sequential-machine-circuit-realization.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/state-diagram-to-state-table.webp
+https://cdn.tupapers.com/course/bitm/second-semester/digital-logic/u7-sequential-machine-designs/transition-and-excitation-map.webp

@@ -6,6 +6,7 @@ dist/
 .DS_Store
 
 # Keep large media assets in Cloudflare R2 rather than Git.
+/source/syllabus/**/*.[pP][dD][fF]
 # Images
 *.[jJ][pP][gG]
 *.[jJ][pP][eE][gG]
@@ -38,7 +39,3 @@ dist/
 *.[fF][lL][vV]
 *.[wW][mM][vV]
 *.[mM]2[tT][sS]
-
-# manifest.json is generated — it mirrors all shards for backwards compat.
-# The shards under manifests/ are the real source of truth.
-# Commit both manifests/ and manifest.json.

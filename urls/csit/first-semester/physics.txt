@@ -1,0 +1,67 @@
+## Unit 1 - Rotational Dynamics And Oscillatory Motion
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/angular-momentum-conservation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/mass-distribution-and-inertia.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/mass-spring-oscillation-cycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/rolling-energy-conversion.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/rotational-kinetic-energy.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/shm-energy-exchange.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/spring-motion-parameters.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u1-rotational-dynamics-and-oscillatory-motion/torque-and-rotation-geometry.webp
+
+## Unit 2 - Electric And Magnetic Field
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/charge-across-potential-difference.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/electromagnetic-wave-fields.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/field-and-equipotential-map.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/force-on-current-wire.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/hall-voltage-formation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/lorentz-force-trajectory.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u2-electric-and-magnetic-field/magnetic-dipole-in-field.webp
+
+## Unit 3 - Fundamentals Of Atomic Theory
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/blackbody-spectrum-curves.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/bohr-energy-transitions.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/de-broglie-electron-diffraction.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/franck-hertz-apparatus.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/franck-hertz-current-peaks.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/hydrogen-spectral-series.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/matter-wave-group-velocity.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u3-fundamentals-of-atomic-theory/position-momentum-uncertainty.webp
+
+## Unit 4 - Methods Of Quantum Mechanics
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/angular-quantum-geometry.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/atomic-wavefunction-shapes.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/electron-spin-orientations.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/hydrogen-equation-separation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/quantum-state-to-probability.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/space-quantization-cones.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u4-methods-of-quantum-mechanics/wavefunction-in-a-potential.webp
+
+## Unit 5 - Fundamentals Of Solid State Physics
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/bcc-unit-cell-geometry.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/bloch-wave-in-lattice.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/conductor-insulator-semiconductor-bands.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/effective-mass-and-holes.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/fermi-energy-occupation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/free-electron-models.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/kronig-penny-energy-bands.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u5-fundamentals-of-solid-state-physics/tight-binding-band-splitting.webp
+
+## Unit 6 - Semiconductor And Semiconductor Devices
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/bjt-carrier-barriers.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/bjt-voltage-amplifier.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/contact-potential-formation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/fet-channel-control.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/intrinsic-and-doped-semiconductors.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/photoconductivity-carrier-generation.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/semiconductor-conductivity.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u6-semiconductor-and-semiconductor-devices/semiconductor-diode-junction.webp
+
+## Unit 7 - Universal Gates And Physics Of Integrated Circuits
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/bistable-memory-circuit.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/clock-pulse-timing.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/ic-layer-fabrication.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/nand-and-nor-universality.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/oxidation-doping-photolithography.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/rtl-and-ttl-gate-structures.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/single-crystal-growth.webp
+https://cdn.tupapers.com/course/csit/first-semester/physics/u7-universal-gates-and-physics-of-integrated-circuits/zone-refining-purification.webp

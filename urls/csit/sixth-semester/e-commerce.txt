@@ -1,0 +1,76 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/digital-certificate-trust-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/e-commerce-framework-relationships.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/four-e-commerce-party-flows.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/information-technology-tribunal-path.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/local-order-fulfilment-network.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/online-purchase-transaction-journey.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/social-shopping-customer-journey.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u1-introduction/u-commerce-contextual-service-flow.webp
+
+## Unit 2 - E Commerce Business Model
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/b2b-e-procurement-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/b2b-exchange-trading-process.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/b2c-platform-transaction-roles.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/business-model-element-relationships.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/edi-four-layer-architecture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/edi-purchase-order-exchange.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/firm-value-chain-activities.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/industrial-network-topology-comparison.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/industry-value-chain-coordination.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u2-e-commerce-business-model/interconnected-firm-value-web.webp
+
+## Unit 3 - Electronic Payment System
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/card-payment-participant-sequence.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/digital-wallet-payment-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/electronic-bill-payment-lifecycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/electronic-cash-circulation-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/electronic-check-clearing-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/four-auction-price-mechanisms.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/peer-to-peer-transfer.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/set-authorization-to-capture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/set-dual-signature-construction.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u3-electronic-payment-system/set-payment-participant-network.webp
+
+## Unit 4 - Building E Commerce System
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/e-commerce-three-tier-architecture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/online-order-processing-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/online-store-data-relationships.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/open-source-commerce-cms.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/payment-gateway-integration-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/shopping-cart-state-transitions.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/static-and-dynamic-catalog-architecture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u4-building-e-commerce-system/store-and-erp-integration.webp
+
+## Unit 5 - Security In E Commerce
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/client-server-defense-layers.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/digital-signature-verification-process.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/hash-based-integrity-verification.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/intrusion-detection-monitoring-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/phishing-spoofing-pharming-routes.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/role-based-access-control.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/secured-e-commerce-data-path.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/social-engineering-attack-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/ssl-tls-handshake-sequence.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u5-security-in-e-commerce/symmetric-and-asymmetric-encryption.webp
+
+## Unit 6 - Digital Marketing
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/advertising-exchange-market-links.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/affiliate-referral-attribution-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/cpm-cpc-cpa-charging-points.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/digital-advertising-conversion-funnel.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/email-campaign-conversion-funnel.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/facebook-engagement-growth-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/interstitial-advertising-screen-transition.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/pinterest-discovery-and-repinning.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/real-time-bidding-timeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u6-digital-marketing/sponsored-search-advertising-process.webp
+
+## Unit 7 - Optimizing E Commerce Systems
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/analytics-event-measurement-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/content-based-product-matching.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/off-page-backlink-authority.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/on-page-seo-content-structure.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/pagerank-link-graph-example.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/search-engine-processing-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-commerce/u7-optimizing-e-commerce-systems/social-campaign-analytics-path.webp

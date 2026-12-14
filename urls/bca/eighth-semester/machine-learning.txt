@@ -1,0 +1,43 @@
+## Unit 1 - Introduction To Machine Learning
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/bias-variance-trade-off.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/biological-and-artificial-neurons.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/learning-curves-and-diagnosis.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/machine-learning-system-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/three-learning-paradigms.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/training-and-testing-error.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/training-validation-test-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u1-introduction-to-machine-learning/underfitting-and-overfitting.webp
+
+## Unit 2 - Introduction To Supervised Learning
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/decision-tree-classification-path.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/forward-and-backward-propagation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/functional-and-geometric-margins.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/gradient-descent-on-loss.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/least-squares-best-fit.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/maximum-margin-separating-hyperplane.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/multilayer-neural-network-structure.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u2-introduction-to-supervised-learning/perceptron-signal-processing.webp
+
+## Unit 3 - Bayesian And Instance Based Learning
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u3-bayesian-and-instance-based-learning/bayes-rule-probability-tree.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u3-bayesian-and-instance-based-learning/bayesian-belief-network-dependencies.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u3-bayesian-and-instance-based-learning/knn-model-complexity-effects.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u3-bayesian-and-instance-based-learning/naive-bayes-spam-classification.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u3-bayesian-and-instance-based-learning/nearest-neighbors-class-voting.webp
+
+## Unit 4 - Introduction To Un Supervised Learning And Dimensionality Reduction
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/clustering-before-supervised-learning.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/euclidean-and-manhattan-distances.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/hierarchical-clustering-merge-tree.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/k-means-assignment-and-update.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/partitioning-and-hierarchical-clusters.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u4-introduction-to-un-supervised-learning-and-dimensionality-reduction/principal-component-projection.webp
+
+## Unit 5 - Measures For Performance Evaluation Of Ml Algorithms
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/confusion-matrix-classification-outcomes.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/employee-age-box-plot.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/precision-and-recall-overlap.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/repeated-sampling-confidence-intervals.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/roc-curve-and-thresholds.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/sensitivity-and-specificity-denominators.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/machine-learning/u5-measures-for-performance-evaluation-of-ml-algorithms/unequal-misclassification-costs.webp

@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/third-semester/computer-architecture.pdf
+https://cdn.tupapers.com/syllabus/csit/third-semester/computer-graphics.pdf
+https://cdn.tupapers.com/syllabus/csit/third-semester/data-structure-and-algorithms.pdf
+https://cdn.tupapers.com/syllabus/csit/third-semester/numerical-methods.pdf
+https://cdn.tupapers.com/syllabus/csit/third-semester/statistics-iii.pdf

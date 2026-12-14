@@ -1,0 +1,51 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u1-introduction/ai-application-workflows.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u1-introduction/four-perspectives-of-ai.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u1-introduction/rational-decision-making.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u1-introduction/turing-test-interaction.webp
+
+## Unit 2 - Intelligent Agents
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u2-intelligent-agents/agent-environment-interaction.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u2-intelligent-agents/four-agent-architectures.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u2-intelligent-agents/goal-versus-utility-decisions.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u2-intelligent-agents/observable-and-dynamic-environments.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u2-intelligent-agents/peas-delivery-drone.webp
+
+## Unit 3 - Problem Solving By Searching
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/alpha-beta-pruning-trace.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/graph-coloring-constraints.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/heuristic-search-node-selection.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/hill-climbing-blocks-world.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/hill-climbing-search-traps.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/iterative-deepening-search-passes.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/minimax-value-propagation.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u3-problem-solving-by-searching/uninformed-search-expansion-orders.webp
+
+## Unit 4 - Knowledge Representation
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/bayesian-network-probability-inference.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/bayesian-prior-posterior-update.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/forward-and-backward-chaining.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/frames-and-default-inheritance.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/fuzzy-rule-based-inference.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/predicate-logic-resolution-proof.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/restaurant-script-knowledge.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u4-knowledge-representation/semantic-network-inheritance.webp
+
+## Unit 5 - Machine Learning
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/artificial-neural-network-layers.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/backpropagation-weight-update.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/biological-and-artificial-neurons.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/genetic-algorithm-evolution-cycle.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/genetic-crossover-and-mutation.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/hebbian-or-gate-training.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/naive-bayes-classification.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u5-machine-learning/reinforcement-learning-interaction.webp
+
+## Unit 6 - Applications Of Ai
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/expert-system-components.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/expert-system-development-phases.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/inference-engine-conflict-resolution.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/language-understanding-and-generation.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/machine-vision-processing-pipeline.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/natural-language-processing-steps.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/artifical-intilligence/u6-applications-of-ai/vision-guided-robot-control.webp

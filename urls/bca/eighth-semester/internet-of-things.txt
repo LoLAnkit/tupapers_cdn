@@ -1,0 +1,44 @@
+## Unit 1 - Introduction To Iot
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/iot-communication-model-flows.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/ipv6-iot-network-connectivity.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/logical-iot-functional-blocks.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/m2m-and-iot-architectures.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/physical-iot-device-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/remote-patient-monitoring-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/smart-agriculture-irrigation-loop.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u1-introduction-to-iot/smart-home-automation-loop.webp
+
+## Unit 2 - Sensor Actuators And Interfacing
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/arduino-analog-sensor-interfacing.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/load-cell-force-measurement.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/pir-motion-detection-zones.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/pressure-sensor-diaphragm-principle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/raspberry-pi-sensor-interfacing.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/sensor-actuator-feedback-loop.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/temperature-sensor-measurement-circuit.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u2-sensor-actuators-and-interfacing/turbine-flow-sensor-principle.webp
+
+## Unit 3 - Iot Platform Design Methodology
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u3-iot-platform-design-methodology/weather-domain-information-models.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u3-iot-platform-design-methodology/weather-monitoring-process-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u3-iot-platform-design-methodology/weather-monitoring-system-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u3-iot-platform-design-methodology/weather-station-hardware-integration.webp
+
+## Unit 4 - Data And Analytics For Iot
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u4-data-and-analytics-for-iot/big-data-analytics-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u4-data-and-analytics-for-iot/edge-streaming-analytics-windows.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u4-data-and-analytics-for-iot/iot-data-analytics-pipeline.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u4-data-and-analytics-for-iot/iot-machine-learning-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u4-data-and-analytics-for-iot/iot-network-analytics-monitoring.webp
+
+## Unit 5 - Iot Physical Servers And Cloud Offering
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u5-iot-physical-servers-and-cloud-offering/cloud-data-storage-pipeline.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u5-iot-physical-servers-and-cloud-offering/iot-cloud-storage-models.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u5-iot-physical-servers-and-cloud-offering/rest-api-sensor-data-exchange.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u5-iot-physical-servers-and-cloud-offering/websocket-live-data-exchange.webp
+
+## Unit 6 - Securing Iot Systems
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u6-securing-iot-systems/iot-defense-in-depth.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u6-securing-iot-systems/iot-security-attack-surface.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u6-securing-iot-systems/mutual-device-authentication-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/internet-of-things/u6-securing-iot-systems/secure-firmware-update-lifecycle.webp

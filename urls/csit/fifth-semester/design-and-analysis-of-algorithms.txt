@@ -1,0 +1,66 @@
+## Unit 1 - Foundation Of Algorithm Analysis
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/aggregate-resizing-cost.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/asymptotic-bound-geometry.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/factorial-operation-count.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/growth-rate-comparison.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/master-theorem-cases.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/ram-execution-model.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/recurrence-cost-tree.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u1-foundation-of-algorithm-analysis/substitution-proof-structure.webp
+
+## Unit 2 - Iterative Algorithms
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/bubble-sort-passes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/euclidean-remainder-sequence.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/insertion-sort-shifts.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/iterative-fibonacci-updates.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/selection-sort-passes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u2-iterative-algorithms/sequential-search-trace.webp
+
+## Unit 3 - Divide And Conquer Algorithms
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/binary-search-intervals.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/heap-sort-transformations.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/linear-time-selection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/median-of-medians-pivot.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/merge-sort-split-and-merge.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/pairwise-min-max-search.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/quick-sort-pivot-partition.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u3-divide-and-conquer-algorithms/quick-sort-recursion-shapes.webp
+
+## Unit 4 - Greedy Algorithms
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/deadline-job-scheduling.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/dijkstra-distance-updates.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/fractional-knapsack-selection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/huffman-prefix-code-tree.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/kruskal-edge-selection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u4-greedy-algorithms/prim-tree-expansion.webp
+
+## Unit 5 - Dynamic Programming
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/floyd-warshwall-updates.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/matrix-chain-cost-table.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/memoized-recursion-cache.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/overlapping-subproblem-structure.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/string-edit-distance.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/travelling-salesman-subsets.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u5-dynamic-programming/zero-one-knapsack-table.webp
+
+## Unit 6 - Backtracking
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u6-backtracking/backtracking-search-and-pruning.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u6-backtracking/knapsack-backtracking-choices.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u6-backtracking/n-queen-safe-placement.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u6-backtracking/n-queen-state-space.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u6-backtracking/subset-sum-search.webp
+
+## Unit 7 - Number Theoretic Algorithms
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u7-number-theoretic-algorithms/chinese-remainder-alignment.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u7-number-theoretic-algorithms/euclidean-division-chain.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u7-number-theoretic-algorithms/extended-euclid-back-substitution.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u7-number-theoretic-algorithms/miller-rabin-witness-test.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u7-number-theoretic-algorithms/modular-equation-solutions.webp
+
+## Unit 8 - Np Completeness
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/approximate-subset-sum-trimming.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/approximate-vertex-cover-selection.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/complexity-class-relationships.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/np-completeness-proof-direction.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/polynomial-and-exponential-growth.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/design-and-analysis-of-algorithms/u8-np-completeness/sat-to-vertex-cover.webp

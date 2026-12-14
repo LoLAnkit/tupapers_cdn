@@ -1,0 +1,52 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/agent-environment-interaction.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/four-approaches-to-ai.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/goal-and-utility-agents.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/learning-agent-components.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/model-based-reflex-agent.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/simple-reflex-agent.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/task-environment-scenarios.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u1-introduction/translation-agent-peas.webp
+
+## Unit 2 - Problem Solving Methods
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/breadth-and-depth-search.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/cryptarithmetic-carry-constraints.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/depth-limits-and-iteration.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/greedy-versus-a-star.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/heuristic-four-queens-search.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/local-search-landscapes.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/minimax-and-alpha-beta.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u2-problem-solving-methods/water-jug-state-space.webp
+
+## Unit 3 - Knowledge Representation And Reasoning
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/bayes-rule-probability-tree.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/bayesian-network-inference.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/fopl-to-clause-form.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/forward-and-backward-chaining.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/frames-and-slot-inheritance.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/propositional-cnf-conversion.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/resolution-refutation-proof.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u3-knowledge-representation-and-reasoning/semantic-network-inheritance.webp
+
+## Unit 4 - Learning
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u4-learning/explanation-based-learning-process.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u4-learning/genetic-algorithm-evolution-cycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u4-learning/inductive-learning-from-examples.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u4-learning/supervised-and-unsupervised-learning.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u4-learning/transformational-and-derivational-analogy.webp
+
+## Unit 5 - Neural Networks And Natural Language Processing
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/artificial-neuron-model.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/backpropagation-training-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/boltzmann-machine-structure.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/feedforward-and-feedback-networks.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/hopfield-associative-memory.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/natural-language-processing-pipeline.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u5-neural-networks-and-natural-language-processing/perceptron-logic-gate-realization.webp
+
+## Unit 6 - Expert System And Machine Vision
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u6-expert-system-and-machine-vision/expert-system-architecture.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u6-expert-system-and-machine-vision/expert-system-development-stages.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u6-expert-system-and-machine-vision/industrial-vision-inspection.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u6-expert-system-and-machine-vision/machine-vision-processing-pipeline.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/artificial-intelligence/u6-expert-system-and-machine-vision/rule-based-expert-diagnosis.webp

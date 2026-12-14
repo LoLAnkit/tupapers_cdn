@@ -1,0 +1,52 @@
+## Unit 1 - Gui Programming
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/flow-border-and-grid-layouts.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/graphics-shapes-and-coordinate-drawing.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/java-event-delegation-flow.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/java-image-loading-and-painting.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/keyboard-and-window-event-timelines.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/rgb-components-and-color-values.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/swing-frame-component-hierarchy.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/swing-menu-and-input-controls.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/swing-mvc-model-view-controller-diagram.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u1-gui-programming/windowlistener-vs-windowadapter-callbacks.webp
+
+## Unit 2 - Database Programming
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/connected-vs-disconnected-rowsets.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/database-connection-setup-steps.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/jdbc-driver-and-database-layers.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/prepared-statement-parameter-binding.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/result-set-cursor-movement-examples.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/sql-execution-result-pipeline.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u2-database-programming/sql-filtering-and-row-insertion-flow.webp
+
+## Unit 3 - Javabeans
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/bean-serialization-persistence-cycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/bound-property-change-notification-flow.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/constrained-property-veto-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/introspection-and-beaninfo-discovery.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/javabean-customizer-property-editing-workflow.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/javabean-property-design-patterns.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u3-javabeans/studentbean-properties-and-accessors.webp
+
+## Unit 4 - Servlets And Jsp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/browser-servlet-response-exchange.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/cookie-creation-and-retrieval.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/httpsession-create-access-invalidate.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/jsp-form-validation-and-redirect.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/jsp-scripting-element-locations.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/jsp-translation-and-execution-stages.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/servlet-and-jsp-processing-paths.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/servlet-http-package-components.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/servlet-initialization-service-destruction.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u4-servlets-and-jsp/session-tracking-mechanism-paths.webp
+
+## Unit 5 - Rmi
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/argument-marshalling-across-jvms.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/remote-interface-implementation-relationships.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/remote-method-invocation-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/remote-object-activation-on-demand.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/remote-parameter-passing-modes.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/rmi-and-corba-communication-paths.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/rmi-client-server-architecture.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/rmi-program-setup-and-execution.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/advance-java/u5-rmi/rmi-registry-bind-and-lookup.webp

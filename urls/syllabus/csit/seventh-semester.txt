@@ -1,0 +1,11 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/advanced-java-programming.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/data-warehousing-and-data-mining.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/database-administration.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/digital-system-design.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/information-retrieval.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/international-marketing.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/network-security.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/principles-of-management.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/project-work.pdf
+https://cdn.tupapers.com/syllabus/csit/seventh-semester/software-project-management.pdf

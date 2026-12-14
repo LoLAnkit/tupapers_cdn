@@ -1,0 +1,59 @@
+## Unit 1 - Database Concepts And Architecture
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/centralized-and-client-server-dbms.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/database-dbms-overview.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/database-languages-and-interfaces.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/database-system-environment.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/database-users-and-dba.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/schema-instance-data-independence.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u1-database-concepts-and-architecture/three-schema-architecture.webp
+
+## Unit 2 - Data Modeling Using Entity Relational Model And Relational Model
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/core-er-model-notation.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/er-to-relational-mapping.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/higher-degree-relationship.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/relationship-degree-roles-cardinality.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/specialization-and-generalization.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/structural-constraints.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u2-data-modeling-using-entity-relational-model-and-relational-model/weak-entity-identification.webp
+
+## Unit 4 - Sql
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/aggregation-and-grouping.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/basic-and-complex-retrieval-flow.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/constraint-placement-in-a-table.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/insert-update-delete-effects.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/sql-data-types.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/sql-statement-families.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u4-sql/view-architecture.webp
+
+## Unit 5 - Relational Database Design
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/bcnf-and-fourth-normal-form.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/first-normal-form-transformation.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/functional-dependency-map.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/relational-decomposition-properties.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/second-normal-form-decomposition.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/third-normal-form-decomposition.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u5-relational-database-design/update-anomalies-before-normalization.webp
+
+## Unit 6 - Transaction Processing And Concurrency Control And Recovery
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/acid-properties-in-one-transaction.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/concurrent-versus-serial-execution.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/serializable-schedule-reasoning.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/timestamp-ordering.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/transaction-state-lifecycle.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u6-transaction-processing-and-concurrency-control-and-recovery/two-phase-locking-protocol.webp
+
+## Unit 7 - Database Recovery Techniques
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u7-database-recovery-techniques/catastrophic-failure-recovery.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u7-database-recovery-techniques/deferred-update-recovery.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u7-database-recovery-techniques/immediate-update-recovery.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u7-database-recovery-techniques/recovery-log-and-checkpoint-flow.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u7-database-recovery-techniques/shadow-paging.webp
+
+## Unit 8 - Advanced Topics
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/big-data-characteristics.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/data-mining-process.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/data-warehouse-architecture.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/database-performance-tuning-path.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/database-security-layers.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/nosql-database-models.webp
+https://cdn.tupapers.com/course/bba/second-semester/dbms/u8-advanced-topics/parallel-and-distributed-databases.webp

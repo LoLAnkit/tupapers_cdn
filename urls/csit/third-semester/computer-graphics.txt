@@ -1,0 +1,58 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/computer-graphics-application-areas.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/frame-buffer-memory-layout.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/machine-independent-graphics-stack.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/raster-scan-display-architecture.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/raster-vs-vector-display.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u1-introduction/refresh-rate-and-frame-update.webp
+
+## Unit 2 - Scan Conversion Algorithm
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u2-scan-conversion-algorithm/boundary-fill-versus-flood-fill.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u2-scan-conversion-algorithm/bresenham-pixel-decision.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u2-scan-conversion-algorithm/dda-versus-bresenham-raster-path.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u2-scan-conversion-algorithm/mid-point-circle-symmetry.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u2-scan-conversion-algorithm/mid-point-ellipse-regions.webp
+
+## Unit 3 - Two Dimensional Geometric Transformations
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u3-two-dimensional-geometric-transformations/2d-rotation-geometry.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u3-two-dimensional-geometric-transformations/composite-transformation-sequence.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u3-two-dimensional-geometric-transformations/line-clipping-window.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u3-two-dimensional-geometric-transformations/reflection-about-arbitrary-line.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u3-two-dimensional-geometric-transformations/sutherland-hodgman-polygon-clipping.webp
+
+## Unit 4 - Three Dimensional Geometric Transformation
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u4-three-dimensional-geometric-transformation/3d-viewing-pipeline.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u4-three-dimensional-geometric-transformation/orthographic-projection.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u4-three-dimensional-geometric-transformation/parallel-oblique-perspective-rays.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u4-three-dimensional-geometric-transformation/projection-family-tree.webp
+
+## Unit 5 - 3d Objects Representation
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u5-3d-objects-representation/b-spline-local-control.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u5-3d-objects-representation/cubic-bezier-construction.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u5-3d-objects-representation/polygon-mesh-and-tables.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u5-3d-objects-representation/wireframe-3d-representation.webp
+
+## Unit 6 - Solid Modeling
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u6-solid-modeling/boundary-versus-spatial-partitioning.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u6-solid-modeling/octree-decomposition.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u6-solid-modeling/sweep-representation.webp
+
+## Unit 7 - Visible Surface Detections
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u7-visible-surface-detections/painters-depth-ordering.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u7-visible-surface-detections/scan-line-visible-surface-method.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u7-visible-surface-detections/z-buffer-operation.webp
+
+## Unit 8 - Illumination Models And Surface Rendering Techniques
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u8-illumination-models-and-surface-rendering-techniques/constant-gouraud-and-phong-shading.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u8-illumination-models-and-surface-rendering-techniques/intensity-attenuation-with-distance.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u8-illumination-models-and-surface-rendering-techniques/phong-illumination-components.webp
+
+## Unit 9 - Introduction To Virtual Reality
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u9-introduction-to-virtual-reality/types-of-vr-systems.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u9-introduction-to-virtual-reality/vr-in-education.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u9-introduction-to-virtual-reality/vr-system-components.webp
+
+## Unit 10 - Introduction To Opengl
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u10-introduction-to-opengl/opengl-callback-event-loop.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u10-introduction-to-opengl/opengl-color-state.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-graphics/u10-introduction-to-opengl/opengl-primitive-drawing.webp

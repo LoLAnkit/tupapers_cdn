@@ -1,0 +1,36 @@
+## Unit 1 - What Is Technical Writing
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u1-what-is-technical-writing/characteristics-of-technical-writing.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u1-what-is-technical-writing/editing-for-clarity.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u1-what-is-technical-writing/focus-on-the-reader.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u1-what-is-technical-writing/technical-vs-academic-writing.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u1-what-is-technical-writing/the-technical-writer.webp
+
+## Unit 2 - Audience And Purpose
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u2-audience-and-purpose/adapting-scope-and-medium.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u2-audience-and-purpose/determining-document-purpose.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u2-audience-and-purpose/meeting-the-audience-s-needs.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u2-audience-and-purpose/primary-and-secondary-audiences.webp
+
+## Unit 3 - Writing Process
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u3-writing-process/drafting-and-revising.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u3-writing-process/planning-and-prewriting.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u3-writing-process/the-technical-writing-process.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u3-writing-process/writing-collaboratively.webp
+
+## Unit 4 - Brief Correspondence
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u4-brief-correspondence/audience-in-correspondence.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u4-brief-correspondence/standard-memo-elements.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u4-brief-correspondence/structuring-a-professional-e-mail.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u4-brief-correspondence/text-messages-vs-e-mails.webp
+
+## Unit 5 - Document Design And Graphics
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u5-document-design-and-graphics/key-principles-of-document-design.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u5-document-design-and-graphics/mapping-processes-with-flowcharts.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u5-document-design-and-graphics/presenting-numerical-data.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u5-document-design-and-graphics/tracking-schedules-with-gantt-charts.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u5-document-design-and-graphics/typography-and-visual-hierarchy.webp
+
+## Unit 6 - Writing For The Web
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u6-writing-for-the-web/organizing-web-pages.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u6-writing-for-the-web/wikis-versus-blogs.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/technical-writing/u6-writing-for-the-web/writing-text-for-the-web.webp

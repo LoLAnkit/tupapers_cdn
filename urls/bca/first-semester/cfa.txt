@@ -1,0 +1,60 @@
+## Unit 1 - Introduction To Computer
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/application-areas-of-computers.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/computer-characteristics-map.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/computer-generations-timeline.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/computer-system-anatomy.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/input-process-output-cycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/types-of-computers-by-principle.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u1-introduction-to-computer/types-of-computers-by-size.webp
+
+## Unit 2 - Computer Hardware
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/basic-computer-organization.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/bios-cmos-smps-startup-relationship.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/cpu-internal-structure.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/memory-hierarchy-pyramid.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/motherboard-component-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/sram-and-dram-cell-concept.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u2-computer-hardware/system-bus-structure.webp
+
+## Unit 3 - Computer Software
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/language-translation-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/operating-system-as-resource-manager.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/operating-system-types-map.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/software-classification-tree.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/utility-software-roles.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u3-computer-software/virus-infection-and-prevention-cycle.webp
+
+## Unit 4 - Database Management System
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/data-mining-big-data-pipeline.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/data-warehouse-etl-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/database-models-overview.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/database-system-architecture.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/dbms-environment.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u4-database-management-system/relational-model-relationships.webp
+
+## Unit 5 - Computer Network And Internet
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/lan-topologies.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/network-devices-small-network.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/network-types-by-coverage.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/osi-seven-layer-model.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/transmission-media.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/transmission-modes.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u5-computer-network-and-internet/web-dns-client-server-flow.webp
+
+## Unit 6 - Computer Security
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/digital-signature-process.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/firewall-ids-placement.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/malware-family-map.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/security-policy-awareness-cycle.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/security-threat-attack-path.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/symmetric-asymmetric-cryptography-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u6-computer-security/user-authentication-factors.webp
+
+## Unit 7 - Contemporary Technology
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/ai-application-landscape.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/basic-neural-network.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/blockchain-structure.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/blockchain-transaction-flow.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/iot-cloud-computing-architecture.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/machine-learning-workflow.webp
+https://cdn.tupapers.com/course/bca/first-semester/cfa/u7-contemporary-technology/virtual-reality-vs-augmented-reality.webp

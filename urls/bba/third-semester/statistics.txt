@@ -1,0 +1,74 @@
+## Unit 1 - Describing Data Using Graphs And Tables
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/histogram-and-class-frequencies.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/less-than-cumulative-ogive.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/more-than-cumulative-ogive.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/multiple-bar-group-comparisons.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/ordered-stem-and-leaf-plot.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/pie-chart-sector-proportions.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/simple-bar-category-comparison.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u1-describing-data-using-graphs-and-tables/sub-divided-bar-components.webp
+
+## Unit 2 - Describing Data Using Numerical Measures
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/box-whisker-distribution-shape.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/five-number-summary-landmarks.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/left-and-right-skewness.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/mean-median-mode-positions.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/quartiles-and-percentile-landmarks.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/range-and-quartile-deviation.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/relative-variation-across-groups.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u2-describing-data-using-numerical-measures/three-kurtosis-curve-shapes.webp
+
+## Unit 3 - Simple Linear Correlation Analysis
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u3-simple-linear-correlation-analysis/covariance-quadrants-around-means.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u3-simple-linear-correlation-analysis/explained-and-unexplained-variation.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u3-simple-linear-correlation-analysis/probable-error-decision-thresholds.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u3-simple-linear-correlation-analysis/scatter-plot-correlation-patterns.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u3-simple-linear-correlation-analysis/spearman-rank-order-connections.webp
+
+## Unit 4 - Simple Linear Regression Analysis
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/bivariate-frequencies-and-regression.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/least-squares-residual-squares.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/line-of-best-fit.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/residual-patterns-and-assumptions.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/simple-linear-regression-model.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/slope-and-intercept-meaning.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u4-simple-linear-regression-analysis/two-regression-lines-intersection.webp
+
+## Unit 5 - Probability
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u5-probability/addition-law-overlap-correction.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u5-probability/conditional-probability-restricted-universe.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u5-probability/overlapping-events-in-sample-space.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u5-probability/sequential-draw-probability-branches.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u5-probability/two-dice-sample-space.webp
+
+## Unit 6 - Probability Distributions
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/binomial-probability-mass-function.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/binomial-success-failure-trials.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/normal-curve-and-standard-deviations.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/observed-and-fitted-binomial-frequencies.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/poisson-event-count-distribution.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u6-probability-distributions/z-scores-and-shaded-probability.webp
+
+## Unit 7 - Sampling Theory
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/central-limit-theorem-progression.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/population-sample-selection.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/probability-and-nonprobability-sampling.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/random-sampling-selection-patterns.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/sampling-and-nonsampling-error-sources.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u7-sampling-theory/standard-error-versus-sample-size.webp
+
+## Unit 8 - Estimation
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/bias-and-efficiency-of-estimators.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/confidence-level-central-area.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/consistency-with-increasing-sample-size.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/mean-and-proportion-intervals.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/point-estimate-and-interval.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u8-estimation/sample-size-and-precision-tradeoff.webp
+
+## Unit 9 - Introduction To Hypothesis Testing
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/critical-value-versus-p-value.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/one-tailed-critical-region.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/steps-in-hypothesis-testing.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/testing-difference-of-means.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/testing-difference-of-proportions.webp
+https://cdn.tupapers.com/course/bba/third-semester/statistics/u9-introduction-to-hypothesis-testing/two-tailed-critical-regions.webp

@@ -1,0 +1,49 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/agency-problem-relationships.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/business-ethics-and-social-responsibility.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/financial-decision-cycle.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/financial-management-scope-map.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/financial-manager-responsibilities.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u1-introduction/forms-of-business-organization.webp
+
+## Unit 2 - Financial Planning And Forecasting
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u2-financial-planning-and-forecasting/forecasting-to-afn-flow.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u2-financial-planning-and-forecasting/full-capacity-adjustment.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u2-financial-planning-and-forecasting/planning-hierarchy.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u2-financial-planning-and-forecasting/regression-forecasting.webp
+
+## Unit 3 - Capital Budgeting
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u3-capital-budgeting/capital-budgeting-process.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u3-capital-budgeting/npv-profile-and-irr.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u3-capital-budgeting/project-cash-flow-timeline.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u3-capital-budgeting/unequal-life-project-comparison.webp
+
+## Unit 4 - Risk Return And Portfolio Theory
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u4-risk-return-and-portfolio-theory/diversification-effect.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u4-risk-return-and-portfolio-theory/efficient-frontier.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u4-risk-return-and-portfolio-theory/risk-and-return-distribution.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u4-risk-return-and-portfolio-theory/security-market-line-capm.webp
+
+## Unit 5 - Capital Structure And Leverage
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u5-capital-structure-and-leverage/break-even-chart.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u5-capital-structure-and-leverage/ebit-eps-indifference-chart.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u5-capital-structure-and-leverage/operating-and-financial-leverage-cascade.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u5-capital-structure-and-leverage/optimal-capital-structure.webp
+
+## Unit 6 - Current Assets Management
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u6-current-assets-management/cash-conversion-cycle.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u6-current-assets-management/credit-policy-evaluation.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u6-current-assets-management/eoq-cost-curves.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u6-current-assets-management/inventory-sawtooth-and-reorder-point.webp
+
+## Unit 7 - Dividend Policy
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u7-dividend-policy/dividend-decision-flow.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u7-dividend-policy/dividend-versus-retention-trade-off.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u7-dividend-policy/stock-dividend-versus-stock-split.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u7-dividend-policy/stock-repurchase-flow.webp
+
+## Unit 8 - Multinational Financial Management
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u8-multinational-financial-management/cross-rate-triangle.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u8-multinational-financial-management/multinational-cash-flow-network.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u8-multinational-financial-management/ppp-and-interest-rate-parity.webp
+https://cdn.tupapers.com/course/bbm/fourth-semester/financial-management/u8-multinational-financial-management/spot-versus-forward-rates.webp

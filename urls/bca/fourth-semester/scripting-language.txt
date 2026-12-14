@@ -1,0 +1,65 @@
+## Unit 1 - Client Side Scripting
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/array-iteration-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/branching-and-loop-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/browser-object-relationships.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/client-side-request-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/dom-tree-structure.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/embedded-script-locations.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/event-handling-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/function-call-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u1-client-side-scripting/validation-decision-flow.webp
+
+## Unit 2 - Mysql
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/aggregate-grouping-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/database-connection-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/delete-target-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/insert-operation-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/join-relationship-map.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/select-query-pipeline.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/subquery-execution-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/update-target-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u2-mysql/where-filter-logic.webp
+
+## Unit 3 - Object Oriented Programming In Php
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/class-object-relationship.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/constructor-destructor-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/encapsulation-access-boundary.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/exception-handling-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/inheritance-hierarchy.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/overriding-dispatch-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/polymorphic-method-calls.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/properties-methods-anatomy.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u3-object-oriented-programming-in-php/static-member-sharing.webp
+
+## Unit 4 - Ajax Asynchronous Javascript And Xml
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/ajax-database-lookup.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/ajax-error-branches.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/ajax-php-data-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/ajax-request-response-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/ajax-state-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/php-response-handling.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/synchronous-async-comparison.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u4-ajax-asynchronous-javascript-and-xml/unique-value-check.webp
+
+## Unit 5 - Jquery Joomla Wordpress Administrator Level
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/datepicker-interaction.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/element-manipulation-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/extension-architecture.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/hide-show-state-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/joomla-installation-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/joomla-mvc-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/module-structure-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/post-publishing-workflow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u5-jquery-joomla-wordpress-administrator-level/wordpress-theme-structure.webp
+
+## Unit 6 - Php
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/cookie-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/file-handling-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/form-submission-pipeline.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/get-request-anatomy.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/php-array-structures.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/php-control-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/php-email-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/post-request-anatomy.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/session-state-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/scripting-language/u6-php/upload-validation-flow.webp

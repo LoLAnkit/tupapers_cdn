@@ -1,0 +1,52 @@
+## Unit 1 - Set Theory
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/cartesian-product-as-ordered-pairs.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/power-set-structure.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/set-identities-proof-methods.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/set-notation-comparison.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/set-relationships-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/symmetric-difference-illustrated.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u1-set-theory/venn-diagram-operations.webp
+
+## Unit 2 - Logic And Propositional Calculus
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/de-morgans-laws-visualized.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/logical-connectives-summary.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/proof-methods-comparison.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/rules-of-inference-flowchart.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/tautology-vs-contradiction-vs-contingency.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u2-logic-and-propositional-calculus/truth-table-construction-process.webp
+
+## Unit 3 - Relations And Functions
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/binary-relation-representations.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/equivalence-relation-and-classes.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/function-composition-pipeline.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/hasse-diagram-for-partial-order.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/properties-of-binary-relations.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u3-relations-and-functions/types-of-functions.webp
+
+## Unit 4 - Mathematical Reasoning And Proof Techniques
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u4-mathematical-reasoning-and-proof-techniques/mathematical-induction-structure.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u4-mathematical-reasoning-and-proof-techniques/recursive-definition-unrolling.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u4-mathematical-reasoning-and-proof-techniques/strong-vs-weak-induction.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u4-mathematical-reasoning-and-proof-techniques/structural-induction-on-trees.webp
+
+## Unit 5 - Combinatorics And Counting Principles
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u5-combinatorics-and-counting-principles/inclusion-exclusion-for-two-and-three-sets.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u5-combinatorics-and-counting-principles/permutation-vs-combination.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u5-combinatorics-and-counting-principles/pigeonhole-principle.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u5-combinatorics-and-counting-principles/rule-of-sum-and-product.webp
+
+## Unit 6 - Graph Theory And Trees
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/bfs-vs-dfs-traversal.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/graph-terminology-reference.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/graph-types-taxonomy.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/m-ary-to-binary-tree-conversion.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/tree-representations.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/tree-traversal-order.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u6-graph-theory-and-trees/warshall-algorithm-flowchart.webp
+
+## Unit 7 - Algebraic Structures
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u7-algebraic-structures/algebraic-structures-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u7-algebraic-structures/automata-theory-state-diagram.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u7-algebraic-structures/boolean-algebra-duality.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u7-algebraic-structures/group-axioms-on-integers.webp
+https://cdn.tupapers.com/course/bca/second-semester/discrete-structure/u7-algebraic-structures/logic-circuit-from-boolean-expression.webp

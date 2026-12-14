@@ -1,0 +1,65 @@
+## Unit 1 - Introduction To Simulation 6 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/a-bank-system-boundary.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/discrete-and-continuous-states.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/heat-along-a-rod.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/mechanical-and-electrical-analogy.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/phases-of-simulation-study.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/physical-and-mathematical-models.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u1-introduction-to-simulation-6-hours/spring-mass-damper-model.webp
+
+## Unit 2 - Simulation Of Continuous And Discrete System 7 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/analog-spring-system-simulator.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/clock-and-queue-events.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/digital-analog-simulator-exchange.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/gathering-queue-statistics.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/hybrid-temperature-control.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/monte-carlo-demand-samples.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/patterns-of-arrival-processes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u2-simulation-of-continuous-and-discrete-system-7-hours/thermostat-feedback-loop.webp
+
+## Unit 3 - Queuing System 6 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/anatomy-of-a-queue.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/arrival-and-service-rates.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/computer-service-queue-network.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/queue-and-system-time.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/reading-kendall-queue-notation.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u3-queuing-system-6-hours/single-and-multiple-servers.webp
+
+## Unit 4 - Markov Chains 2 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u4-markov-chains-2-hours/current-state-determines-next.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u4-markov-chains-2-hours/evolving-state-probabilities.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u4-markov-chains-2-hours/two-state-markov-chain.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u4-markov-chains-2-hours/two-step-transition-paths.webp
+
+## Unit 5 - Random Numbers 7 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/acceptance-rejection-sampling.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/autocorrelation-at-a-lag.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/four-digit-poker-patterns.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/inverse-transform-sampling.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/kolmogorov-smirnov-comparison.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/linear-congruential-sequence.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/middle-square-number-generation.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u5-random-numbers-7-hours/uniformity-and-independence.webp
+
+## Unit 6 - Verification And Validation 4 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u6-verification-and-validation-4-hours/calibrating-model-parameters.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u6-verification-and-validation-4-hours/comparing-model-and-reality.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u6-verification-and-validation-4-hours/model-accreditation-decision.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u6-verification-and-validation-4-hours/three-steps-of-validation.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u6-verification-and-validation-4-hours/tracing-model-logic.webp
+
+## Unit 7 - Analysis Of Simulation Output 4 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/confidence-interval-for-mean.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/eliminating-initial-transient-bias.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/estimating-from-replications.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/independent-simulation-replications.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/inside-one-simulation-run.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u7-analysis-of-simulation-output-4-hours/two-sided-hypothesis-test.webp
+
+## Unit 8 - Simulation Of Computer Systems 9 Hours
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/coffee-shop-eight-hour-run.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/mark-and-tabulate-time.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/routing-inspected-parts.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/single-server-gpss-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/storage-for-parallel-clerks.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/simulation-and-modeling/u8-simulation-of-computer-systems-9-hours/supply-store-gpss-model.webp

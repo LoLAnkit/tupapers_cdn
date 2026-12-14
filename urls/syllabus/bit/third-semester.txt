@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bit/third-semester/data-structures-and-algorithms.pdf
+https://cdn.tupapers.com/syllabus/bit/third-semester/database-management-system.pdf
+https://cdn.tupapers.com/syllabus/bit/third-semester/numerical-methods.pdf
+https://cdn.tupapers.com/syllabus/bit/third-semester/operating-systems.pdf
+https://cdn.tupapers.com/syllabus/bit/third-semester/principles-of-management.pdf

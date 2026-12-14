@@ -1,0 +1,45 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/digital-divide-and-exclusion.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/digital-service-delivery-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/government-interaction-types.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/inclusive-service-access-channels.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/paper-and-digital-workflows.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/public-grievance-resolution-loop.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u1-introduction/scope-of-digital-governance.webp
+
+## Unit 2 - E Governance Models
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/citizen-mobilization-network.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/comparative-governance-analysis.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/critical-information-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/five-governance-maturity-levels.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/interactive-service-feedback-loop.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/models-enable-good-governance.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/one-to-many-broadcasting.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u2-e-governance-models/realized-level-sublevels.webp
+
+## Unit 3 - E Governance Infrastructure Stages In Evaluation And Strategies For Success
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/e-readiness-building-blocks.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/evolution-of-digital-services.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/government-computing-infrastructure.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/government-data-system-backbone.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/human-readiness-development-cycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/institutional-roles-and-coordination.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/interoperable-government-service-exchange.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u3-e-governance-infrastructure-stages-in-evaluation-and-strategies-for-success/shared-government-cloud-services.webp
+
+## Unit 4 - Applications Of Data Warehousing And Data Mining In Government
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u4-applications-of-data-warehousing-and-data-mining-in-government/agricultural-data-decision-support.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u4-applications-of-data-warehousing-and-data-mining-in-government/census-data-analysis-cube.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u4-applications-of-data-warehousing-and-data-mining-in-government/essential-commodity-price-monitoring.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u4-applications-of-data-warehousing-and-data-mining-in-government/rural-development-priority-mapping.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u4-applications-of-data-warehousing-and-data-mining-in-government/warehouse-to-mining-pipeline.webp
+
+## Unit 5 - Case Studies
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/community-radio-internet-bridge.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/computerized-property-registration-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/local-government-service-workflow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/nagarik-app-service-integration.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/national-governance-implementation-roadmap.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/nationwide-government-network.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/one-stop-citizen-services.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/e-governance/u5-case-studies/reservoir-information-monitoring-system.webp

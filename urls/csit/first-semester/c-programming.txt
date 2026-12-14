@@ -1,0 +1,97 @@
+## Unit 1 - Problem Solving With Computer
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/algorithm-to-flowchart.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/c-build-pipeline.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/c-program-anatomy.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/core-flowchart-symbols.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/debugging-cycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/problem-solving-workflow.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/source-to-executable-files.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u1-problem-solving-with-computer/testing-and-documentation-flow.webp
+
+## Unit 2 - Elements Of C
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/c-data-type-hierarchy.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/c-token-categories.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/constants-and-literals.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/delimiter-roles-in-code.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/element-level-program-structure.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/executing-a-c-program.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/expression-statement-breakdown.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u2-elements-of-c/variable-name-value-address.webp
+
+## Unit 3 - Input And Output
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u3-input-and-output/conversion-specification-anatomy.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u3-input-and-output/formatted-i-o-conversion.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u3-input-and-output/reading-a-character.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u3-input-and-output/standard-i-o-streams.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u3-input-and-output/writing-a-character.webp
+
+## Unit 4 - Operators And Expression
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/associativity-direction.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/bitwise-operator-effects.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/expression-evaluation-tree.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/increment-decrement-states.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/logical-operator-outcomes.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/operator-precedence-ladder.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/sizeof-memory-view.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u4-operators-and-expression/ternary-operator-decision.webp
+
+## Unit 5 - Control Statement
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u5-control-statement/break-and-continue-paths.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u5-control-statement/conditional-decision-paths.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u5-control-statement/exit-function-termination.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u5-control-statement/if-else-branching-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u5-control-statement/loop-control-structures.webp
+
+## Unit 6 - Arrays
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/array-initialization-states.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/core-string-functions.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/indexed-array-memory.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/matrix-memory-representation.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/null-character-boundary.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/one-and-two-dimensional-arrays.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/reading-writing-strings.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u6-arrays/string-and-null-terminator.webp
+
+## Unit 7 - Functions
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/function-arguments-and-return.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/local-and-global-variables.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/passing-arrays-to-functions.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/passing-strings-to-functions.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/prototype-call-definition-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/recursive-call-stack.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/value-versus-address-passing.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u7-functions/variable-scope-visibility.webp
+
+## Unit 8 - Structure And Union
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/array-of-structure-records.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/nested-structure-containment.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/passing-structure-arrays.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/passing-structure-to-function.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/pointer-to-structure-access.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/structure-record-layout.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/structure-versus-union-memory.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u8-structure-and-union/union-shared-storage.webp
+
+## Unit 9 - Pointers
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/address-and-dereference-operators.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/chain-of-pointers.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/dynamic-allocation-lifecycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/function-returning-a-pointer.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/pointer-arithmetic-steps.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/pointer-function-arguments.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/pointers-and-arrays-mapping.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u9-pointers/pointers-and-structures.webp
+
+## Unit 10 - File Handling In C
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u10-file-handling-in-c/file-error-handling.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u10-file-handling-in-c/file-open-use-close.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u10-file-handling-in-c/file-read-write-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u10-file-handling-in-c/file-stream-concept.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u10-file-handling-in-c/random-file-positioning.webp
+
+## Unit 11 - Introduction To Graphics
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u11-introduction-to-graphics/basic-graphics-functions.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u11-introduction-to-graphics/graphics-initialization-sequence.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u11-introduction-to-graphics/graphics-modes-and-resolution.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u11-introduction-to-graphics/graphics-screen-coordinates.webp
+https://cdn.tupapers.com/course/csit/first-semester/c-programming/u11-introduction-to-graphics/rectangle-circle-parameters.webp

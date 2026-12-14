@@ -1,0 +1,45 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/bresenham-pixel-selection.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/circle-and-ellipse-symmetry.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/color-crt-display-methods.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/dda-line-rasterization.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/display-system-architectures.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/flood-versus-boundary-fill.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/four-and-eight-connectivity.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u1-introduction/random-versus-raster-scan.webp
+
+## Unit 2 - Two Dimensional And Three Dimensional Transformations
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/fixed-point-transformations.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/homogeneous-coordinate-mapping.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/order-of-composite-transformations.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/reflection-and-shear-effects.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/three-dimensional-axis-rotations.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u2-two-dimensional-and-three-dimensional-transformations/three-dimensional-shape-transformations.webp
+
+## Unit 3 - Clipping
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/cohen-sutherland-clipping-trace.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/cohen-sutherland-region-codes.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/line-clipping-visibility-cases.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/polygon-clipping-edge-cases.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/successive-polygon-boundary-passes.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/two-dimensional-viewing-pipeline.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u3-clipping/window-to-viewport-mapping.webp
+
+## Unit 4 - Visible Surface Determination And Computer Graphics Algorithm
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/back-face-normal-test.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/depth-and-frame-buffers.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/image-and-object-space.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/intersecting-polygon-depth-conflict.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/painter-algorithm-rendering-order.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/rgb-and-cmy-mixing.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/scan-line-surface-visibility.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u4-visible-surface-determination-and-computer-graphics-algorithm/yiq-color-signal-components.webp
+
+## Unit 5 - Animation And Virtual Reality
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/animation-mask-layer-effect.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/animation-sequence-development.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/flash-workspace-and-stage.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/keyframes-and-animation-tweening.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/timeline-layers-and-visibility.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/virtual-reality-feedback-loop.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-graphics-and-animations/u5-animation-and-virtual-reality/virtual-reality-immersion-types.webp

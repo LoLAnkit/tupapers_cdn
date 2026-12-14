@@ -1,0 +1,65 @@
+## Unit 1 - Introduction To Dbms
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/banking-transaction-data-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/centralized-data-sharing-architecture.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/college-records-data-connections.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/controlled-concurrent-data-updates.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/hospital-patient-record-journey.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/online-shopping-order-journey.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/recovery-after-system-failure.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u1-introduction-to-dbms/redundancy-before-and-after-dbms.webp
+
+## Unit 2 - Database Design Architecture And Model
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/database-design-process-stages.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/er-model-to-relations.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/four-database-model-structures.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/logical-and-physical-independence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/strong-and-weak-entities.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u2-database-design-architecture-and-model/three-level-database-architecture.webp
+
+## Unit 3 - Relational Database Model
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/anatomy-of-a-relation.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/composite-key-in-enrollment.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/natural-and-outer-join-results.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/primary-and-foreign-keys.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/relational-schema-connections.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u3-relational-database-model/selection-and-projection-results.webp
+
+## Unit 4 - Database Normalization
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/bcnf-determinant-requirement.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/first-normal-form-conversion.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/fourth-normal-form-separation.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/functional-dependency-arrows.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/second-normal-form-decomposition.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u4-database-normalization/third-normal-form-decomposition.webp
+
+## Unit 5 - Creating And Altering Database And Tables Sql
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/alter-table-column-changes.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/alter-table-constraint-changes.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/create-database-command-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/dropping-tables-and-databases.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/foreign-key-constraint-link.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u5-creating-and-altering-database-and-tables-sql/table-keys-and-constraints.webp
+
+## Unit 6 - Manipulating And Querying Data
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/group-by-aggregate-process.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/insert-row-into-table.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/nested-subquery-execution-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/sql-join-match-patterns.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/views-over-base-tables.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u6-manipulating-and-querying-data/where-clause-row-filtering.webp
+
+## Unit 7 - Developing Stored Procedures Dml Triggers And Indexing
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/ordered-index-search-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/procedure-input-output-parameters.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/procedure-return-control-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/stored-procedure-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/transaction-commit-and-rollback.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u7-developing-stored-procedures-dml-triggers-and-indexing/trigger-execution-sequence.webp
+
+## Unit 8 - Query Processing And Security
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/discretionary-access-permissions.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/encryption-decryption-data-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/join-execution-plan-tree.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/optimized-query-plan-rewrite.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/query-plan-cost-comparison.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/dbms/u8-query-processing-and-security/sql-query-processing-pipeline.webp

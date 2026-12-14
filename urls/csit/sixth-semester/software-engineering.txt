@@ -1,0 +1,80 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u1-introduction/four-engineering-activities-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u1-introduction/team-development-and-release-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u1-introduction/web-application-request-architecture.webp
+
+## Unit 2 - Software Processes
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/component-reuse-integration-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/incremental-software-growth.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/process-improvement-evaluation-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/prototype-feedback-iterations.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/software-process-feedback-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/staged-customer-deliveries.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u2-software-processes/waterfall-phase-sequence.webp
+
+## Unit 3 - Agile Software Development
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u3-agile-software-development/agile-iteration-feedback-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u3-agile-software-development/agile-roles-and-backlog-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u3-agile-software-development/continuous-integration-build-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u3-agile-software-development/scrum-sprint-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u3-agile-software-development/sequential-versus-iterative-timelines.webp
+
+## Unit 4 - Requirements Engineering
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/requirements-change-control-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/requirements-engineering-activities-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/requirements-traceability-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/requirements-validation-checkpoints.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/stakeholder-elicitation-channels.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u4-requirements-engineering/user-to-system-requirement-refinement.webp
+
+## Unit 5 - System Modeling
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/booking-class-relationships.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/booking-sequence-message-exchange.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/platform-independent-model-transformation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/reservation-activity-decision-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/reservation-use-case-relationships.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/system-boundary-context-view.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u5-system-modeling/ticket-booking-state-changes.webp
+
+## Unit 6 - Architectural Design
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/four-plus-one-views.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/layered-architecture-request-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/pipe-filter-processing-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/quality-tradeoff-design-choices.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/shared-repository-data-exchanges.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u6-architectural-design/three-tier-web-application.webp
+
+## Unit 7 - Design And Implementation
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/collaborating-booking-design-objects.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/implementation-environment-separation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/observer-pattern-notification-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/open-source-contribution-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/requirements-to-object-design.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u7-design-and-implementation/singleton-instance-access-structure.webp
+
+## Unit 8 - Software Testing
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/acceptance-testing-with-customers.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/development-testing-integration-stages.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/red-green-refactor-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/release-testing-decision-gates.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/software-inspection-review-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/testing-levels-and-progression.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u8-software-testing/verification-versus-validation-paths.webp
+
+## Unit 9 - Software Evolution
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u9-software-evolution/legacy-system-modernization-options.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u9-software-evolution/maintenance-change-handling-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u9-software-evolution/software-evolution-request-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u9-software-evolution/software-maintenance-type-examples.webp
+
+## Unit 10 - Software Management
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/cocomo-effort-and-schedule-inputs.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/configuration-change-control-lifecycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/milestone-gantt-timeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/project-management-control-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/project-plan-baseline-structure.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/quality-assurance-review-gates.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/risk-assessment-probability-matrix.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/schedule-dependency-network.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/software-effort-estimation-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/software-engineering/u10-software-management/version-control-merge-workflow.webp

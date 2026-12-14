@@ -1,0 +1,66 @@
+## Unit 1 - Binary Systems
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/binary-positional-weights.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/complement-subtraction-steps.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/decimal-code-patterns.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/gray-code-one-bit-changes.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/number-base-conversion-paths.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/octal-hex-bit-grouping.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/register-bit-storage.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u1-binary-systems/signed-binary-representations.webp
+
+## Unit 2 - Boolean Algebra And Logic Gates
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/boolean-function-structure.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/core-logic-operations.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/de-morgan-gate-equivalence.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/logic-family-noise-margins.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/logic-family-performance-tradeoffs.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u2-boolean-algebra-and-logic-gates/standard-logic-gate-symbols.webp
+
+## Unit 3 - Simplification Of Boolean Functions
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/four-variable-map-layout.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/k-map-grouping-patterns.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/nand-two-level-realization.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/nor-two-level-realization.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/pos-zero-grouping.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/prime-implicant-selection.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/two-three-variable-adjacency.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u3-simplification-of-boolean-functions/using-don-t-care-cells.webp
+
+## Unit 4 - Combinational Logic
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/code-converter-synthesis.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/combinational-analysis-procedure.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/combinational-design-procedure.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/full-adder-signal-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/full-subtractor-signal-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/multilevel-nand-nor-conversion.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u4-combinational-logic/xor-xnor-input-behavior.webp
+
+## Unit 5 - Combinational Logic With Msi And Lsi
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/bcd-adder-correction-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/decoder-encoder-signal-direction.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/magnitude-comparator-cascade.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/multiplexer-data-selection.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/pal-fixed-or-structure.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/parallel-adder-subtractor-chain.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/pla-programmable-arrays.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u5-combinational-logic-with-msi-and-lsi/rom-address-data-matrix.webp
+
+## Unit 6 - Synchronous And Asynchronous Sequential Logic
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/asynchronous-state-transitions.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/clocked-circuit-analysis-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/d-flip-flop-gate-structure.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/edge-triggering-timing.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/flip-flop-transition-rules.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/race-around-resolution.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/sr-and-d-latches.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u6-synchronous-and-asynchronous-sequential-logic/state-reduction-process.webp
+
+## Unit 7 - Registers And Counters
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/bidirectional-parallel-load-register.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/memory-word-organization.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/modulo-counter-state-cycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/parallel-register-loading.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/ripple-counter-clock-chain.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/ripple-versus-synchronous-timing.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/shift-register-data-modes.webp
+https://cdn.tupapers.com/course/csit/first-semester/digital-logic/u7-registers-and-counters/synchronous-counter-shared-clock.webp

@@ -7,6 +7,8 @@ export interface UploadArgs {
   key: string;
   body: Buffer;
   contentType: string;
+  contentDisposition?: string;
+  createOnly?: boolean;
   /** Defaults to the immutable 1-year cache header. */
   cacheControl?: string;
 }
@@ -18,6 +20,8 @@ export async function uploadObject(args: UploadArgs): Promise<void> {
       Key: args.key,
       Body: args.body,
       ContentType: args.contentType,
+      ContentDisposition: args.contentDisposition,
+      IfNoneMatch: args.createOnly ? "*" : undefined,
       CacheControl: args.cacheControl ?? CACHE_CONTROL,
     }),
   );

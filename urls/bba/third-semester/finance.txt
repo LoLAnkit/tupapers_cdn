@@ -1,0 +1,77 @@
+## Unit 1 - Introduction To Finance
+https://cdn.tupapers.com/course/bba/third-semester/finance/u1-introduction-to-finance/corporate-cash-flow-cycle.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u1-introduction-to-finance/finance-decision-connections.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u1-introduction-to-finance/finance-reporting-structure.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u1-introduction-to-finance/profit-versus-wealth-timing.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u1-introduction-to-finance/shareholder-wealth-drivers.webp
+
+## Unit 2 - Financial Environment
+https://cdn.tupapers.com/course/bba/third-semester/finance/u2-financial-environment/depository-financial-intermediation.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u2-financial-environment/direct-and-indirect-financing.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u2-financial-environment/market-instruments-by-maturity.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u2-financial-environment/primary-and-secondary-markets.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u2-financial-environment/treasury-bill-cash-flows.webp
+
+## Unit 3 - Analysis Of Financial Statements
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/cash-flow-activity-routes.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/common-size-statement-analysis.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/du-pont-ratio-tree.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/liquidity-and-current-obligations.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/ratio-benchmarking-across-firms.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u3-analysis-of-financial-statements/three-statements-together.webp
+
+## Unit 4 - Interest Rates
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/expectations-theory-yield-construction.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/forward-rates-from-spot-rates.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/inflation-and-market-rates.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/liquidity-preference-theory-curve.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/nominal-interest-rate-components.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/segmented-market-yield-patterns.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u4-interest-rates/yield-curve-shape-comparison.webp
+
+## Unit 5 - Time Value Of Money
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/cash-flow-timing-comparison.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/compounding-frequency-growth-curves.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/interest-rate-and-time-sensitivity.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/loan-amortization-payment-components.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/loan-balance-reduction-schedule.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/ordinary-versus-due-annuities.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/perpetuity-payment-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/present-and-future-value-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u5-time-value-of-money/uneven-cash-flow-discounting.webp
+
+## Unit 6 - Bond Valuation
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/basic-bond-cash-flow-pattern.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/bond-price-yield-curve.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/current-and-capital-gain-yields.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/finite-maturity-coupon-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/perpetual-bond-payment-stream.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/premium-discount-pull-to-par.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/semiannual-coupon-payment-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/yield-to-call-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u6-bond-valuation/zero-coupon-bond-timeline.webp
+
+## Unit 7 - Stock Valuation
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/constant-growth-dividend-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/free-cash-flow-firm-valuation.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/nonconstant-dividend-growth-stages.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/preferred-dividend-valuation-stream.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/required-stock-return-components.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/stock-holding-period-cash-flows.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u7-stock-valuation/zero-growth-dividend-stream.webp
+
+## Unit 8 - Cost Of Capital
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/capital-investment-hurdle-rate.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/debt-tax-shield-effect.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/flotation-costs-and-proceeds.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/retained-versus-issued-equity.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/risk-and-capital-costs.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u8-cost-of-capital/weighted-cost-capital-mix.webp
+
+## Unit 9 - Working Capital
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/cash-conversion-cycle-timeline.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/cash-cycle-reduction-levers.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/gross-and-net-working-capital.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/operating-cycle-activity-flow.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/permanent-and-temporary-capital.webp
+https://cdn.tupapers.com/course/bba/third-semester/finance/u9-working-capital/working-capital-funding-gap.webp

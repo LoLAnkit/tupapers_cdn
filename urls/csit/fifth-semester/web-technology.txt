@@ -1,0 +1,59 @@
+## Unit 1 - Introduction 3 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/client-and-server-scripting.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/client-server-architecture-tiers.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/how-browsers-assemble-pages.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/http-request-and-response.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/internet-and-intranet-boundaries.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/participation-across-web-generations.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/parts-of-a-url.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u1-introduction-3-hrs/static-and-dynamic-pages.webp
+
+## Unit 2 - Hyper Text Markup Language 10 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-audio-playback-states.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-canvas-drawing-coordinates.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-document-anatomy.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-form-controls.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-keyboard-event-sequence.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-semantic-page-regions.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/html-table-cell-spanning.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u2-hyper-text-markup-language-10-hrs/nested-html-list-structure.webp
+
+## Unit 3 - Cascading Style Sheets 8 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/block-and-inline-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/box-and-text-shadows.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/class-and-id-matching.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/css-box-model-layers.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/media-query-layout-changes.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/relative-float-and-absolute.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/text-overflow-and-wrapping.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u3-cascading-style-sheets-8-hrs/three-css-insertion-points.webp
+
+## Unit 4 - Client Side Scripting With Javascript 9 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/client-side-form-validation.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/javascript-exception-control-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/jquery-chained-effect-timing.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/jquery-selector-match-sets.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/prompt-input-to-alert.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/regex-pattern-match-boundaries.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/selecting-elements-in-the-dom.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u4-client-side-scripting-with-javascript-9-hrs/window-event-listener-dispatch.webp
+
+## Unit 5 - Ajax And Xml 7 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/ajax-xmlhttprequest-update-flow.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/dtd-element-order-check.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xml-attributes-in-xsd.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xml-document-tree.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xml-namespace-name-resolution.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xml-to-html-with-xslt.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xsd-complex-type-structure.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u5-ajax-and-xml-7-hrs/xsd-simple-type-restrictions.webp
+
+## Unit 6 - Server Side Scripting Using Php 8 Hrs
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/cookies-and-session-continuity.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/database-results-to-page.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/from-form-fields-to-php.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/multiple-row-insert-mapping.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/php-arguments-and-return-values.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/php-classes-objects-and-inheritance.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/php-form-validation-paths.webp
+https://cdn.tupapers.com/course/csit/fifth-semester/web-technology/u6-server-side-scripting-using-php-8-hrs/php-mysql-connection-flow.webp

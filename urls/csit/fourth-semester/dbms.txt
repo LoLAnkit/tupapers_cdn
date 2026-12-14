@@ -1,0 +1,51 @@
+## Unit 1 - Database And Database Users
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/actors-on-the-scene.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/advantages-of-dbms.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/database-system-environment.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/dbms-components-overview.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/file-system-vs-dbms.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u1-database-and-database-users/workers-behind-the-scene.webp
+
+## Unit 2 - Database System Concepts And Architecture
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u2-database-system-concepts-and-architecture/ansi-sparc-three-schema-architecture.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u2-database-system-concepts-and-architecture/categories-of-data-models.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u2-database-system-concepts-and-architecture/client-server-dbms-architecture.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u2-database-system-concepts-and-architecture/data-independence-types.webp
+
+## Unit 3 - Data Modeling Using The Entity Relational Model
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u3-data-modeling-using-the-entity-relational-model/attribute-types.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u3-data-modeling-using-the-entity-relational-model/cardinality-constraints.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u3-data-modeling-using-the-entity-relational-model/er-diagram-notation-reference.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u3-data-modeling-using-the-entity-relational-model/specialization-generalization-hierarchy.webp
+
+## Unit 4 - Relational Data Model And Constraints
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u4-relational-data-model-and-constraints/referential-integrity.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u4-relational-data-model-and-constraints/relational-model-anatomy.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u4-relational-data-model-and-constraints/three-relational-constraints.webp
+
+## Unit 5 - Relational Algebra And Calculus
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u5-relational-algebra-and-calculus/natural-join.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u5-relational-algebra-and-calculus/select-vs-project.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u5-relational-algebra-and-calculus/set-operations-on-relations.webp
+
+## Unit 6 - Sql
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u6-sql/ddl-vs-dml-vs-dcl.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u6-sql/join-types-illustrated.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u6-sql/sql-query-execution-flow.webp
+
+## Unit 7 - Relational Database Design
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u7-relational-database-design/2nf-violation-and-fix.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u7-relational-database-design/er-to-relational-mapping-steps.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u7-relational-database-design/functional-dependency-types.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u7-relational-database-design/normalization-progression.webp
+
+## Unit 8 - Introduction To Transaction Processing Concepts And Theory
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u8-introduction-to-transaction-processing-concepts-and-theory/acid-properties.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u8-introduction-to-transaction-processing-concepts-and-theory/serial-vs-concurrent-schedule.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u8-introduction-to-transaction-processing-concepts-and-theory/transaction-state-diagram.webp
+
+## Unit 9 - Concurrency Control Techniques
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u9-concurrency-control-techniques/concurrency-problems.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u9-concurrency-control-techniques/deadlock.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u9-concurrency-control-techniques/optimistic-vs-multiversion-cc.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/dbms/u9-concurrency-control-techniques/two-phase-locking-phases.webp

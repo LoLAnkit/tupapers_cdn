@@ -1,0 +1,60 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u1-introduction/business-benefits-of-e-commerce.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u1-introduction/e-commerce-anytime-anywhere-access.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u1-introduction/e-commerce-participant-relationships.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u1-introduction/online-purchase-transaction-flow.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u1-introduction/pure-versus-partial-e-commerce.webp
+
+## Unit 2 - E Commerce Business Models And Concepts
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/digital-business-process-transformation.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/e-commerce-business-model-elements.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/e-commerce-business-strategy-shift.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/e-commerce-industry-structure-forces.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/major-b2b-business-models.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u2-e-commerce-business-models-and-concepts/major-b2c-business-models.webp
+
+## Unit 3 - E Commerce Infrastructure The Internet The Web And The Mobile Platforms
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/browser-server-request-cycle.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/internet-and-web-services.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/internet-backbone-access-structure.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/mobile-app-service-architecture.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/packet-switching-and-reassembly.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u3-e-commerce-infrastructure-the-internet-the-web-and-the-mobile-platforms/tcp-ip-protocol-layers.webp
+
+## Unit 4 - E Commerce Security And Payment Systems
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/common-threats-and-defenses.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/digital-payment-method-paths.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/digital-signature-verification-flow.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/e-commerce-security-governance-layers.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/layered-e-commerce-security-controls.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/online-credit-card-payment-flow.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u4-e-commerce-security-and-payment-systems/public-key-encryption-process.webp
+
+## Unit 5 - E Commerce Marketing And Advertising Concepts
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u5-e-commerce-marketing-and-advertising-concepts/digital-customer-purchase-journey.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u5-e-commerce-marketing-and-advertising-concepts/integrated-marketing-channel-mix.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u5-e-commerce-marketing-and-advertising-concepts/marketing-analytics-attribution-flow.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u5-e-commerce-marketing-and-advertising-concepts/online-marketing-conversion-funnel.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u5-e-commerce-marketing-and-advertising-concepts/organic-and-paid-search-results.webp
+
+## Unit 6 - Social Mobile And Local Marketing
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u6-social-mobile-and-local-marketing/geofenced-local-offer-trigger.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u6-social-mobile-and-local-marketing/location-based-marketing-workflow.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u6-social-mobile-and-local-marketing/mobile-marketing-delivery-channels.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u6-social-mobile-and-local-marketing/social-content-sharing-cycle.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u6-social-mobile-and-local-marketing/social-mobile-local-intersection.webp
+
+## Unit 7 - Social Networks Auctions And Portals
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u7-social-networks-auctions-and-portals/e-commerce-portal-service-hub.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u7-social-networks-auctions-and-portals/english-auction-bidding-sequence.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u7-social-networks-auctions-and-portals/online-auction-transaction-lifecycle.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u7-social-networks-auctions-and-portals/online-community-interaction-network.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u7-social-networks-auctions-and-portals/reverse-auction-supplier-competition.webp
+
+## Unit 8 - B2b E Commerce Supply Chain Management And Collaborative Commerce
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/b2b-marketplace-trading-structure.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/b2b-supply-chain-network.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/collaborative-demand-planning-cycle.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/edi-document-exchange-process.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/electronic-procurement-order-cycle.webp
+https://cdn.tupapers.com/course/bba/sixth-semester/ecommerce/u8-b2b-e-commerce-supply-chain-management-and-collaborative-commerce/private-b2b-extranet-connectivity.webp

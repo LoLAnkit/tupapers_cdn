@@ -1,0 +1,41 @@
+## Unit 1 - Introduction To Visualization
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/accessible-color-contrast.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/color-scale-types.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/data-abstraction-structure.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/misleading-visual-perception.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/preattentive-feature-detection.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/table-to-visual-pattern.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u1-introduction-to-visualization/visual-encoding-channels.webp
+
+## Unit 2 - Creating Visual Representations
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u2-creating-visual-representations/data-to-visual-mapping.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u2-creating-visual-representations/interactive-visual-analytics-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u2-creating-visual-representations/mapping-choices-and-effects.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u2-creating-visual-representations/visualization-application-design-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u2-creating-visual-representations/visualization-reference-model.webp
+
+## Unit 3 - Non Spatial Data Visualization
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/graph-layout-and-labeling.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/hierarchical-structure-layouts.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/levels-of-text-representation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/multidimensional-data-views.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/separate-order-and-align.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/single-document-visualizations.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/time-series-pattern-recognition.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u3-non-spatial-data-visualization/word-frequency-to-cloud.webp
+
+## Unit 4 - Spatial Data Visualization
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/dot-and-pixel-maps.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/scalar-field-color-mapping.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/scalar-volume-voxel-structure.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/spatial-marks-and-channels.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/terrain-and-contour-lines.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/vector-field-flow-patterns.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u4-spatial-data-visualization/volume-transfer-function-rendering.webp
+
+## Unit 5 - Software Tools And Data For Visualization
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u5-software-tools-and-data-for-visualization/cereal-nutrient-profile-comparison.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u5-software-tools-and-data-for-visualization/detroit-variable-relationship-matrix.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u5-software-tools-and-data-for-visualization/dow-jones-time-series.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u5-software-tools-and-data-for-visualization/iris-species-feature-patterns.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/data-analysis-and-visualization/u5-software-tools-and-data-for-visualization/tableau-interactive-dashboard-workflow.webp

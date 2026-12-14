@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bca/third-semester/cacs201data-structure-and-algorithms.pdf
+https://cdn.tupapers.com/syllabus/bca/third-semester/cacs203-system-analysis-and-design.pdf
+https://cdn.tupapers.com/syllabus/bca/third-semester/cacs204-oop-in-java.pdf
+https://cdn.tupapers.com/syllabus/bca/third-semester/cacs205-web-technology.pdf
+https://cdn.tupapers.com/syllabus/bca/third-semester/cast202-probability-and-statistics.pdf

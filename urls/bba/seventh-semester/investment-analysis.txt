@@ -1,0 +1,77 @@
+## Unit 1 - Investment Environment
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/financial-asset-category-structure.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/financial-intermediation-capital-flow.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/information-and-price-adjustment.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/investment-decision-process.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/major-financial-market-participants.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/portfolio-monitoring-and-revision.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/primary-and-secondary-market-flows.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u1-investment-environment/real-assets-and-financial-claims.webp
+
+## Unit 2 - Securities Markets
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/bid-ask-order-matching.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/electronic-communication-network-trade-flow.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/initial-margin-financing-structure.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/maintenance-margin-call-threshold.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/market-limit-and-stop-orders.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/price-versus-value-weighted-index.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/primary-secondary-market-structure.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u2-securities-markets/short-sale-transaction-and-cover.webp
+
+## Unit 3 - Risk And Return
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/coefficient-of-variation-risk-comparison.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/expected-return-from-outcomes.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/holding-period-return-components.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/multi-period-compounding-path.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/nominal-and-real-returns.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/risk-free-and-risky-mix.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u3-risk-and-return/standard-deviation-and-return-spread.webp
+
+## Unit 4 - Efficient Diversification And Capm
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/capm-security-market-line.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/efficient-frontier-and-dominated-portfolios.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/lending-versus-borrowing-on-cal.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/optimal-portfolio-tangency-point.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/portfolio-diversification-risk-reduction.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/positive-negative-asset-correlation.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/two-asset-opportunity-curve.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u4-efficient-diversification-and-capm/underpriced-and-overpriced-securities.webp
+
+## Unit 5 - Bond Prices And Yields
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/bond-pricing-between-coupons.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/coupon-bond-payment-timeline.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/inverse-bond-price-yield-curve.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/premium-discount-bond-convergence.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/realized-return-reinvestment-path.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/yield-to-call-cash-flows.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/yield-versus-holding-period-return.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u5-bond-prices-and-yields/zero-coupon-bond-discounting.webp
+
+## Unit 6 - Equity Valuation
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/constant-dividend-stock-valuation.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/constant-growth-dividend-model.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/growth-opportunities-and-stock-value.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/intrinsic-price-versus-market-price.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/multistage-dividend-growth-phases.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/par-value-and-book-value.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u6-equity-valuation/price-earnings-valuation-relationship.webp
+
+## Unit 7 - Macroeconomic And Industry Analysis
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/cyclical-versus-defensive-industries.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/economic-business-cycle-stages.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/fiscal-policy-demand-transmission.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/industry-competitive-forces-structure.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/industry-life-cycle-stages.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/leading-coincident-lagging-indicators.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/monetary-policy-interest-rate-channel.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u7-macroeconomic-and-industry-analysis/sector-rotation-across-cycles.webp
+
+## Unit 8 - Technical Analysis
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/confirmed-versus-false-breakouts.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/contrarian-signals-at-extremes.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/momentum-oscillator-signal-zones.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/moving-average-crossover-signals.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/price-trend-and-volume-confirmation.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/price-trends-and-market-assumptions.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/smart-money-accumulation-pattern.webp
+https://cdn.tupapers.com/course/bba/seventh-semester/investment-analysis/u8-technical-analysis/support-resistance-breakout-signals.webp

@@ -1,0 +1,10 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/advanced-java-programming.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/cloud-computing.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/dss-and-expert-system.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/e-commerce.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/marketing.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/mobile-application-development.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/project-work.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/simulation-and-modeling.pdf
+https://cdn.tupapers.com/syllabus/bit/seventh-semester/software-project-management.pdf

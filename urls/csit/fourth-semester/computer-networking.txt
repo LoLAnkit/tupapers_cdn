@@ -1,0 +1,42 @@
+## Unit 1 - Introduction To Computer Network
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u1-introduction-to-computer-network/client-server-vs-peer-to-peer.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u1-introduction-to-computer-network/network-topologies.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u1-introduction-to-computer-network/network-types-by-coverage.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u1-introduction-to-computer-network/osi-seven-layer-model.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u1-introduction-to-computer-network/tcp-ip-and-osi-layer-mapping.webp
+
+## Unit 2 - Physical Layer And Network Media
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u2-physical-layer-and-network-media/ethernet-cable-standards.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u2-physical-layer-and-network-media/network-device-placement.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u2-physical-layer-and-network-media/switching-methods.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u2-physical-layer-and-network-media/transmission-media-overview.webp
+
+## Unit 3 - Data Link Layer
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u3-data-link-layer/crc-and-arq-error-control.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u3-data-link-layer/dll-sublayers-and-frame-flow.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u3-data-link-layer/shared-medium-access.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u3-data-link-layer/virtual-circuit-and-atm-path.webp
+
+## Unit 4 - Network Layer
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u4-network-layer/ipv4-and-ipv6-datagram-formats.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u4-network-layer/ipv4-subnetting-tree.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u4-network-layer/ipv4-to-ipv6-transition.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u4-network-layer/routing-computation-view.webp
+
+## Unit 5 - Transport Layer
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u5-transport-layer/leaky-bucket-and-token-bucket.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u5-transport-layer/ports-and-sockets.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u5-transport-layer/tcp-header-format.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u5-transport-layer/tcp-three-way-handshake.webp
+
+## Unit 6 - Application Layer
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u6-application-layer/dns-name-resolution.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u6-application-layer/email-protocol-flow.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u6-application-layer/ftp-and-sftp-transfer-paths.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u6-application-layer/http-request-response-exchange.webp
+
+## Unit 7 - Multimedia Future Networking
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u7-multimedia-future-networking/nfv-architecture.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u7-multimedia-future-networking/ngn-layered-architecture.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u7-multimedia-future-networking/sctp-multistreaming-and-multihoming.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/computer-networking/u7-multimedia-future-networking/sdn-control-and-data-planes.webp

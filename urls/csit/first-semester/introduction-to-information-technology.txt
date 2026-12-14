@@ -1,0 +1,91 @@
+## Unit 1 - Introduction To Computer 3 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u1-introduction-to-computer-3-hrs/analog-and-digital-signals.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u1-introduction-to-computer-3-hrs/computer-application-workflows.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u1-introduction-to-computer-3-hrs/computer-classes-by-size.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u1-introduction-to-computer-3-hrs/functional-computer-system.webp
+
+## Unit 2 - The Computer System Hardware 3 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/computer-system-bus-connections.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/fetch-decode-execute-cycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/inside-the-computer-cabinet.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/internal-cpu-organization.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/machine-instruction-fields.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u2-the-computer-system-hardware-3-hrs/microprocessor-external-interfaces.webp
+
+## Unit 3 - Computer Memory 4 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/bits-bytes-and-words.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/cache-hit-and-miss.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/magnetic-disk-organization.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/memory-hierarchy-pyramid.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/optical-disk-reading.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/program-loading-into-memory.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/sequential-and-direct-access.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u3-computer-memory-4-hrs/sram-and-dram-cells.webp
+
+## Unit 4 - Input And Output Devices 4 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u4-input-and-output-devices-4-hrs/common-external-io-ports.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u4-input-and-output-devices-4-hrs/input-output-interface-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u4-input-and-output-devices-4-hrs/interrupt-driven-input-output.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u4-input-and-output-devices-4-hrs/laser-printer-imaging-cycle.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u4-input-and-output-devices-4-hrs/source-data-capture-methods.webp
+
+## Unit 5 - Data Representation 6 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/basic-logic-gate-symbols.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/binary-carry-and-borrow.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/binary-grouping-for-bases.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/character-and-digit-encoding.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/decimal-fraction-to-binary.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/octal-hexadecimal-binary-expansion.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/radix-positional-weights.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u5-data-representation-6-hrs/signed-and-unsigned-ranges.webp
+
+## Unit 6 - Computer Software 6 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u6-computer-software-6-hrs/file-and-directory-structure.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u6-computer-software-6-hrs/operating-system-process-states.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u6-computer-software-6-hrs/program-translation-and-execution.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u6-computer-software-6-hrs/software-and-hardware-layers.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u6-computer-software-6-hrs/virtual-to-physical-memory.webp
+
+## Unit 7 - Data Communication And Computer Network 5 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/data-communication-signal-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/guided-transmission-media.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/infrastructure-wireless-lan.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/network-device-forwarding-paths.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/personal-to-wide-networks.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/physical-network-topologies.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/simplex-duplex-transmission-modes.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u7-data-communication-and-computer-network-5-hrs/unguided-transmission-paths.webp
+
+## Unit 8 - The Internet And Internet Services 4 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/domain-name-resolution.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/home-internet-connection-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/internet-of-things-dataflow.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/internet-protocol-layer-stack.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/ipv4-network-host-division.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/online-purchase-transaction-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/packet-routing-across-networks.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u8-the-internet-and-internet-services-4-hrs/wearable-sensor-feedback-loop.webp
+
+## Unit 9 - Fundamentals Of Database 4 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/data-mining-pattern-discovery.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/data-warehouse-integration-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/database-deployment-architectures.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/database-management-system-components.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/distributed-big-data-processing.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u9-fundamentals-of-database-4-hrs/related-database-table-records.webp
+
+## Unit 10 - Multimedia 3 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u10-multimedia-3-hrs/adaptive-multimedia-learning-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u10-multimedia-3-hrs/interactive-multimedia-feedback-loop.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u10-multimedia-3-hrs/multimedia-elements-integration.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u10-multimedia-3-hrs/virtual-reality-feedback-loop.webp
+
+## Unit 11 - Computer Security 3 Hrs
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/confidentiality-and-integrity-services.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/digital-signature-verification-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/firewall-traffic-filtering-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/intrusion-detection-alert-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/malware-infection-and-impact.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/passive-and-active-attacks.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/symmetric-and-asymmetric-encryption.webp
+https://cdn.tupapers.com/course/csit/first-semester/introduction-to-information-technology/u11-computer-security-3-hrs/user-authentication-decision-flow.webp

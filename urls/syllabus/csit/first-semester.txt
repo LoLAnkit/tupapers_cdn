@@ -1,0 +1,6 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/first-semester/c-programming.pdf
+https://cdn.tupapers.com/syllabus/csit/first-semester/digital-logic.pdf
+https://cdn.tupapers.com/syllabus/csit/first-semester/introduction-to-information-technology.pdf
+https://cdn.tupapers.com/syllabus/csit/first-semester/mathematics-i.pdf
+https://cdn.tupapers.com/syllabus/csit/first-semester/physics.pdf

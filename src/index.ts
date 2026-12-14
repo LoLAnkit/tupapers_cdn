@@ -7,6 +7,7 @@ import pLimit from "p-limit";
 import {
   DIST_DIR,
   SOURCE_DIR,
+  SYLLABUS_SOURCE_DIR,
   DEFAULT_WATERMARK_PATH,
   SHARP_BUILD_CACHE_PATH,
   CACHE_CONTROL,
@@ -23,14 +24,11 @@ import {
   type WatermarkPosition,
 } from "./optimize.js";
 import { buildNormalKey, logicalKeyForOutput } from "./keys.js";
-import {
-  writeFolderManifests,
-  cleanupLegacyManifests,
-  collectFolderUploadTargets,
-  type AssetEntry,
-} from "./manifest.js";
+import { writeFolderManifests, collectFolderUploadTargets, type AssetEntry } from "./manifest.js";
 import { uploadObject } from "./upload.js";
 import { listAllObjects, prune } from "./prune.js";
+import { buildSyllabuses } from "./syllabus.js";
+import { writeSubjectUrlLists, writeSyllabusUrlLists } from "./urls.js";
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -45,6 +43,7 @@ const CONTENT_TYPES: Record<string, string> = {
   ".gif": "image/gif",
   ".avif": "image/avif",
   ".tiff": "image/tiff",
+  ".pdf": "application/pdf",
 };
 
 function contentTypeFor(key: string): string {
@@ -151,9 +150,29 @@ function parsePosition(value: string): WatermarkPosition {
   return value as WatermarkPosition;
 }
 
+async function runUrls(): Promise<void> {
+  const targets = await collectFolderUploadTargets();
+  const subjects = await writeSubjectUrlLists(targets);
+  const syllabuses = await writeSyllabusUrlLists(targets);
+  if (subjects === null) {
+    console.warn(
+      "⚠  No course manifests in dist/. Build the source images to refresh the URL lists.",
+    );
+  } else {
+    console.log(`✓ subject URLs: ${subjects} file(s) in urls/`);
+  }
+  if (syllabuses > 0) console.log(`✓ syllabus URLs: ${syllabuses} file(s) in urls/syllabus/`);
+}
+
 async function runBuild(opts: BuildOpts): Promise<void> {
   const cdnBase = cdnBaseOnly();
-  const files = await discover(SOURCE_DIR);
+  await buildImages(opts, cdnBase);
+  await buildSyllabuses(cdnBase, opts.force);
+  await runUrls();
+}
+
+async function buildImages(opts: BuildOpts, cdnBase: string): Promise<void> {
+  const files = await discover(SOURCE_DIR, { excludedDirectory: SYLLABUS_SOURCE_DIR });
 
   if (files.length === 0) {
     console.warn(`⚠  No source images found under ${path.relative(process.cwd(), SOURCE_DIR)}/`);
@@ -295,9 +314,6 @@ async function runBuild(opts: BuildOpts): Promise<void> {
   // never forces every image through Sharp again.
   await writeBuildCache(cache);
 
-  // Clean up old flat shard files if they exist
-  await cleanupLegacyManifests();
-
   // Write folder-level assets.json manifests mirroring source directory structure
   const folderPaths = await writeFolderManifests(allAssets, cdnBase);
 
@@ -310,7 +326,7 @@ async function runBuild(opts: BuildOpts): Promise<void> {
 
   if (opts.verbose) {
     for (const fp of folderPaths) {
-      console.log(`  ✓ manifests/${fp}/assets.json`);
+      console.log(`  ✓ dist/${fp}/assets.json`);
     }
   }
 }
@@ -342,17 +358,11 @@ async function runUpload(opts: UploadOpts): Promise<void> {
   // 1. Collect all asset entries from all folder manifests
   const entriesMap = new Map<string, AssetEntry>();
 
-  for (const target of folderTargets) {
-    try {
-      const content = await fs.readFile(target.localPath, "utf8");
-      const manifest = JSON.parse(content);
-      for (const entry of Object.values(manifest.assets) as AssetEntry[]) {
-        if (entry && entry.key) {
-          entriesMap.set(entry.key, entry);
-        }
+  for (const { manifest } of folderTargets) {
+    for (const entry of Object.values(manifest.assets)) {
+      if (entry && entry.key) {
+        entriesMap.set(entry.key, entry);
       }
-    } catch {
-      // ignore
     }
   }
 
@@ -366,9 +376,20 @@ async function runUpload(opts: UploadOpts): Promise<void> {
   await Promise.all(
     entries.map((entry) =>
       limit(async () => {
+        if (existingKeys.has(entry.key)) {
+          skipped += 1;
+          if (opts.verbose) console.log(`  skip  ${entry.key}`);
+          return;
+        }
+
         const filePath = path.join(DIST_DIR, entry.key);
         let body: Buffer;
         try {
+          if (opts.dryRun) {
+            await fs.access(filePath);
+            console.log(`  would upload  ${entry.key}`);
+            return;
+          }
           body = await fs.readFile(filePath);
         } catch {
           missing += 1;
@@ -377,25 +398,18 @@ async function runUpload(opts: UploadOpts): Promise<void> {
         }
 
         const contentHashed = isContentHashed(entry);
-
-        if (existingKeys.has(entry.key)) {
-          skipped += 1;
-          if (opts.verbose) console.log(`  skip  ${entry.key}`);
-          return;
-        }
-
-        if (opts.dryRun) {
-          console.log(`  would upload  ${entry.key}`);
-          return;
-        }
+        const contentType = entry.contentType || contentTypeFor(entry.key);
+        const isPdf = contentType === "application/pdf";
 
         await uploadObject({
           client,
           bucket,
           key: entry.key,
           body,
-          contentType: entry.contentType || contentTypeFor(entry.key),
+          contentType,
           cacheControl: contentHashed ? CACHE_CONTROL : MUTABLE_ASSET_CACHE_CONTROL,
+          contentDisposition: isPdf ? "inline" : undefined,
+          createOnly: isPdf,
         });
         uploaded += 1;
         if (opts.verbose) console.log(`  up    ${entry.key}`);
@@ -406,13 +420,7 @@ async function runUpload(opts: UploadOpts): Promise<void> {
   // 2. Upload folder assets.json manifests if requested
   if (opts.publishManifest && !opts.dryRun) {
     for (const t of folderTargets) {
-      let body: Buffer;
-      try {
-        body = await fs.readFile(t.localPath);
-      } catch {
-        console.warn(`  ⚠ missing manifest file: ${t.localPath}`);
-        continue;
-      }
+      const body = Buffer.from(`${JSON.stringify(t.manifest, null, 2)}\n`, "utf8");
       await uploadObject({
         client,
         bucket,
@@ -462,7 +470,7 @@ program.name("tupapers-assets").description("R2 asset CDN pipeline for TUpapers"
 program
   .command("build")
   .description(
-    "Sharp-minify source/ images + watermark → dist/ + update folder assets.json manifests",
+    "Build images, copy syllabus PDFs, and refresh dist/ manifests and URL lists",
   )
   .option("--quality <1-100>", "WebP quality for raster images", parseQuality, 82)
   .option("--max-width <px>", "maximum raster width (never upscales)", (v) => Number(v))
@@ -488,6 +496,11 @@ program
       verbose: !!o.verbose,
     });
   });
+
+program
+  .command("urls")
+  .description("Refresh course and syllabus CDN URL lists from dist/ manifests")
+  .action(runUrls);
 
 program
   .command("upload")

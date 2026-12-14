@@ -1,0 +1,9 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/advanced-database.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/advanced-networking-with-ipv6.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/distributed-and-object-oriented-database.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/distributed-networking.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/game-technology.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/geographical-information-system.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/internship.pdf
+https://cdn.tupapers.com/syllabus/csit/eighth-semester/introduction-to-cloud-computing.pdf

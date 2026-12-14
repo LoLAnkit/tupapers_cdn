@@ -1,0 +1,109 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/browser-dns-server-journey.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/distributed-nodes-and-network.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/distributed-system-type-families.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/distribution-transparency-examples.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/fault-tolerance-through-replicas.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/scalability-with-multiple-servers.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/web-client-server-request.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u1-introduction/web-distributed-service-layers.webp
+
+## Unit 2 - Internet Addresses
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/client-server-versus-peer-networks.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/decentralized-peer-overlay-diagram.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/event-based-publish-subscribe.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/layered-architectural-style.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/middleware-between-applications.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/object-based-interaction-style.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/three-tier-system-architecture.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u2-internet-addresses/wrapper-and-interceptor-mechanisms.webp
+
+## Unit 3 - Urls And Uris
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/absolute-relative-url-resolution.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/annotated-url-component-breakdown.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/authenticated-web-request-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/direct-vs-proxy-network-routes.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/get-query-parameter-journey.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/uri-path-normalization-flowchart.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/url-encoding-roundtrip.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u3-urls-and-uris/webpage-download-data-flow.webp
+
+## Unit 4 - Http
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/browser-cookie-round-trip.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/cookie-acceptance-policy-flow.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/get-vs-post-message-differences.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/http-request-body-structure.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/keep-alive-idle-lifecycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u4-http/persistent-http-connection-exchange.webp
+
+## Unit 5 - Urlconnections
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/connection-configuration-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/fixed-length-vs-chunked-streaming.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/header-retrieval-access-paths.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/httpurlconnection-response-branches.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/java-web-cache-decision.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/urlconnection-setup-lifecycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u5-urlconnections/web-response-stream-reading.webp
+
+## Unit 6 - Socket For Clients
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/client-socket-connection-states.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/direct-versus-proxy-connection.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/local-remote-socket-endpoints.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/nagle-algorithm-packet-timing.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/socket-read-timeout-timeline.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/tcp-client-conversation-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/tcp-client-socket-role.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u6-socket-for-clients/whois-client-query-exchange.webp
+
+## Unit 7 - Socket For Servers
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/binary-server-reply-path.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/http-redirect-response-journey.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/server-request-logging-timeline.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/server-socket-accept-loop.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/single-file-http-service.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/thread-per-client-handling.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u7-socket-for-servers/unbound-to-listening-socket.webp
+
+## Unit 8 - Secure Socket
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/cipher-suite-negotiation-gate.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/handshake-event-callback-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/secure-client-socket-setup.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/secure-server-socket-lifecycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/ssl-session-reuse-timeline.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/tls-client-server-modes.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u8-secure-socket/tls-handshake-encrypted-channel.webp
+
+## Unit 9 - Nonblocking Io
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/buffer-fill-flip-drain-cycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/buffer-position-limit-capacity.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/channel-buffer-transfer-path.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/nonblocking-channel-connection-states.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/nonblocking-client-server-event-loop.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/selector-readiness-dispatch-loop.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u9-nonblocking-io/slice-duplicate-shared-storage.webp
+
+## Unit 10 - Udp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/connected-datagramsocket-peer-filtering.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/connectionless-udp-packet-delivery.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/datagramchannel-buffer-exchange.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/datagrampacket-field-anatomy.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/udp-client-request-journey.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/udp-echo-service-round-trip.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/udp-receive-timeout-behavior.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u10-udp/udp-server-receive-reply-loop.webp
+
+## Unit 11 - Ip Multicast
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/joining-and-leaving-groups.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/multicast-address-group-membership.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/multicast-group-delivery-tree.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/multicast-socket-message-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/router-multicast-forwarding-decision.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u11-ip-multicast/unicast-multicast-packet-costs.webp
+
+## Unit 12 - Remote Method Invocation
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/exported-object-registry-relationship.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/remote-interface-service-contract.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/remote-invocation-return-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/rmi-call-failure-branches.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/rmi-client-server-architecture.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/network-programming/u12-remote-method-invocation/rmi-registry-startup-order.webp

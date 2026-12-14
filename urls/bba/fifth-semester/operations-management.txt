@@ -1,0 +1,67 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/continuous-production-line-flow.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/intermittent-production-routing-paths.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/operations-and-supporting-functions.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/operations-manager-decision-cycle.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/operations-transformation-feedback-loop.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u1-introduction/partial-and-multifactor-productivity.webp
+
+## Unit 2 - Operations Strategy
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u2-operations-strategy/competitive-priorities-trade-off.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u2-operations-strategy/corporate-business-operations-alignment.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u2-operations-strategy/manufacturing-product-process-matrix.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u2-operations-strategy/operations-strategy-decision-areas.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u2-operations-strategy/service-process-strategy-matrix.webp
+
+## Unit 3 - Product And Service Design
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/house-of-quality-relationships.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/product-development-stage-gates.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/sequential-versus-concurrent-engineering.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/single-channel-queue-structure.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/utilization-and-waiting-time.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u3-product-and-service-design/value-analysis-function-review.webp
+
+## Unit 4 - Inventory Management
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u4-inventory-management/continuous-review-reorder-point.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u4-inventory-management/economic-order-quantity-cost-curves.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u4-inventory-management/independent-and-dependent-demand.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u4-inventory-management/periodic-review-order-up-to.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u4-inventory-management/quantity-discount-price-breaks.webp
+
+## Unit 5 - Quality System
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/defect-priorities-pareto-chart.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/iso-quality-management-process-map.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/jit-kanban-pull-signals.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/process-factors-scatter-relationship.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/process-mean-control-limits.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/process-range-control-limits.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/quality-defect-cause-and-effect.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u5-quality-system/six-sigma-dmaic-cycle.webp
+
+## Unit 6 - Decision Theory
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u6-decision-theory/expected-monetary-value-decision-tree.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u6-decision-theory/expected-opportunity-loss-branches.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u6-decision-theory/hurwicz-optimism-sensitivity-lines.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u6-decision-theory/marginal-revenue-cost-intersection.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u6-decision-theory/perfect-information-value-comparison.webp
+
+## Unit 7 - Transportation Problem
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/dummy-destination-balance-network.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/least-cost-allocation-steps.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/north-west-corner-allocation-steps.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/transportation-optimality-potentials-test.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/transportation-sources-and-destinations.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u7-transportation-problem/vogel-penalty-allocation-method.webp
+
+## Unit 8 - Assignment Problem
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u8-assignment-problem/hungarian-row-column-reduction.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u8-assignment-problem/independent-zero-assignment-selection.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u8-assignment-problem/jobs-and-workers-assignment.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u8-assignment-problem/maximization-to-minimization-conversion.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u8-assignment-problem/minimum-lines-covering-zeros.webp
+
+## Unit 9 - Game Theory
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u9-game-theory/algebraic-mixed-strategy-indifference.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u9-game-theory/dominated-strategies-elimination-steps.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u9-game-theory/mixed-strategy-random-choice.webp
+https://cdn.tupapers.com/course/bba/fifth-semester/operations-management/u9-game-theory/saddle-point-row-column-test.webp

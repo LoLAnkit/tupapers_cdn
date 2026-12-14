@@ -1,0 +1,73 @@
+## Unit 1 - Language Preliminaries
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/async-await-control-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/constructor-inheritance-call-order.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/delegate-event-notification-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/file-stream-read-path.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/generic-class-type-reuse.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/hiding-versus-override-dispatch.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/linq-query-processing-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/polymorphic-extension-through-inheritance.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u1-language-preliminaries/try-catch-finally-execution.webp
+
+## Unit 2 - Introduction To Asp Net
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u2-introduction-to-asp-net/cli-msil-clr-execution.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u2-introduction-to-asp-net/dot-net-cli-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u2-introduction-to-asp-net/dot-net-core-components.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u2-introduction-to-asp-net/dot-net-framework-family.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u2-introduction-to-asp-net/dot-net-runtime-architecture.webp
+
+## Unit 3 - Http And Aspnet Core
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u3-http-and-aspnet-core/asp-net-core-request-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u3-http-and-aspnet-core/http-client-server-exchange.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u3-http-and-aspnet-core/http-request-response-anatomy.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u3-http-and-aspnet-core/mvc-request-handling-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u3-http-and-aspnet-core/three-tier-web-architecture.webp
+
+## Unit 4 - Creating Aspnet Core Mvc Applications
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/controller-action-result-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/dependency-injection-service-resolution.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/endpoint-routing-match-process.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/json-api-data-exchange.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/model-binding-validation-process.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/razor-view-html-rendering.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u4-creating-aspnet-core-mvc-applications/tag-helper-html-transformation.webp
+
+## Unit 5 - Working With Database
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/connected-ado-net-retrieval.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/disconnected-data-adapter-updates.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/ef-core-crud-lifecycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/ef-core-provider-setup.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/linq-to-sql-translation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u5-working-with-database/orm-object-table-mapping.webp
+
+## Unit 6 - State Management On Aspnet Core Application
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/browser-cookie-round-trip.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/hidden-field-form-transfer.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/http-state-persistence-challenge.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/query-string-navigation-path.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/server-cache-hit-miss.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/server-session-state-lifecycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u6-state-management-on-aspnet-core-application/tempdata-redirect-data-flow.webp
+
+## Unit 7 - Client Side Development In Aspnet Core
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u7-client-side-development-in-aspnet-core/angular-component-service-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u7-client-side-development-in-aspnet-core/jquery-browser-event-handling.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u7-client-side-development-in-aspnet-core/jquery-form-validation-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u7-client-side-development-in-aspnet-core/react-component-data-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u7-client-side-development-in-aspnet-core/spa-client-side-navigation.webp
+
+## Unit 8 - Securing In Asp Net Core Application
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/asp-net-identity-login.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/controller-action-authorization-check.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/csrf-token-verification-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/roles-claims-policies-gate.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/safe-redirect-destination-check.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/sql-injection-parameter-defense.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u8-securing-in-asp-net-core-application/xss-encoding-defense-flow.webp
+
+## Unit 9 - Hosting And Deploying Asp Net Core Application
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u9-hosting-and-deploying-asp-net-core-application/azure-cloud-publish-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u9-hosting-and-deploying-asp-net-core-application/docker-image-container-service.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u9-hosting-and-deploying-asp-net-core-application/iis-in-process-hosting.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u9-hosting-and-deploying-asp-net-core-application/out-of-process-hosting.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/net-centric-computing/u9-hosting-and-deploying-asp-net-core-application/virtual-machine-container-stacks.webp

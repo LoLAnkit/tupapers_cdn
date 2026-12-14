@@ -1,0 +1,77 @@
+## Unit 1 - Function Of One Variable
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/domain-range-mapping.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/exponential-logarithm-inverses.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/four-forms-of-a-function.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/function-composition-flow.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/linear-model-from-two-points.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/polynomial-shape-and-degree.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/rational-function-restrictions.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u1-function-of-one-variable/sine-and-cosine-cycles.webp
+
+## Unit 2 - Limits And Continuity
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u2-limits-and-continuity/behavior-at-infinity.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u2-limits-and-continuity/continuity-at-a-point.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u2-limits-and-continuity/epsilon-delta-limit-window.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u2-limits-and-continuity/horizontal-asymptote-behavior.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u2-limits-and-continuity/vertical-and-slant-asymptotes.webp
+
+## Unit 3 - Derivatives
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/l-hospital-decision-path.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/mean-value-theorem-geometry.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/rate-of-change-on-a-curve.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/secant-to-tangent.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/velocity-as-tangent-slope.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u3-derivatives/where-differentiability-fails.webp
+
+## Unit 4 - Applications Of Derivatives
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u4-applications-of-derivatives/concavity-and-inflection.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u4-applications-of-derivatives/derivative-sign-and-shape.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u4-applications-of-derivatives/local-and-absolute-extrema.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u4-applications-of-derivatives/newton-tangent-iterations.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u4-applications-of-derivatives/optimization-constraint-model.webp
+
+## Unit 5 - Antiderivatives
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/antiderivative-family.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/definite-integral-approximation.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/fundamental-theorem-link.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/improper-integral-convergence.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/motion-from-signed-area.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u5-antiderivatives/net-change-principle.webp
+
+## Unit 6 - Applications Of Antiderivatives
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u6-applications-of-antiderivatives/curve-length-from-segments.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u6-applications-of-antiderivatives/cylindrical-shell-element.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u6-applications-of-antiderivatives/numerical-integration-panels.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u6-applications-of-antiderivatives/surface-revolution-band.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u6-applications-of-antiderivatives/top-minus-bottom-area.webp
+
+## Unit 7 - Ordinary Differential Equations
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u7-ordinary-differential-equations/characteristic-root-cases.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u7-ordinary-differential-equations/complementary-plus-particular.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u7-ordinary-differential-equations/first-order-linear-method.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u7-ordinary-differential-equations/separable-equation-workflow.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u7-ordinary-differential-equations/undetermined-coefficients-trials.webp
+
+## Unit 8 - Infinite Sequence And Series
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u8-infinite-sequence-and-series/convergence-test-guide.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u8-infinite-sequence-and-series/maclaurin-coefficient-pattern.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u8-infinite-sequence-and-series/power-series-interval.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u8-infinite-sequence-and-series/sequence-of-partial-sums.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u8-infinite-sequence-and-series/taylor-polynomial-approximations.webp
+
+## Unit 9 - Plane And Space Vectors
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/cross-product-direction.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/dot-product-projection.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/osculating-circle-and-curvature.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/plane-from-a-normal.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/tnb-frame-on-helix.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/vector-components-in-space.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/vector-equation-of-a-line.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u9-plane-and-space-vectors/vector-function-tangent.webp
+
+## Unit 10 - Partial Derivatives And Multiple Integrals
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u10-partial-derivatives-and-multiple-integrals/double-integral-volume.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u10-partial-derivatives-and-multiple-integrals/extrema-on-a-rectangle.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u10-partial-derivatives-and-multiple-integrals/partial-derivative-slices.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u10-partial-derivatives-and-multiple-integrals/tangent-plane-geometry.webp
+https://cdn.tupapers.com/course/csit/first-semester/mathematics-i/u10-partial-derivatives-and-multiple-integrals/two-variable-limit-paths.webp

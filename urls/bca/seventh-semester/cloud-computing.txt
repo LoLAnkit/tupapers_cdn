@@ -1,0 +1,52 @@
+## Unit 1 - Introduction To Cloud Computing
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/cloud-adoption-roadmap.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/cloud-infrastructure-resource-pool.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/cloud-service-delivery-requirements.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/distributed-and-grid-computing.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/dynamic-resource-provisioning-cycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/elasticity-and-workload-demand.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/measured-service-billing-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u1-introduction-to-cloud-computing/object-storage-bucket-addressing.webp
+
+## Unit 2 - Cloud Computing Architecture
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/cloud-deployment-model-topologies.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/cloud-reference-service-stack.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/cloud-trust-and-privacy-boundaries.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/hybrid-cloud-workload-integration.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/soa-cloud-application-composition.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u2-cloud-computing-architecture/soa-service-role-interaction.webp
+
+## Unit 3 - Cloud Virtualization Technology
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/hypervisor-management-control-plane.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/server-consolidation-and-utilization.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/type-one-and-type-two.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/virtual-infrastructure-resource-fabric.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/virtualization-abstraction-stack.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/virtualization-across-resource-types.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u3-cloud-virtualization-technology/virtualization-implementation-levels.webp
+
+## Unit 4 - Mapreduce
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/mapreduce-cluster-infrastructure.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/mapreduce-processing-pipeline.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/mapreduce-word-count-example.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/parallel-speedup-and-efficiency.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/parallel-thread-execution.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u4-mapreduce/serial-and-parallel-execution.webp
+
+## Unit 5 - Cloud Security
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/cloud-data-protection-lifecycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/cloud-shared-responsibility-boundaries.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/defense-in-depth-architecture.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/identity-access-decision-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/saas-tenant-data-isolation.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/secure-application-delivery-pipeline.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/security-monitoring-response-cycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u5-cloud-security/virtual-machine-isolation-controls.webp
+
+## Unit 6 - Cloud Platforms And Applications
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/aneka-container-service-architecture.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/appengine-request-scaling-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/azure-cloud-application-deployment.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/scalable-cloud-business-application.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/scientific-cloud-hpc-workflow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/cloud-computing/u6-cloud-platforms-and-applications/web-service-request-response.webp

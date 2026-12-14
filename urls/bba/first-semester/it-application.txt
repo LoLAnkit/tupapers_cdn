@@ -1,0 +1,72 @@
+## Unit 1 - Introduction To Computers
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/computer-applications.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/computer-characteristics-in-action.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/computer-classification.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/computer-system-overview.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/data-representation-in-a-computer.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u1-introduction-to-computers/digital-vs-analog-computers.webp
+
+## Unit 2 - Information Technology And Business
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u2-information-technology-and-business/business-in-the-information-age.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u2-information-technology-and-business/business-information-systems.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u2-information-technology-and-business/it-supported-business-process.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u2-information-technology-and-business/organizational-levels-and-it-support.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u2-information-technology-and-business/tps-to-mis-information-flow.webp
+
+## Unit 3 - Computer System Hardware
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/cache-memory-placement.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/computer-unit-interconnection.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/cpu-internal-organization.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/cpu-registers.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/inside-a-computer-cabinet.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/io-system-working.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u3-computer-system-hardware/memory-hierarchy.webp
+
+## Unit 4 - Computer Software
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/memory-file-device-management.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/operating-system-functional-view.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/process-management-lifecycle.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/programming-language-levels.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/software-acquisition-flow.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u4-computer-software/software-classification.webp
+
+## Unit 5 - Data Communication And Computer Network
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/client-server-vs-peer-to-peer.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/communication-media.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/data-communication-model.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/network-topologies.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/networking-hardware-in-a-lan.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/protocol-communication.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u5-data-communication-and-computer-network/wireless-networking.webp
+
+## Unit 6 - Internet And Internet Services
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/client-server-architecture.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/dns-name-resolution.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/http-request-response.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/internet-architecture.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/internet-service-protocols.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/search-engine-workflow.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u6-internet-and-internet-services/static-vs-dynamic-webpages.webp
+
+## Unit 7 - Multimedia And The Web
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u7-multimedia-and-the-web/digital-sound-representation.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u7-multimedia-and-the-web/elements-of-multimedia.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u7-multimedia-and-the-web/multimedia-in-business-and-applications.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u7-multimedia-and-the-web/web-based-multimedia-delivery.webp
+
+## Unit 8 - Database And Database Management System
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/cloud-database.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/data-organization.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/database-applications.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/database-models.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/database-system-architectures.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u8-database-and-database-management-system/database-system-overview.webp
+
+## Unit 9 - Computer Security And Privacy
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/computer-sabotage-protection.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/data-and-message-security.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/encryption-and-decryption.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/hardware-and-software-firewall.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/malware-and-spyware-path.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/network-security-zones.webp
+https://cdn.tupapers.com/course/bba/first-semester/it-application/u9-computer-security-and-privacy/unauthorized-access-and-protection.webp

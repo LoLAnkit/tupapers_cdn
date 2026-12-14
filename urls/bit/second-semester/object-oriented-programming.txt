@@ -1,0 +1,67 @@
+## Unit 1 - Introduction To Object Oriented Programming 3 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/abstraction-interface-and-implementation.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/encapsulation-around-object-state.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/inheritance-reuse-across-classes.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/polymorphism-through-one-interface.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/procedural-flow-versus-object-messages.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u1-introduction-to-object-oriented-programming-3-hrs/structured-versus-object-oriented-organization.webp
+
+## Unit 2 - Basics Of C Programming 5 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/c-program-build-pipeline.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/dynamic-allocation-and-release.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/function-overload-selection-by-arguments.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/input-output-stream-pathways.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/namespace-scope-name-resolution.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/pass-by-reference-alias.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/pointer-and-array-address-mapping.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u2-basics-of-c-programming-5-hrs/pointer-argument-function-interaction.webp
+
+## Unit 3 - Class And Objects 8 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/class-blueprint-to-object-instances.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/constructor-to-destructor-object-lifecycle.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/default-copy-constructor-behavior.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/default-parameterized-copy-constructors.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/object-member-storage-layout.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/objects-passed-and-returned.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u3-class-and-objects-8-hrs/static-data-shared-by-objects.webp
+
+## Unit 4 - Operator Overloading 7 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u4-operator-overloading-7-hrs/basic-type-to-class-object.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u4-operator-overloading-7-hrs/binary-addition-of-objects.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u4-operator-overloading-7-hrs/class-object-to-basic-type.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u4-operator-overloading-7-hrs/conversion-between-user-defined-types.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u4-operator-overloading-7-hrs/unary-increment-on-object-state.webp
+
+## Unit 5 - Inheritance 7 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/aggregation-versus-inheritance-relations.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/base-and-derived-class-structure.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/constructor-destructor-invocation-chain.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/inheritance-access-across-boundaries.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/multiple-inheritance-name-ambiguity.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u5-inheritance-7-hrs/single-multiple-hybrid-inheritance-patterns.webp
+
+## Unit 6 - Virtual Function Polymorphism And Other C Features 5 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/abstract-to-concrete-class-implementation.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/copy-initialization-versus-assignment.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/early-versus-late-binding.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/friend-function-private-data-access.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/this-pointer-object-identity.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/virtual-base-shared-subobject.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/virtual-destructor-cleanup-sequence.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u6-virtual-function-polymorphism-and-other-c-features-5-hrs/virtual-function-runtime-dispatch.webp
+
+## Unit 7 - Function Templates And Exception Handling 4 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/class-template-type-substitution.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/exception-propagation-through-calls.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/function-template-type-instantiation.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/multiple-template-argument-deduction.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/template-inheritance-class-relationships.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u7-function-templates-and-exception-handling-4-hrs/try-throw-catch-control-flow.webp
+
+## Unit 8 - File And Streams 6 Hrs
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/c-stream-class-hierarchy.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/get-put-pointer-positioning.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/line-word-character-counting.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/object-writing-reading-file-records.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/read-until-end-of-file.webp
+https://cdn.tupapers.com/course/bit/second-semester/object-oriented-programming/u8-file-and-streams-6-hrs/text-file-read-write-streams.webp

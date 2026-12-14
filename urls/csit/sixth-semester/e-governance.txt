@@ -1,0 +1,57 @@
+## Unit 1 - Introduction To E Government
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/citizen-online-service-journey.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/e-governance-stakeholder-interaction-map.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/e-government-project-life-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/electronic-service-delivery-channels.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/government-information-system-components.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u1-introduction-to-e-government/traditional-versus-digital-service-steps.webp
+
+## Unit 2 - Models Of E Governance
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/broadcasting-wider-dissemination-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/citizen-mobilization-feedback-loop.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/comparative-policy-learning-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/critical-flow-information-routing.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/five-stage-governance-maturity.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/governance-models-to-public-outcomes.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u2-models-of-e-governance/government-citizen-government-interaction.webp
+
+## Unit 3 - E Government Infrastructure Development
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/cloud-shared-responsibility-boundaries.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/cross-agency-interoperability-exchange.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/e-readiness-assessment-pathway.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/government-data-centre-redundancy.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/government-data-pipeline-architecture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/government-digital-skills-development.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/government-wide-area-network.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/layered-e-government-architecture.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u3-e-government-infrastructure-development/three-tier-government-computing.webp
+
+## Unit 4 - Security For E Government
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/layered-government-security-controls.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/multi-factor-authentication-sequence.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/role-based-access-decision.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/security-management-improvement-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/security-standards-audit-cycle.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u4-security-for-e-government/threat-to-mitigation-workflow.webp
+
+## Unit 5 - Applications Of Data Warehousing And Data Mining In Government
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/agriculture-data-to-advisory-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/education-attendance-intervention-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/essential-commodity-price-monitoring.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/evidence-based-government-planning.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/national-data-warehouse-pipeline.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/population-census-analysis-cube.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/public-health-demand-forecasting.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u5-applications-of-data-warehousing-and-data-mining-in-government/rural-service-gap-mapping.webp
+
+## Unit 6 - Case Studies
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/bhoomi-land-record-access.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/card-property-registration-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/digital-land-record-transformation.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/electronic-court-case-workflow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/electronic-treasury-payment-flow.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/government-hr-management-modules.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/nepal-digital-service-integration.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/nicnet-government-connectivity-network.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/reservoir-capacity-monitoring-chain.webp
+https://cdn.tupapers.com/course/csit/sixth-semester/e-governance/u6-case-studies/smart-nagarpalika-citizen-services.webp

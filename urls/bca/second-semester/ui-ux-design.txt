@@ -1,0 +1,69 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/core-disciplines-of-ux.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/fundamentals-of-ui-ux.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/properties-of-good-ux-ui-design.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/usability-accessibility-and-simplicity.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/user-interface-types.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/ux-designer-vs-ui-designer.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u1-introduction/ux-vs-ui.webp
+
+## Unit 2 - User Interaction Design
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/ideation-techniques.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/mindmap-for-ux-planning.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/user-journey-map.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/user-persona-anatomy.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/ux-design-process-and-user-centered-design.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u2-user-interaction-design/ux-research-workflow.webp
+
+## Unit 3 - User Interface Design
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/direct-manipulation-loop.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/graphical-and-web-user-interfaces.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/graphical-user-interface-anatomy.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/human-and-technological-considerations.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/interaction-styles.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/principles-of-ui-design.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u3-user-interface-design/ui-design-process.webp
+
+## Unit 4 - Ui Components
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/control-families-and-selection-guide.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/meaningful-graphics-icons-and-images.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/menu-formatting-good-vs-poor.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/system-menus-and-menu-functions.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/types-of-menus.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/window-presentation-styles.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u4-ui-components/window-types-primary-secondary-modal.webp
+
+## Unit 5 - Ui Design Considerations
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/color-scheme-and-contrast.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/navigation-models-six-structures.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/navigation-types.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/page-layout-and-responsive-breakpoints.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/responsive-component-behavior.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/typography-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u5-ui-design-considerations/visual-hierarchy-principles.webp
+
+## Unit 6 - Wireframing And Prototyping
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/interactive-prototype-state-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/low-fidelity-vs-high-fidelity-prototypes.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/prototyping-tools.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/simple-clickable-prototype.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/software-prototyping-workflow.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/transitions-and-animation-timeline.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/ux-storyboard.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u6-wireframing-and-prototyping/wireframe-to-mockup.webp
+
+## Unit 7 - Design Evaluations
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/analyzing-test-results.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/decide-evaluation-framework.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/expert-analysis-user-participation-and-iteration.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/formative-vs-summative-evaluation.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/heuristic-evaluation.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/moderated-vs-unmoderated-usability-testing.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u7-design-evaluations/task-analysis-and-performance-metrics.webp
+
+## Unit 8 - Advanced Techniques Vui And Nlp Based Ui
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u8-advanced-techniques-vui-and-nlp-based-ui/command-and-control-vs-conversational-ui.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u8-advanced-techniques-vui-and-nlp-based-ui/dialog-management.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u8-advanced-techniques-vui-and-nlp-based-ui/personas-avatars-actors-and-video-games.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u8-advanced-techniques-vui-and-nlp-based-ui/speech-recognition-pipeline.webp
+https://cdn.tupapers.com/course/bca/second-semester/ui-ux-design/u8-advanced-techniques-vui-and-nlp-based-ui/wearable-device-interface-design.webp

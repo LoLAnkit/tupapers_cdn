@@ -1,0 +1,54 @@
+## Unit 1 - Introduction To E Commerce
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/e-business-and-e-commerce.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/e-commerce-framework-layers.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/e-commerce-participant-models.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/electronic-market-transactions.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/location-commerce-infrastructure.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/mobile-commerce-transaction-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/nearby-merchant-service-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u1-introduction-to-e-commerce/pure-versus-partial-commerce.webp
+
+## Unit 2 - The Network Infrastructure For E Commerce
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/adsl-internet-access-path.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/cellular-network-generations.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/information-superhighway-components.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/wap-protocol-stack.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/wap-request-response-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/wireless-network-coverage-areas.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u2-the-network-infrastructure-for-e-commerce/wireless-network-security-layers.webp
+
+## Unit 3 - Introduction To Management Information System
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/customer-relationship-management-cycle.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/decision-support-system-architecture.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/information-systems-management-levels.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/integrated-enterprise-system-modules.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/supply-chain-for-sneakers.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u3-introduction-to-management-information-system/transaction-processing-information-flow.webp
+
+## Unit 4 - E Commerce Security And Fraud Issues And Protections
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/authentication-and-access-control.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/e-commerce-security-requirements.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/ids-and-ips-deployment.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/public-key-certificate-trust.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/ransomware-incident-response.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/secure-socket-communication-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/symmetric-and-asymmetric-encryption.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u4-e-commerce-security-and-fraud-issues-and-protections/virtual-private-network-tunnel.webp
+
+## Unit 5 - E Payment Systems
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/ach-payment-settlement-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/bitcoin-transaction-confirmation.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/digital-wallet-payment-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/electronic-check-processing-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/nepal-digital-payment-ecosystem.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u5-e-payment-systems/online-card-payment-flow.webp
+
+## Unit 6 - Launching A Successful Ec Website
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/cpanel-website-deployment-steps.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/e-commerce-page-layout-grid.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/e-commerce-website-site-map.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/online-business-planning-process.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/search-engine-optimization-cycle.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/website-development-and-launch.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/website-navigation-structures.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/mis-and-e-business/u6-launching-a-successful-ec-website/website-payment-integration-flow.webp

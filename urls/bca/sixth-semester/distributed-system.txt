@@ -1,0 +1,84 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/browser-dns-server-journey.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/distributed-nodes-and-network.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/distributed-system-type-families.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/distribution-transparency-examples.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/fault-tolerance-through-replicas.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/scalability-with-multiple-servers.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/web-client-server-request.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u1-introduction/web-distributed-service-layers.webp
+
+## Unit 2 - Architecture
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/client-server-versus-peer.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/decentralized-peer-overlay.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/event-based-publish-subscribe.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/layered-architectural-style.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/middleware-between-applications.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/object-based-interaction-style.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/three-tier-system-architecture.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u2-architecture/wrapper-and-interceptor-mechanisms.webp
+
+## Unit 3 - Processes
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/client-server-request-and-response.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/code-migration-between-hosts.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/container-isolation-layers.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/hardware-hypervisor-stack.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/stateful-stateless-server-sessions.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/user-and-kernel-threads.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u3-processes/virtual-machines-and-containers.webp
+
+## Unit 4 - Communication
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/message-queue-communication.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/mpi-send-receive-interaction.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/multicast-group-message-delivery.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/remote-procedure-call-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/rpc-middleware-stub-layers.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/socket-client-server-exchange.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u4-communication/synchronous-message-exchange-flow.webp
+
+## Unit 5 - Naming
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/attribute-based-resource-search.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/global-name-service-directory.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/global-name-service-resolution.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/hierarchical-dns-name-tree.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/iterative-recursive-dns-lookup.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/name-identifier-address-mapping.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u5-naming/shared-resource-unique-identifiers.webp
+
+## Unit 6 - Coordination
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/berkeley-clock-adjustment-cycle.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/bully-election-algorithm-messages.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/distributed-event-matching-path.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/distributed-mutual-exclusion-tokens.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/gossip-information-dissemination.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/lamport-logical-clock-example.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/network-time-protocol-exchange.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u6-coordination/ring-leader-election-sequence.webp
+
+## Unit 7 - Consistency And Replication
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/consistency-models-spectrum.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/cross-device-read-your-writes-sequence.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/primary-backup-replica-management.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/primary-based-consistency-protocol.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/quorum-read-write-voting.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/replication-for-load-sharing.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/sequential-consistency-interleaving.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u7-consistency-and-replication/web-cache-invalidation-path.webp
+
+## Unit 8 - Fault Tolerance
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/checkpoint-recovery-timeline.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/coordinated-checkpoint-consistent-cut.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/reliable-multicast-acknowledgments.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/reliable-request-reply-retransmission.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/replicated-process-group-failover.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/two-phase-commit-abort-path.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u8-fault-tolerance/two-phase-commit-timeline.webp
+
+## Unit 9 - Security
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/access-control-matrix-mapping.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/digital-signature-verification.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/distributed-denial-of-service.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/distributed-security-policy-enforcement.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/dns-spoofing-versus-validation.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/role-based-access-control.webp
+https://cdn.tupapers.com/course/bca/sixth-semester/distributed-system/u9-security/tls-secure-channel-handshake.webp

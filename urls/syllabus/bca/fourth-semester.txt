@@ -1,0 +1,7 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/database-management-system.pdf
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/numerical-methods.pdf
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/operating-system.pdf
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/project-i.pdf
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/scripting-language.pdf
+https://cdn.tupapers.com/syllabus/bca/fourth-semester/software-engineering.pdf

@@ -20,22 +20,29 @@ export interface SourceFile {
   relPath: string;
 }
 
-/** Recursively walk `sourceDir` and return every supported image, sorted. */
-export async function discover(sourceDir: string): Promise<SourceFile[]> {
+/** Recursively walk `sourceDir` and return matching files, sorted. */
+export async function discover(
+  sourceDir: string,
+  { extensions = IMAGE_EXT, excludedDirectory }: {
+    extensions?: ReadonlySet<string>;
+    excludedDirectory?: string;
+  } = {},
+): Promise<SourceFile[]> {
   const out: SourceFile[] = [];
 
   async function walk(dir: string): Promise<void> {
     let entries: Dirent[];
     try {
       entries = await fs.readdir(dir, { withFileTypes: true });
-    } catch {
-      return; // dir doesn't exist yet — treated as empty
+    } catch (error) {
+      if (dir === sourceDir && (error as NodeJS.ErrnoException).code === "ENOENT") return;
+      throw error;
     }
     for (const entry of entries) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        await walk(full);
-      } else if (entry.isFile() && IMAGE_EXT.has(path.extname(entry.name).toLowerCase())) {
+        if (full !== excludedDirectory) await walk(full);
+      } else if (entry.isFile() && extensions.has(path.extname(entry.name).toLowerCase())) {
         out.push({
           absPath: full,
           relPath: path.relative(sourceDir, full).split(path.sep).join("/"),

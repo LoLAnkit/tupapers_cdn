@@ -1,0 +1,70 @@
+## Unit 1 - Introduction To Java And Oop Concept
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/command-line-arguments-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/common-java-errors-debugging-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/compile-and-run-lifecycle.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/java-architecture-layered-execution-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/java-environment-setup-workflow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/procedural-vs-object-oriented-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u1-introduction-to-java-and-oop-concept/scanner-input-flow.webp
+
+## Unit 2 - Basic Of Java Programming
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/array-memory-layouts.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/control-statement-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/garbage-collection-heap-memory.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/java-data-types-tree.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/string-operations-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/stringbuffer-mutation-before-after.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u2-basic-of-java-programming/type-conversion-and-casting-map.webp
+
+## Unit 3 - Class And Objects In Java
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/class-and-object-relationship.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/constructor-invocation-sequence.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/encapsulation-private-data-getter-setter.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/nested-and-inner-classes.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/package-and-import-structure.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/recursive-call-stack-unwinding.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/static-vs-instance-members.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/this-reference-current-object.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u3-class-and-objects-in-java/variable-length-arguments-varargs.webp
+
+## Unit 4 - Inheritance And Polymorphism
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/abstract-class-structure.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/inheritance-types.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/interface-implementation.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/object-class-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/runtime-method-dispatch.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u4-inheritance-and-polymorphism/super-keyword-lookup.webp
+
+## Unit 5 - Exception Handling And Multithreading
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/exception-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/synchronization-and-inter-thread-communication.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/thread-lifecycle.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/thread-vs-runnable-creation.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/throw-and-throws.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/try-catch-finally-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u5-exception-handling-and-multithreading/user-defined-exception.webp
+
+## Unit 6 - File Handling In Java
+https://cdn.tupapers.com/course/bca/second-semester/oop/u6-file-handling-in-java/byte-stream-file-io.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u6-file-handling-in-java/character-stream-file-io.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u6-file-handling-in-java/java-io-overview.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u6-file-handling-in-java/random-access-file-pointer.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u6-file-handling-in-java/serialization-and-deserialization.webp
+
+## Unit 7 - Collections And Generics
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/collection-class-relationships.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/collection-framework-hierarchy.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/generic-class-and-method.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/iterator-traversal.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/list-set-and-map-models.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/wildcard-bounds.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u7-collections-and-generics/wrapper-and-boxing.webp
+
+## Unit 8 - Advanced Oop Concepts In Java
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/factory-pattern.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/lambda-expression-anatomy.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/method-reference.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/observer-pattern.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/optional-value-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/singleton-pattern.webp
+https://cdn.tupapers.com/course/bca/second-semester/oop/u8-advanced-oop-concepts-in-java/stream-api-pipeline.webp

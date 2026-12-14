@@ -1,0 +1,97 @@
+## Unit 1 - Introduction To Operating System
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/application-file-request-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/batch-job-processing-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/extended-machine-abstraction-layers.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/multitasking-and-multiprocessing-timelines.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/operating-system-resource-allocation.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/process-and-memory-coordination.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/real-time-deadline-scheduling.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u1-introduction-to-operating-system/time-sharing-cpu-rotation.webp
+
+## Unit 2 - Operating System Structure
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/client-server-request-response.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/exokernel-resource-control-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/layered-operating-system-structure.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/microkernel-servers-and-messages.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/monolithic-kernel-service-layout.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/shell-command-execution-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u2-operating-system-structure/virtual-machine-isolation-layers.webp
+
+## Unit 3 - Process Management
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/bounded-buffer-producer-consumer.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/cpu-scheduling-gantt-comparison.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/five-state-process-transition.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/lost-wakeup-timing-scenario.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/peterson-mutual-exclusion-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/process-control-block-fields.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/race-condition-interleaving-timeline.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/round-robin-quantum-rotation.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/semaphore-protected-critical-section.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u3-process-management/thread-mapping-model-comparisons.webp
+
+## Unit 4 - Deadlocks
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/bankers-algorithm-safe-sequence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/deadlock-recovery-decision-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/deadlock-resource-request-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/four-deadlock-conditions-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/ordered-resource-acquisition.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/resource-preemption-comparison.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/safe-and-deadlocked-allocation-graphs.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u4-deadlocks/wait-for-graph-cycle-detection.webp
+
+## Unit 5 - Memory Management
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/demand-paging-fault-handling.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/first-best-worst-fit-placement.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/hierarchical-page-table-lookup.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/internal-external-fragmentation-blocks.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/page-replacement-frame-trace.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/paged-segmentation-address-translation.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/paging-address-translation-walkthrough.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/segmentation-base-limit-mapping.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/thrashing-utilization-curve.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u5-memory-management/virtual-physical-memory-relationship.webp
+
+## Unit 6 - Input Output Device Management
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/circular-scan-disk-sweep.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/disk-access-time-components.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/dma-controller-transfer-sequence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/fcfs-disk-head-movement.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/input-output-software-stack.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/look-disk-request-sweep.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/programmed-interrupt-dma-timelines.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u6-input-output-device-management/sstf-nearest-seek-path.webp
+
+## Unit 7 - File System Interface Management
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/absolute-relative-path-resolution.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/access-control-list-lookup.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/access-control-matrix-permissions.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/file-descriptor-metadata-links.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/file-organization-layouts.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/flat-versus-hierarchical-directory.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u7-file-system-interface-management/sequential-direct-file-access.webp
+
+## Unit 8 - Security Management
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/authentication-to-authorization-gate.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/biometric-authentication-steps.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/denial-of-service-flood.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/one-time-password-login.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/password-authentication-verification.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/stack-buffer-overflow-layout.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u8-security-management/worm-virus-propagation-paths.webp
+
+## Unit 9 - Distributed Operating System
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/centralized-distributed-network-comparison.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/clock-offset-correction-exchange.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/distributed-clock-drift-timeline.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/distributed-hardware-software-layers.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/distributed-message-exchange-sequence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/remote-procedure-call-sequence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u9-distributed-operating-system/rpc-parameter-marshalling-path.webp
+
+## Unit 10 - Case Study
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/dos-command-processing-route.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/linux-process-fork-execution.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/linux-user-kernel-architecture.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/unix-directory-tree-layout.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/unix-shell-kernel-layers.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/os/u10-case-study/windows-user-kernel-boundary.webp

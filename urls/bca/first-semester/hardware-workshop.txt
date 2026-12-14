@@ -1,0 +1,87 @@
+## Unit 1 - Introduction To Hardware Electronic Components
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/breadboard-logic-ic-test.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/capacitors-and-inductors-identification.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/diode-and-led-polarity.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/dip-smd-and-to-packages.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/esd-safe-electronics-workbench.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/multimeter-component-fault-checks.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/resistor-color-bands-up-close.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/switch-relay-connector-assortment.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u1-introduction-to-hardware-electronic-components/transistor-packages-and-pinouts.webp
+
+## Unit 2 - Introduction Of Networking Components
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/common-network-devices-lineup.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/damaged-rj45-port-inspection.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/ethernet-cable-tester-results.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/network-cable-types-compared.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/rj45-crimping-steps.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u2-introduction-of-networking-components/rj45-pin-order-comparison.webp
+
+## Unit 3 - Desktop And Laptop Hardware Identification And Handling
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/atx-power-connector-identification.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/atx-voltage-rails-pinout.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/burnt-versus-healthy-connectors.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/desktop-components-on-workbench.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/front-and-rear-pc-ports.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/hdd-sata-ssd-nvme-drives.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/modular-and-standard-psus.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/motherboard-slots-and-components.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/psu-multimeter-voltage-measurement.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u3-desktop-and-laptop-hardware-identification-and-handling/workbench-tools-and-esd-safety.webp
+
+## Unit 4 - Pc And Laptop Assembly
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/cpu-fan-and-heatsink-diagnosis.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/cpu-socket-alignment-and-seating.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/front-panel-header-wiring.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/motherboard-standoffs-and-mounting.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/post-diagnostic-display-codes.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/psu-and-motherboard-power-wiring.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/ram-slot-installation-technique.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/sata-data-and-power-connections.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/uefi-boot-order-configuration.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u4-pc-and-laptop-assembly/windows-usb-installation-screen.webp
+
+## Unit 5 - Basic Network Device And Deployment
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/add-shared-printer-in-windows.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/modem-router-switch-ap-setup.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/network-printer-hardware-connection.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/small-lan-deployment-layout.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/straight-through-crossover-ends.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u5-basic-network-device-and-deployment/windows-folder-sharing-permissions.webp
+
+## Unit 6 - Basic Networking Configuration
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/lan-ip-addressing-example.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/network-fault-isolation-workflow.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/ping-and-ipconfig-output.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/router-lan-configuration-interface.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/star-and-bus-lan-topologies.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/switch-console-configuration-session.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/tracert-and-nslookup-examples.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/windows-static-ipv4-configuration.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u6-basic-networking-configuration/wireless-access-point-settings.webp
+
+## Unit 7 - Problem Solving Techniques
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u7-problem-solving-techniques/identify-test-isolate-fix-verify.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u7-problem-solving-techniques/loose-cable-and-damaged-port.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u7-problem-solving-techniques/ping-and-network-tester-diagnosis.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u7-problem-solving-techniques/post-warning-and-diagnostic-leds.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u7-problem-solving-techniques/ram-elimination-testing-bench.webp
+
+## Unit 8 - Maintenance Upgrade
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/correct-thermal-paste-application.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/cpu-socket-and-cooler-refit.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/desktop-laptop-ram-form-factors.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/gpu-power-and-pcie-installation.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/m2-nvme-and-sata-upgrade.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/pc-cable-routing-and-airflow.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/safe-internal-dust-removal.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/smart-and-temperature-monitoring.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/swollen-laptop-battery-warning.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u8-maintenance-upgrade/uefi-firmware-update-screen.webp
+
+## Unit 9 - Final Practical Assessment
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u9-final-practical-assessment/combined-maintenance-assessment-bench.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u9-final-practical-assessment/guided-pc-assembly-workstation.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u9-final-practical-assessment/hardware-identification-lab-station.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u9-final-practical-assessment/post-card-fault-simulation.webp
+https://cdn.tupapers.com/course/bca/first-semester/hardware-workshop/u9-final-practical-assessment/two-computer-wired-lan-test.webp

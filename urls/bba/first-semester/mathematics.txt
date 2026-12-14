@@ -1,0 +1,57 @@
+## Unit 1 - Straight Lines And Functions
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/budget-constraint-feasible-region.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/cost-revenue-function-shapes.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/demand-and-supply-movements.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/elasticity-along-demand-curve.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/historical-income-trend-forecast.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/least-squares-best-fit.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/linear-slope-and-intercept.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u1-straight-lines-and-functions/two-point-line-construction.webp
+
+## Unit 2 - Simultaneous Equations
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/business-break-even-intersection.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/competitive-market-equilibrium.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/consumer-surplus-market-triangle.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/is-lm-joint-equilibrium.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/national-income-expenditure-flow.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/producer-surplus-market-triangle.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u2-simultaneous-equations/three-equation-common-solution.webp
+
+## Unit 3 - Quadratic Equations
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u3-quadratic-equations/completing-square-area-construction.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u3-quadratic-equations/discriminant-and-real-roots.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u3-quadratic-equations/parabola-translation-and-reflection.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u3-quadratic-equations/quadratic-profit-maximum-point.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u3-quadratic-equations/quadratic-vertex-roots-and-axis.webp
+
+## Unit 4 - Non Linear Functions Their Graphs And Applications
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/bisection-successive-root-intervals.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/cubic-turning-point-curve.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/exponential-growth-and-decay.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/hyperbola-and-asymptote-positions.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/logarithm-exponential-inverse-graphs.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/newton-raphson-tangent-iteration.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u4-non-linear-functions-their-graphs-and-applications/polynomial-degree-end-behavior.webp
+
+## Unit 5 - Financial Mathematics
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/arithmetic-versus-geometric-terms.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/bond-price-interest-rate-inverse.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/compounding-versus-simple-growth.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/equal-annual-annuity-payments.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/equipment-resale-depreciation-curve.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/finite-geometric-series-accumulation.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/irr-and-npv-zero-crossing.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/loan-principal-interest-breakdown.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/present-value-discounting-timeline.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u5-financial-mathematics/sinking-fund-deposit-accumulation.webp
+
+## Unit 6 - Limit And Differentiation Applications Of Derivatives
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/derivative-based-demand-elasticity.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/economic-optimum-marginal-condition.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/implicit-curve-tangent-derivative.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/inflection-and-changing-concavity.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/limit-near-removable-hole.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/marginal-functions-and-slopes.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/outer-inner-chain-rule.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/secant-approaches-tangent-slope.webp
+https://cdn.tupapers.com/course/bba/first-semester/mathematics/u6-limit-and-differentiation-applications-of-derivatives/stationary-points-and-signs.webp

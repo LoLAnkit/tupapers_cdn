@@ -1,0 +1,69 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/accumulator-through-the-alu.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/control-timing-coordination.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/microprocessor-system-overview.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/registers-alu-control-connections.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/shared-bus-system-organization.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u1-introduction/three-system-bus-directions.webp
+
+## Unit 2 - Basic Architecture
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/8085-address-data-control-buses.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/8085-forty-pin-functions.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/8085-internal-architecture.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/8085-read-write-logic.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/ale-address-demultiplexing.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/ale-and-ad-timing.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/harvard-versus-shared-memory.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u2-basic-architecture/memory-and-io-transfers.webp
+
+## Unit 3 - Instruction Cycle
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/four-kilobyte-memory-interfacing.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/instruction-fetch-execute-cycle.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/lda-memory-read-sequence.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/machine-cycles-and-t-states.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/memory-read-machine-cycle.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/mvi-a-immediate-timing.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u3-instruction-cycle/sta-four-machine-cycles.webp
+
+## Unit 4 - Assembly Language Programming
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/8085-addressing-mode-examples.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/8085-condition-flag-register.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/array-sum-carry-accumulation.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/assembly-instruction-field-layout.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/conditional-and-unconditional-jumps.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/factorial-repeated-multiplication.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/largest-array-value-search.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/push-pop-stack-movement.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/repeated-subtraction-division.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u4-assembly-language-programming/string-uppercase-conversion-loop.webp
+
+## Unit 5 - Basic I O Memory R W And Interrupt Operations
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/dma-controller-data-path.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/dma-request-grant-sequence.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/interrupt-masking-mechanism.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/interrupt-service-flow.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/interrupt-type-classification.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/isolated-and-memory-mapped-io.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/memory-read-bus-operation.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u5-basic-i-o-memory-r-w-and-interrupt-operations/memory-write-bus-operation.webp
+
+## Unit 6 - Input Output Interfaces
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/8085-interrupt-request-priority.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/8255a-bsr-control-word.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/8255a-input-output-modes.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/8255a-ppi-internal-blocks.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/8259a-interrupt-controller-blocks.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/cascaded-8259a-master-slave.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u6-input-output-interfaces/cpu-peripheral-port-interface.webp
+
+## Unit 7 - Advanced Microprocessors
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/8086-biu-and-eu-architecture.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/8086-fetch-execute-overlap.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/8086-segmented-physical-address.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/80286-logical-architecture-blocks.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/80386-register-organization.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/80386-two-level-paging.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/global-and-local-descriptor-tables.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/protected-mode-address-translation.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/real-versus-protected-addressing.webp
+https://cdn.tupapers.com/course/csit/second-semester/mp/u7-advanced-microprocessors/segment-descriptor-lookup-path.webp

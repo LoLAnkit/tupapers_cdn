@@ -1,0 +1,44 @@
+## Unit 1 - Solution Of Nonlinear Equations
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/fixed-point-cobweb-convergence.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/half-interval-root-bracketing.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/horner-nested-polynomial-evaluation.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/multiple-root-newton-correction.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/newton-tangent-root-iteration.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/root-method-convergence-rates.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/secant-root-finding-steps.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u1-solution-of-nonlinear-equations/taylor-truncation-and-error.webp
+
+## Unit 2 - Interpolation And Regression
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/interpolation-and-extrapolation-regions.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/interpolation-versus-regression-fit.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/lagrange-basis-polynomial-shapes.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/newton-difference-table-structure.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/piecewise-cubic-spline-continuity.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u2-interpolation-and-regression/polynomial-and-exponential-fits.webp
+
+## Unit 3 - Numerical Differentiation And Integration
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u3-numerical-differentiation-and-integration/composite-quadrature-panel-shapes.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u3-numerical-differentiation-and-integration/finite-difference-slope-estimates.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u3-numerical-differentiation-and-integration/gaussian-nodes-and-weights.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u3-numerical-differentiation-and-integration/romberg-extrapolation-table.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u3-numerical-differentiation-and-integration/velocity-acceleration-and-extrema.webp
+
+## Unit 4 - Solving System Of Linear Equations
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/augmented-matrix-inverse-process.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/elimination-matrix-reduction-paths.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/jacobi-versus-seidel-updates.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/lu-and-cholesky-factors.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/partial-pivoting-row-exchange.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u4-solving-system-of-linear-equations/power-method-direction-convergence.webp
+
+## Unit 5 - Solution Of Ordinary Differential Equations
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u5-solution-of-ordinary-differential-equations/euler-and-heun-steps.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u5-solution-of-ordinary-differential-equations/initial-versus-boundary-conditions.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u5-solution-of-ordinary-differential-equations/picard-successive-approximation-curves.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u5-solution-of-ordinary-differential-equations/runge-kutta-four-slopes.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u5-solution-of-ordinary-differential-equations/shooting-method-trial-trajectories.webp
+
+## Unit 6 - Solution Of Partial Differential Equations
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u6-solution-of-partial-differential-equations/five-point-difference-stencil.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u6-solution-of-partial-differential-equations/metal-plate-interior-temperatures.webp
+https://cdn.tupapers.com/course/csit/third-semester/numerical-methods/u6-solution-of-partial-differential-equations/pde-characteristic-curve-families.webp

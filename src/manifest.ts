@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { MANIFEST_DIR, DIST_DIR, ROOT, MANIFEST_CACHE_CONTROL } from "./config.js";
+import { DIST_DIR, ROOT, MANIFEST_CACHE_CONTROL } from "./config.js";
+
+const LEGACY_MANIFESTS_PATH = path.join(ROOT, "src", "legacy-manifests.json");
 
 // ---------------------------------------------------------------------------
 // Types
@@ -38,9 +40,17 @@ export interface FolderManifest {
 }
 
 export interface ManifestUploadTarget {
-  localPath: string;
   r2Key: string;
   cacheControl: string;
+  manifest: FolderManifest;
+  built: boolean;
+}
+
+interface LegacyManifests {
+  /** Older build records with no local dist/ copy. */
+  folders: Record<string, FolderManifest>;
+  /** Skip these dist/ versions until a new build replaces them. */
+  supersededDist: Record<string, string>;
 }
 
 // ---------------------------------------------------------------------------
@@ -50,9 +60,26 @@ export interface ManifestUploadTarget {
 async function readJson<T>(filePath: string): Promise<T | null> {
   try {
     return JSON.parse(await fs.readFile(filePath, "utf8")) as T;
-  } catch {
-    return null;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
+    if (error instanceof SyntaxError) {
+      throw new Error(`Invalid JSON in ${filePath}`, { cause: error });
+    }
+    throw error;
   }
+}
+
+async function readLegacyManifests(): Promise<LegacyManifests> {
+  const legacy = await readJson<LegacyManifests>(LEGACY_MANIFESTS_PATH);
+  if (!legacy) throw new Error(`Missing legacy manifests: ${LEGACY_MANIFESTS_PATH}`);
+  return legacy;
+}
+
+function isSuperseded(legacy: LegacyManifests, dirPath: string, manifest: FolderManifest): boolean {
+  return (
+    Object.hasOwn(legacy.supersededDist, dirPath) &&
+    legacy.supersededDist[dirPath] === manifest.generatedAt
+  );
 }
 
 /** Windows can briefly lock a generated JSON file; retry those transient writes. */
@@ -74,11 +101,12 @@ async function writeJsonWithRetry(filePath: string, data: string): Promise<void>
 
 /**
  * Write folder-level `assets.json` manifests for all folders containing assets.
- * Outputs to both `manifests/<dirPath>/assets.json` and `dist/<dirPath>/assets.json`.
+ * Outputs to `dist/<dirPath>/assets.json` alongside the images.
  */
 export async function writeFolderManifests(
   allAssets: Record<string, AssetEntry>,
   cdnBase: string,
+  { skipUnchanged = false } = {},
 ): Promise<string[]> {
   // Group assets by directory path
   const folderMap = new Map<string, Record<string, AssetEntry>>();
@@ -119,15 +147,14 @@ export async function writeFolderManifests(
       urls,
     };
 
-    const jsonStr = `${JSON.stringify(folderManifest, null, 2)}\n`;
-
-    // 1. Write to manifests/<dirPath>/assets.json
-    const manifestPath = path.join(MANIFEST_DIR, dirPath, "assets.json");
-    await fs.mkdir(path.dirname(manifestPath), { recursive: true });
-    await writeJsonWithRetry(manifestPath, jsonStr);
-
-    // 2. Write to dist/<dirPath>/assets.json
     const distPath = path.join(DIST_DIR, dirPath, "assets.json");
+    if (skipUnchanged) {
+      const existing = await readJson<FolderManifest>(distPath);
+      if (existing && JSON.stringify(existing) === JSON.stringify({ ...folderManifest, generatedAt: existing.generatedAt })) {
+        continue;
+      }
+    }
+    const jsonStr = `${JSON.stringify(folderManifest, null, 2)}\n`;
     await fs.mkdir(path.dirname(distPath), { recursive: true });
     await writeJsonWithRetry(distPath, jsonStr);
 
@@ -138,70 +165,81 @@ export async function writeFolderManifests(
 }
 
 /**
- * Remove legacy flat dot-separated files (course.*.json, index.json, root manifest.json)
- * if they exist from previous versions.
- */
-export async function cleanupLegacyManifests(): Promise<void> {
-  const legacyFiles = [path.join(ROOT, "manifest.json"), path.join(MANIFEST_DIR, "index.json")];
-
-  try {
-    const files = await fs.readdir(MANIFEST_DIR);
-    for (const file of files) {
-      if (file.endsWith(".json") && file.includes(".")) {
-        legacyFiles.push(path.join(MANIFEST_DIR, file));
-      }
-    }
-  } catch {
-    // directory may not exist
-  }
-
-  for (const file of legacyFiles) {
-    try {
-      await fs.unlink(file);
-    } catch {
-      // Ignore if file doesn't exist
-    }
-  }
-}
-
-/**
- * Collect all `assets.json` manifest files written under `manifests/` or `dist/`
- * for uploading to R2.
+ * Read the built manifests and the legacy records held outside dist/.
  */
 export async function collectFolderUploadTargets(): Promise<ManifestUploadTarget[]> {
-  const targets: ManifestUploadTarget[] = [];
+  const legacy = await readLegacyManifests();
+  const targets = new Map<string, ManifestUploadTarget>();
+  for (const [dirPath, manifest] of Object.entries(legacy.folders)) {
+    const r2Key = path.posix.join(dirPath, "assets.json");
+    targets.set(r2Key, { r2Key, manifest, cacheControl: MANIFEST_CACHE_CONTROL, built: false });
+  }
 
-  async function walk(dir: string, baseDir: string): Promise<void> {
+  async function walk(dir: string): Promise<void> {
     let entries: import("node:fs").Dirent[];
     try {
       entries = await fs.readdir(dir, { withFileTypes: true });
-    } catch {
-      return;
+    } catch (error) {
+      if (dir === DIST_DIR && (error as NodeJS.ErrnoException).code === "ENOENT") return;
+      throw error;
     }
 
     for (const entry of entries) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        await walk(full, baseDir);
+        await walk(full);
       } else if (entry.isFile() && entry.name === "assets.json") {
-        const relPath = path.relative(baseDir, full).split(path.sep).join("/");
-        targets.push({
-          localPath: full,
-          r2Key: relPath,
-          cacheControl: MANIFEST_CACHE_CONTROL,
-        });
+        const dirPath = path.relative(DIST_DIR, dir).split(path.sep).join("/");
+        const manifest = await readJson<FolderManifest>(full);
+        if (!manifest?.assets) throw new Error(`Could not read folder manifest: ${full}`);
+        if (isSuperseded(legacy, dirPath, manifest)) continue;
+
+        const r2Key = path.posix.join(dirPath, entry.name);
+        targets.set(r2Key, { r2Key, manifest, cacheControl: MANIFEST_CACHE_CONTROL, built: true });
       }
     }
   }
 
-  await walk(MANIFEST_DIR, MANIFEST_DIR);
-  return targets;
+  await walk(DIST_DIR);
+  return [...targets.values()];
 }
 
 /** Read one folder manifest from disk. */
 export async function readFolderManifest(dirPath: string): Promise<FolderManifest | null> {
-  const filePath = path.join(MANIFEST_DIR, dirPath, "assets.json");
-  return readJson<FolderManifest>(filePath);
+  const legacy = await readLegacyManifests();
+  const manifest = await readJson<FolderManifest>(path.join(DIST_DIR, dirPath, "assets.json"));
+  if (manifest && !isSuperseded(legacy, dirPath, manifest)) return manifest;
+  return legacy.folders[dirPath] ?? null;
+}
+
+/** Keep retained legacy records in step with the remove command. */
+export async function removeLegacyManifestEntries(
+  dirPath: string,
+  filename?: string,
+): Promise<void> {
+  const legacy = await readLegacyManifests();
+  if (filename) {
+    const manifest = legacy.folders[dirPath];
+    if (!manifest || !Object.hasOwn(manifest.assets, filename)) return;
+    delete manifest.assets[filename];
+    manifest.urls = Object.values(manifest.assets).map((asset) => asset.url);
+    manifest.totalAssets = manifest.urls.length;
+    if (manifest.totalAssets === 0) delete legacy.folders[dirPath];
+  } else {
+    const folders = Object.keys(legacy.folders).filter(
+      (folder) => folder === dirPath || folder.startsWith(`${dirPath}/`),
+    );
+    if (folders.length === 0) return;
+    for (const folder of folders) delete legacy.folders[folder];
+  }
+
+  const tempPath = `${LEGACY_MANIFESTS_PATH}.${process.pid}.tmp`;
+  try {
+    await writeJsonWithRetry(tempPath, `${JSON.stringify(legacy, null, 2)}\n`);
+    await fs.rename(tempPath, LEGACY_MANIFESTS_PATH);
+  } finally {
+    await fs.rm(tempPath, { force: true });
+  }
 }
 
 /** Resolve a logical key by reading its folder `assets.json`. */

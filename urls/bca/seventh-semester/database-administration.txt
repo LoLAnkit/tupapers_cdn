@@ -1,0 +1,60 @@
+## Unit 1 - Introduction To An Oracle Database
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/b-tree-index-lookup.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/keys-and-table-constraints.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/oracle-database-architecture.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/sga-and-pga-layout.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/sql-execution-and-processes.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/sql-join-row-matching.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/table-partitioning-methods.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u1-introduction-to-an-oracle-database/views-and-materialized-views.webp
+
+## Unit 2 - Managing Database Instances
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u2-managing-database-instances/adr-directory-and-diagnostics.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u2-managing-database-instances/dynamic-performance-view-sources.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u2-managing-database-instances/incident-investigation-using-adr.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u2-managing-database-instances/initialization-parameter-file-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u2-managing-database-instances/oracle-instance-startup-states.webp
+
+## Unit 3 - Tablespace And Storage Management
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u3-tablespace-and-storage-management/database-file-coordination.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u3-tablespace-and-storage-management/logical-and-physical-storage.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u3-tablespace-and-storage-management/multiplexed-control-file-copies.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u3-tablespace-and-storage-management/multiplexed-online-redo-groups.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u3-tablespace-and-storage-management/redo-log-archiving-cycle.webp
+
+## Unit 4 - Managing Users Roles And Privileges
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u4-managing-users-roles-and-privileges/oracle-user-authentication-paths.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u4-managing-users-roles-and-privileges/profile-resource-and-password-limits.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u4-managing-users-roles-and-privileges/tablespace-quota-allocation.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u4-managing-users-roles-and-privileges/user-account-status-lifecycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u4-managing-users-roles-and-privileges/users-roles-and-privileges.webp
+
+## Unit 5 - Multitenant Database Architecture
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u5-multitenant-database-architecture/common-and-local-access.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u5-multitenant-database-architecture/container-and-pluggable-databases.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u5-multitenant-database-architecture/container-database-creation-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u5-multitenant-database-architecture/pluggable-database-creation.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u5-multitenant-database-architecture/pluggable-database-open-states.webp
+
+## Unit 6 - Configure The Oracle Network Environment
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u6-configure-the-oracle-network-environment/listener-administration-command-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u6-configure-the-oracle-network-environment/listener-service-registration.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u6-configure-the-oracle-network-environment/oracle-net-connection-flow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u6-configure-the-oracle-network-environment/oracle-net-connectivity-diagnosis.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u6-configure-the-oracle-network-environment/oracle-net-naming-paths.webp
+
+## Unit 7 - Backup And Recovery
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/backup-and-recovery-strategy.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/backup-restore-recovery-sequence.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/crash-and-media-recovery.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/data-pump-logical-transfer.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/database-flashback-recovery-point.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/rman-backup-configuration.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u7-backup-and-recovery/rman-media-recovery-workflow.webp
+
+## Unit 8 - Automate Tasks With The Scheduler
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u8-automate-tasks-with-the-scheduler/event-based-job-execution.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u8-automate-tasks-with-the-scheduler/job-classes-and-resources.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u8-automate-tasks-with-the-scheduler/scheduler-components-and-workflow.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u8-automate-tasks-with-the-scheduler/scheduler-job-execution-lifecycle.webp
+https://cdn.tupapers.com/course/bca/seventh-semester/database-administration/u8-automate-tasks-with-the-scheduler/time-and-event-triggers.webp

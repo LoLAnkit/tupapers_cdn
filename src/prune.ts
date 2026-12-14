@@ -1,7 +1,6 @@
-import fs from "node:fs/promises";
 import { DeleteObjectsCommand, ListObjectsV2Command } from "@aws-sdk/client-s3";
 import { getR2 } from "./config.js";
-import { collectFolderUploadTargets, type FolderManifest } from "./manifest.js";
+import { collectFolderUploadTargets } from "./manifest.js";
 
 /** List every object key in the bucket (optionally under a prefix). */
 export async function listAllObjects(prefix?: string): Promise<string[]> {
@@ -32,30 +31,27 @@ export interface PruneResult {
  * Dry-run by default; pass `yes: true` to actually delete.
  */
 export async function prune(opts: { yes: boolean; prefix?: string }): Promise<PruneResult> {
-  const { client, bucket } = getR2();
   const folderTargets = await collectFolderUploadTargets();
+  if (!folderTargets.some((target) => target.built && !target.r2Key.startsWith("syllabus/"))) {
+    throw new Error("No build manifests in dist/. Generate the build outputs before pruning.");
+  }
 
   const referenced = new Set<string>();
 
-  for (const target of folderTargets) {
-    referenced.add(target.r2Key);
-    try {
-      const content = await fs.readFile(target.localPath, "utf8");
-      const manifest = JSON.parse(content) as FolderManifest;
-      for (const entry of Object.values(manifest.assets)) {
-        if (entry.key) {
-          referenced.add(entry.key);
-        }
+  for (const { r2Key, manifest } of folderTargets) {
+    referenced.add(r2Key);
+    for (const entry of Object.values(manifest.assets)) {
+      if (entry.key) {
+        referenced.add(entry.key);
       }
-    } catch {
-      // Ignore unparseable
     }
   }
 
   const live = await listAllObjects(opts.prefix);
-  const orphans = live.filter((key) => !referenced.has(key));
+  const orphans = live.filter((key) => !key.startsWith("syllabus/") && !referenced.has(key));
 
   if (opts.yes && orphans.length > 0) {
+    const { client, bucket } = getR2();
     for (let i = 0; i < orphans.length; i += 1000) {
       const chunk = orphans.slice(i, i + 1000).map((Key) => ({ Key }));
       await client.send(

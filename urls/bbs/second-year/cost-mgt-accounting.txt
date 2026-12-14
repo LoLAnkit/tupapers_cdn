@@ -1,0 +1,71 @@
+## Unit 1 - Conceptual Foundation
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/cost-accounting-information-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/cost-behaviour-graphs.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/cost-centre-profit-centre-cost-unit.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/cost-classification-tree.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/direct-vs-indirect-cost-path.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/financial-cost-management-accounting-relationship.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/least-squares-cost-estimation.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u1-conceptual-foundation/two-point-cost-segregation.webp
+
+## Unit 2 - Accounting For Materials
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/abc-inventory-classification.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/eoq-cost-trade-off.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/inventory-stock-level-sawtooth.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/inventory-turnover-cycle.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/jit-material-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/perpetual-inventory-system.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u2-accounting-for-materials/re-order-level-timeline.webp
+
+## Unit 3 - Accounting For Labour Cost
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/gantt-task-bonus-scheme.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/halsey-vs-rowan-premium-logic.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/labour-remuneration-overview.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/labour-turnover-cost-map.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/labour-turnover-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/rowan-premium-plan.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u3-accounting-for-labour-cost/taylor-differential-piece-rate.webp
+
+## Unit 4 - Accounting For Overhead Cost
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/abc-cost-driver-network.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/allocation-vs-apportionment.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/machine-hour-rate-build-up.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/overhead-distribution-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/primary-and-secondary-distribution.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u4-accounting-for-overhead-cost/traditional-vs-abc-costing.webp
+
+## Unit 5 - Costing In Different Situations
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/batch-costing-and-ebq.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/contract-costing-progress.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/inter-process-profit.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/job-order-cost-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/joint-and-by-product-split-off.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/normal-and-abnormal-process-loss.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/process-costing-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u5-costing-in-different-situations/service-costing-cost-unit-map.webp
+
+## Unit 6 - Accounting For Profit Planning
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/absorption-costing-cost-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/absorption-vs-variable-profit-reconciliation.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/break-even-chart.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/cvp-relationship-map.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/profit-volume-graph.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u6-accounting-for-profit-planning/variable-costing-cost-flow.webp
+
+## Unit 7 - Cost Accounting For Planning And Control
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/budgetary-control-cycle.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/fixed-vs-flexible-budget.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/labour-variance-tree.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/master-budget-network.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/material-variance-tree.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/overhead-variance-tree.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/production-and-material-purchase-budget-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u7-cost-accounting-for-planning-and-control/standard-costing-control-loop.webp
+
+## Unit 8 - Cost Reduction
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/cost-control-feedback-loop.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/cost-reduction-process.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/cost-reduction-responsibility-map.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/cost-reduction-vs-cost-control-paths.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/value-analysis-function-cost-map.webp
+https://cdn.tupapers.com/course/bbs/second-year/cost-mgt-accounting/u8-cost-reduction/value-engineering-lifecycle.webp

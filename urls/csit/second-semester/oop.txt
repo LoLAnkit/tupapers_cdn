@@ -1,0 +1,71 @@
+## Unit 1 - Introduction To Object Oriented Programming
+https://cdn.tupapers.com/course/csit/second-semester/oop/u1-introduction-to-object-oriented-programming/encapsulation-inside-an-object.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u1-introduction-to-object-oriented-programming/inheritance-and-reuse-relationships.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u1-introduction-to-object-oriented-programming/objects-communicating-through-messages.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u1-introduction-to-object-oriented-programming/structured-program-execution-flow.webp
+
+## Unit 2 - Basics Of Cpp Programming
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/array-addresses-and-pointers.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/console-input-output-streams.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/default-parameter-call-expansion.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/heap-allocation-and-release.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/namespace-name-resolution-paths.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/nested-variable-scope-boundaries.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/pointer-argument-function-flow.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/preprocessing-to-compilation-pipeline.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u2-basics-of-cpp-programming/reference-parameter-aliasing-model.webp
+
+## Unit 3 - Classes Objects
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/class-blueprint-and-instances.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/default-constructor-initialization-path.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/dynamic-object-array-allocation.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/object-construction-destruction-lifecycle.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/parameterized-constructor-value-mapping.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/passing-objects-by-value.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/returning-object-value-flow.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/shallow-versus-deep-copies.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u3-classes-objects/static-members-across-objects.webp
+
+## Unit 4 - Operator Overloading
+https://cdn.tupapers.com/course/csit/second-semester/oop/u4-operator-overloading/basic-to-class-conversion.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u4-operator-overloading/binary-addition-between-objects.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u4-operator-overloading/class-to-basic-conversion.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u4-operator-overloading/class-to-class-conversion.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u4-operator-overloading/unary-operator-object-change.webp
+
+## Unit 5 - Inheritance
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/aggregation-has-a-relationship.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/base-subobject-within-derived.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/derived-object-construction-order.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/five-inheritance-family-patterns.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/multiple-inheritance-diamond-paths.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u5-inheritance/public-protected-private-access-zones.webp
+
+## Unit 6 - Virtual Function And Polymorphism
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/abstract-to-concrete-class-tree.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/copy-initialization-versus-assignment.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/early-versus-late-dispatch.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/friend-function-access-boundary.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/one-interface-many-behaviors.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/polymorphic-destruction-call-chain.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/shared-virtual-base-subobject.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/this-pointer-object-address.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u6-virtual-function-and-polymorphism/virtual-method-runtime-dispatch.webp
+
+## Unit 7 - Function Templates And Exception Handling
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/class-template-object-instances.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/exception-stack-unwinding-sequence.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/function-template-type-instantiation.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/multiple-template-type-parameters.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/template-derived-class-relationships.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u7-function-templates-and-exception-handling/try-throw-catch-control-flow.webp
+
+## Unit 8 - File Handling
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/c-plus-plus-stream-hierarchy.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/field-width-precision-alignment.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/file-open-close-lifecycle.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/file-record-transfer-paths.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/file-stream-error-checks.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/input-output-file-streams.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/seek-and-tell-positions.webp
+https://cdn.tupapers.com/course/csit/second-semester/oop/u8-file-handling/sequential-versus-random-reads.webp

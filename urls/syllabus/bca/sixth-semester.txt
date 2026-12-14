@@ -1,0 +1,7 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/advanced-java-programming.pdf
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/applied-economics.pdf
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/distributed-system.pdf
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/mobile-programming.pdf
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/network-programming.pdf
+https://cdn.tupapers.com/syllabus/bca/sixth-semester/project-ii.pdf

@@ -1,0 +1,67 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/client-server-and-peer-networks.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/data-encapsulation-and-decapsulation.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/end-to-end-data-communication.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/lan-man-wan-coverage.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/osi-and-tcp-ip-mapping.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/protocol-rules-in-communication.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/seven-osi-reference-layers.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u1-introduction/tcp-ip-protocol-stack.webp
+
+## Unit 2 - The Physical Layer
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/analog-and-digital-signals.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/attenuation-distortion-and-noise.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/circuit-message-packet-switching.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/direct-and-frequency-hopping-spreading.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/frequency-time-wavelength-multiplexing.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/guided-transmission-media-structure.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/telephone-mobile-cable-access.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u2-the-physical-layer/unguided-and-satellite-transmission.webp
+
+## Unit 3 - The Data Link Layer
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/bit-and-byte-stuffing.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/crc-generation-and-error-detection.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/csma-cd-and-ca-operation.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/fddi-dual-ring-topology.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/fdma-tdma-cdma-channelization.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/hamming-code-error-correction.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/ppp-frame-field-layout.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u3-the-data-link-layer/pure-and-slotted-aloha.webp
+
+## Unit 4 - The Network Layer
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/distance-vector-routing-updates.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/ipv4-and-ipv6-headers.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/ipv4-datagram-fragmentation-example.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/ipv4-datagram-header-fields.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/ipv4-subnetting-address-blocks.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/ipv6-address-structure-and-compression.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/link-state-shortest-path.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u4-the-network-layer/network-address-translation-mapping.webp
+
+## Unit 5 - The Transport Layer
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/go-back-n-arq-retransmission.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/selective-repeat-arq-retransmission.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/stop-and-wait-arq-operation.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/tcp-congestion-window-evolution.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/tcp-segment-header-format.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/transport-connection-establishment-and-release.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/transport-multiplexing-and-demultiplexing.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u5-the-transport-layer/udp-datagram-header-format.webp
+
+## Unit 6 - The Application Layer
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/dhcp-dora-message-exchange.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/dns-domain-name-resolution.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/email-delivery-and-retrieval.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/ftp-control-and-data-connections.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/packet-capture-and-inspection.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/snmp-network-monitoring-architecture.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u6-the-application-layer/web-http-and-https-flow.webp
+
+## Unit 7 - Network Security
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/digital-signature-creation-and-verification.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/firewall-traffic-filtering-boundaries.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/ipsec-vpn-secure-tunnel.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/model-for-network-security.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/rsa-key-generation-and-encryption.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/symmetric-and-public-key-cryptography.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/computer-networking/u7-network-security/wireless-network-security-association.webp

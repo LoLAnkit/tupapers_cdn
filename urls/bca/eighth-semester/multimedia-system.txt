@@ -1,0 +1,72 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/audio-video-synchronisation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/global-multimedia-system-structure.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/interactive-multimedia-user-navigation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/media-classification-and-relationships.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/multimedia-application-in-education.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/multimedia-building-blocks-integration.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/multimedia-hardware-software-components.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u1-introduction/network-jitter-and-buffering.webp
+
+## Unit 2 - Sound Audio System
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/digital-speech-transmission-path.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/midi-and-digital-audio.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/midi-note-event-sequence.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/sampling-quantisation-and-encoding.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/sound-wave-characteristics.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/speech-waveform-to-spectrogram.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/stereo-audio-size-calculation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u2-sound-audio-system/text-to-speech-generation.webp
+
+## Unit 3 - Images And Graphics
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u3-images-and-graphics/bitmap-versus-vector-scaling.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u3-images-and-graphics/colour-dithering-and-error-diffusion.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u3-images-and-graphics/image-layers-and-transparency.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u3-images-and-graphics/image-synthesis-analysis-transmission.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u3-images-and-graphics/rgb-pixel-channel-representation.webp
+
+## Unit 4 - Video And Animation
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/animation-motion-control-methods.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/animation-rendering-and-display.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/animation-transmission-and-playback.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/interlaced-and-progressive-scanning.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/keyframes-and-inbetween-frames.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/timeline-and-tween-animation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u4-video-and-animation/video-frame-rate-and-motion.webp
+
+## Unit 5 - Data Compression
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/arithmetic-coding-interval-refinement.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/dct-and-quantisation-coefficients.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/huffman-coding-tree-construction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/jpeg-compression-and-reconstruction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/lossless-versus-lossy-transmission.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/mpeg-intra-inter-frame-coding.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/progressive-jpeg-scan-refinement.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u5-data-compression/run-length-encoding-example.webp
+
+## Unit 6 - Abstractions For Programming
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/high-level-playback-abstraction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/multimedia-library-call-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/multimedia-programming-abstraction-levels.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/multimedia-system-software-services.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/multimedia-toolkit-event-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u6-abstractions-for-programming/object-oriented-media-hierarchy.webp
+
+## Unit 7 - Multimedia Design
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/evaluation-and-testing-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-asset-development-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-implementation-and-deployment.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-project-development-lifecycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-requirements-analysis-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-storyboard-and-navigation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u7-multimedia-design/multimedia-user-interface-components.webp
+
+## Unit 8 - Multimedia Application
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/digital-video-editing-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/e-learning-three-c-model.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/integrated-media-communication-path.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/interactive-media-entertainment-loop.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/media-preparation-and-composition.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/telemedicine-communication-and-collaboration.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/video-conferencing-media-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/multimedia-system/u8-multimedia-application/video-on-demand-streaming.webp

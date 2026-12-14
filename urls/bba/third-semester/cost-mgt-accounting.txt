@@ -1,0 +1,68 @@
+## Unit 1 - Conceptual Foundation
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u1-conceptual-foundation/accounting-information-decision-flow.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u1-conceptual-foundation/three-accounting-branches-relationship.webp
+
+## Unit 2 - Cost Concept And Cost Classification
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u2-cost-concept-and-cost-classification/cost-classification-decision-branches.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u2-cost-concept-and-cost-classification/fixed-variable-mixed-cost-curves.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u2-cost-concept-and-cost-classification/high-low-cost-segregation.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u2-cost-concept-and-cost-classification/least-squares-cost-estimation.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u2-cost-concept-and-cost-classification/product-versus-period-cost-paths.webp
+
+## Unit 3 - Accounting For Materials
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/abc-inventory-control-curve.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/economic-order-quantity-cost-curves.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/just-in-time-material-flow.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/perpetual-inventory-recording-cycle.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/quantity-discount-order-choice.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u3-accounting-for-materials/stock-levels-and-reorder-point.webp
+
+## Unit 4 - Accounting For Labour Cost
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u4-accounting-for-labour-cost/gantt-task-bonus-pay.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u4-accounting-for-labour-cost/halsey-rowan-bonus-comparison.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u4-accounting-for-labour-cost/labour-time-cost-control.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u4-accounting-for-labour-cost/taylor-differential-piece-rate.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u4-accounting-for-labour-cost/time-rate-piece-rate-earnings.webp
+
+## Unit 5 - Accounting For Overhead Cost
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u5-accounting-for-overhead-cost/machine-hour-rate-components.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u5-accounting-for-overhead-cost/overhead-apportionment-and-absorption.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u5-accounting-for-overhead-cost/overhead-cost-behavior-paths.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u5-accounting-for-overhead-cost/rent-depreciation-department-split.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u5-accounting-for-overhead-cost/three-overhead-absorption-bases.webp
+
+## Unit 6 - Costing In Service Sectors
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u6-costing-in-service-sectors/hospital-patient-day-costing.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u6-costing-in-service-sectors/hotel-equivalent-room-nights.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u6-costing-in-service-sectors/passenger-kilometer-cost-unit.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u6-costing-in-service-sectors/restaurant-cost-per-cover.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u6-costing-in-service-sectors/service-cost-unit-calculation.webp
+
+## Unit 7 - Accounting For Profit Planning
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/break-even-cost-revenue-lines.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/inventory-change-profit-reconciliation.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/margin-of-safety-distance.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/over-under-absorption-adjustment.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/profit-volume-break-even-chart.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/sales-contribution-profit-bridge.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/sales-target-price-scenarios.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u7-accounting-for-profit-planning/variable-absorption-fixed-cost-treatment.webp
+
+## Unit 8 - Cost Accounting For Planning And Control
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/budget-inventory-carryover-timing.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/fixed-versus-flexible-budget-costs.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/flexible-allowance-actual-activity.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/functional-budget-preparation-sequence.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/labour-idle-time-separation.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/labour-variance-breakdown.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/material-mix-yield-reconciliation.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/material-variance-breakdown.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/overhead-variance-driver-tree.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u8-cost-accounting-for-planning-and-control/standard-cost-actual-cost-gap.webp
+
+## Unit 9 - Short Term Decision Making
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u9-short-term-decision-making/drop-continue-segment-decision.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u9-short-term-decision-making/make-or-buy-cost-choice.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u9-short-term-decision-making/opportunity-cost-alternative-choices.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u9-short-term-decision-making/relevant-cost-decision-filter.webp
+https://cdn.tupapers.com/course/bba/third-semester/cost-mgt-accounting/u9-short-term-decision-making/special-order-capacity-test.webp

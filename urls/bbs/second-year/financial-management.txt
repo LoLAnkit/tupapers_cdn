@@ -1,0 +1,84 @@
+## Unit 1 - Introduction To Financial Management
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/finance-within-an-organization.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/financial-management-cycle.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/financial-management-decision-triangle.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/funds-flow-through-the-firm.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/profit-vs-wealth-maximization.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/scope-of-financial-management.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/shareholder-and-society-balance.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u1-introduction-to-financial-management/wealth-maximization-value-chain.webp
+
+## Unit 2 - Financial Statement Analysis
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/common-size-and-index-analysis.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/du-pont-analysis-tree.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/financial-statements-linkage.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/liquidity-position-visual.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/ratio-analysis-family-map.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u2-financial-statement-analysis/ratio-analysis-process.webp
+
+## Unit 3 - Time Value Of Money
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/annuity-vs-perpetuity.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/cash-flow-time-line.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/compounding-and-discounting-ladder.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/loan-amortization-pattern.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/ordinary-annuity-vs-annuity-due.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u3-time-value-of-money/uneven-cash-flow-valuation.webp
+
+## Unit 4 - Fundamentals Of Risk And Return
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/beta-and-market-sensitivity.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/capm-security-market-line.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/covariance-and-correlation.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/portfolio-diversification.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/probability-distribution-of-returns.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u4-fundamentals-of-risk-and-return/risk-return-trade-off.webp
+
+## Unit 5 - Financial Assets Valuation
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/bond-cash-flow-anatomy.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/bond-price-vs-required-return.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/dividend-discount-growth-phases.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/preferred-stock-as-a-perpetuity.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/yield-components-of-a-bond.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u5-financial-assets-valuation/zero-coupon-bond-valuation.webp
+
+## Unit 6 - Cost Of Capital
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/after-tax-cost-of-debt.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/cost-of-capital-as-a-hurdle-rate.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/cost-of-capital-components.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/preferred-stock-cost.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/retained-vs-new-common-equity.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u6-cost-of-capital/wacc-weighting.webp
+
+## Unit 7 - Capital Structure And Leverage
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/capital-structure-mix.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/financial-leverage.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/operating-break-even-graph.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/operating-cash-financial-break-even.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/operating-leverage.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u7-capital-structure-and-leverage/total-leverage-chain.webp
+
+## Unit 8 - Basics Of Capital Budgeting
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/capital-budgeting-decision-process.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/discounted-payback.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/irr-and-npv-profile.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/mirr-cash-flow-logic.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/npv-valuation-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/payback-period-time-line.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u8-basics-of-capital-budgeting/profitability-index-decision.webp
+
+## Unit 9 - Working Capital Management
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/cash-budget-flow.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/cash-conversion-cycle.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/credit-policy-elements.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/eoq-total-cost-curve.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/permanent-vs-seasonal-working-capital.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/reorder-point-and-safety-stock.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u9-working-capital-management/working-capital-cycle.webp
+
+## Unit 10 - Distributions To Shareholders
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/dividend-decision-framework.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/dividend-payment-procedure.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/residual-dividend-policy.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/stable-vs-residual-dividends.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/stock-dividend-before-and-after.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/stock-repurchase-mechanics.webp
+https://cdn.tupapers.com/course/bbs/second-year/financial-management/u10-distributions-to-shareholders/stock-split-and-reverse-split.webp

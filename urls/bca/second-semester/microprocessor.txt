@@ -1,0 +1,72 @@
+## Unit 1 - Introduction To Microprocessor
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/alu-data-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/control-and-timing-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/microprocessor-application-map.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/microprocessor-based-system-bus-organization.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/microprocessor-system-overview.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/register-set-overview.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u1-introduction-to-microprocessor/system-bus-organization.webp
+
+## Unit 2 - 8085 Microprocessor
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-address-data-bus-multiplexing.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-addressing-modes.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-array-search-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-branching-and-loop-control.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-functional-block-diagram.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-machine-cycle-and-t-state-timing.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-pin-configuration.webp
+
+## Unit 3 - 8086 Microprocessor
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u3-8086-microprocessor/8085-vs-8086-architectural-view.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u3-8086-microprocessor/8086-architecture.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u3-8086-microprocessor/8086-biu-and-eu-cooperation.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u3-8086-microprocessor/8086-instruction-queue.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u3-8086-microprocessor/8086-memory-segmentation.webp
+
+## Unit 4 - Basic Computer Architecture And Design
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/arithmetic-micro-operations.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/common-bus-system.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/instruction-cycle-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/logical-micro-operations.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/shift-micro-operations.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u4-basic-computer-architecture-and-design/stored-program-computer-organization.webp
+
+## Unit 5 - Microprogrammed Control Unit
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/address-sequencing.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/control-memory-organization.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/fetch-microprogram-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/hardwired-vs-microprogrammed-control-paths.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/microinstruction-format.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u5-microprogrammed-control-unit/microprogrammed-sequencer.webp
+
+## Unit 6 - Central Processing Unit
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u6-central-processing-unit/cisc-datapath-concept.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u6-central-processing-unit/general-register-organization.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u6-central-processing-unit/instruction-format-fields.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u6-central-processing-unit/register-stack-organization.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u6-central-processing-unit/risc-datapath-concept.webp
+
+## Unit 7 - Computer Arithmetic
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u7-computer-arithmetic/booth-algorithm-flowchart.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u7-computer-arithmetic/booth-example-plus-five-times-minus-three.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u7-computer-arithmetic/booth-multiplication-registers.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u7-computer-arithmetic/signed-magnitude-addition-subtraction-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u7-computer-arithmetic/twos-complement-addition-subtraction.webp
+
+## Unit 8 - Input And Output Organization And Memory Organization
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/dma-block-transfer-sequence.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/dma-controller-operation.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/io-interface-organization.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/isolated-vs-memory-mapped-io.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/magnetic-disk-structure.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/memory-address-mapping-and-decoding.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u8-input-and-output-organization-and-memory-organization/memory-hierarchy-pyramid.webp
+
+## Unit 9 - Pipelining
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/arithmetic-pipeline.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/basic-pipeline-stage-flow.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/branch-hazard-handling.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/data-hazard-example.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/flynns-classification.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/four-segment-instruction-pipeline.webp
+https://cdn.tupapers.com/course/bca/second-semester/microprocessor/u9-pipelining/pipeline-speedup-timing-chart.webp

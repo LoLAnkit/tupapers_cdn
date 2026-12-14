@@ -1,156 +1,65 @@
 # tupapers-assets
 
+Build and publish course images and syllabus PDFs at `https://cdn.tupapers.com`. See the [CDN guide](./docs/cdn.md) for setup, cache policy, maintenance, and troubleshooting. The original design is in [r2.md](./r2.md).
 
-> **Quick Delete Subject Command:**
-> ```bash
-> npm run remove course/<program>/<semester>/<subject>
-> ```
-> Deletes the subject from **Cloudflare R2**, **source/**, **dist/**, **manifests/**, and **build cache** automatically in one step.
+## Quick start
 
-Asset pipeline for the **TUpapers** notes CDN. Build uses local Sharp processing to minify raster images to WebP and apply a small bottom-right watermark, then uploads them to Cloudflare **R2** and writes folder-structured `assets.json` manifests.
+1. Use Node.js 20+ and run `npm install`. For publishing, copy [`.env.example`](./.env.example) to `.env` and fill in the credentials for the `tupapers` R2 bucket with `cdn.tupapers.com` connected. Keep `.env` local. [R2 setup and environment variables](./docs/cdn.md#setup)
+2. Add images under `source/course/<program>/<semester-or-year>/<subject>/<asset-folder>/`, using existing folder names and descriptive kebab-case filenames. Use `notes/<category>` where the subject already follows that layout. For example, `source/course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-addressing-modes.png`.
+   Add ready-to-publish PDFs under `source/syllabus/<program>/<semester-or-year>/`. Subfolders are supported.
+3. Run `npm run sync` to build and upload in one step, or run `npm run build` then `npm run upload` to inspect the local outputs first. Build works offline. Upload requires R2 access and skips existing asset keys.
 
-Full design rationale lives in [`r2.md`](./r2.md) and [`docs/cdn.md`](./docs/cdn.md).
+## Commands
 
-- **Serve from:** `https://cdn.tupapers.com`
-- **Keys mirror the site:** `course/<program>/<semester>/<subject>/notes/<category>/<file>.<ext>`
-- **Folder Manifests:** `manifests/course/<program>/<semester>/<subject>/notes/<category>/assets.json`
-- **Cache:** normal filenames use a 5-minute revalidating cache; preserved hashed files remain immutable
-
-
----
-
-## Requirements
-
-- Node.js **20+**
-- A Cloudflare R2 bucket named `tupapers` with `cdn.tupapers.com` connected (see `r2.md` §8)
-
-## Setup
+| Command | Use |
+| --- | --- |
+| `npm run build` | Build images, copy new or changed PDFs, and refresh folder manifests and URL lists. |
+| `npm run urls` | Refresh course and syllabus URL lists from existing manifests. |
+| `npm run upload` | Upload manifest-referenced files whose keys are absent from R2. |
+| `npm run sync` | Build, then upload. `--dry-run` still runs the local build. |
+| `npm run scaffold:bca` | Create the standard eight-semester BCA folder tree. |
+| `npm run migrate:hashed-source` | Preview copying manifest-referenced hashed outputs back into `source/`. Add `-- --apply` to copy and verify the bytes, and `--remove-originals` with `--apply` to also remove superseded raw inputs. |
+| `npm run prune` | Preview unreferenced R2 objects outside `syllabus/`. Requires local image build manifests. Add `-- --yes` to delete after reviewing the preview. |
+| `npm run remove -- <path>` | Delete a course or syllabus target and refresh its generated links. See [Remove assets](#remove-assets). |
+| `npm run typecheck` / `npm run lint` | Run `tsc --noEmit` or lint `src/` with ESLint. |
 
 ```bash
-npm install
-cp .env.example .env   # then fill in your R2 credentials
+npm run build -- --quality 78 --max-width 1600  # Change WebP quality and cap width
+npm run build -- --no-watermark                 # Build without a watermark
+npm run build -- --force                        # Bypass the build cache
+npm run upload -- --dry-run -v                  # Preview upload decisions with R2 access
+npm run sync -- --publish-manifest              # Build and upload folder assets.json files too
 ```
 
-`.env` values:
+## Remove assets
 
-| Var                                         | Where to get it                                                                           |
-| ------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `R2_ACCOUNT_ID`                             | R2 overview page (32-char hex)                                                            |
-| `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` | R2 → Manage API Tokens → Object Read & Write, scoped to `tupapers`                        |
-| `R2_BUCKET`                                 | `tupapers`                                                                                |
-| `R2_ENDPOINT`                               | `https://<ACCOUNT_ID>.r2.cloudflarestorage.com` (auto-derived if left as the placeholder) |
-| `CDN_BASE`                                  | `https://cdn.tupapers.com`                                                                |
-
-## Source filenames and migration
-
-The build never creates a new content hash. Raster images are locally minified to WebP with Sharp (default quality: 82) and receive the existing `watermark.webp` at the bottom-right. SVG files remain unchanged.
-
-Build keeps a local `.sharp-build-cache.json`. Unchanged images are skipped entirely, so Sharp runs only for new or changed source images (or when quality, maximum width, or watermark settings change).
-
-The one-time migration command copies every manifest-referenced hashed file from `dist/` into the matching location under `source/` and verifies the bytes. It is safe to preview or rerun:
+These commands delete from R2 and update local source, build outputs, manifests, and the build cache as applicable. They remove the target's generated URLs and delete its list when it has no links left.
 
 ```bash
-npm run migrate:hashed-source
-npm run migrate:hashed-source -- --apply
+npm run remove -- 'course/<program>/<semester>/<subject>'
+npm run remove -- 'source/course/<program>/<semester>/<subject>/<chapter>/<asset>.png'
+npm run remove -- 'syllabus/csit/first-semester/digital-logic.pdf'
+npm run remove -- 'syllabus/csit/first-semester'
 ```
 
-Old raw files may remain beside their canonical hashed replacements; build automatically ignores those superseded copies. After reviewing the migration, they can be removed with `--apply --remove-originals`.
+## Build outputs and links
 
+- Sharp converts raster images to WebP at quality 82 with `watermark.webp` at bottom-right and copies SVGs unchanged. `.sharp-build-cache.json` reuses unchanged outputs. The build creates no new content hashes and prefers a migrated hashed source over a superseded raw input with the same logical name.
+- R2 keys use the relative asset path. Gitignored `dist/` holds the built files and one `assets.json` per asset folder, with keys, full CDN URLs, content types, dimensions when available, and byte sizes. Normal keys use a five-minute revalidating cache, content-hashed keys are immutable for one year, and published manifests revalidate after one minute.
+- Copy CDN URLs from `urls/<program>/<semester-or-year>/<subject>.txt`. Each unit has a heading and one URL per line, with a blank line between groups. Retained records in [`src/legacy-manifests.json`](./src/legacy-manifests.json) also supply URLs for older assets without local build copies. [Operating System URL list](./urls/csit/fourth-semester/operating-system.txt)
+- Syllabus PDFs are copied byte-for-byte into `dist/syllabus/`. Find their links in `urls/syllabus/<program>/<semester-or-year>.txt`, or `urls/syllabus/<program>.txt` for PDFs filed directly under a program. Publish a revised PDF under a new versioned filename and update `Syllabus_pdf_url` after verifying the new CDN URL. Keep the earlier file for rollback.
 
-## Workflow
-
-1. Drop raw images into `source/`, mirroring the bucket taxonomy:
-
-   ```
-   source/course/bca/fifth-semester/computer-networking/notes/chapter-1/dda-vsbresenham-line.png
-   ```
-
-   To auto-scaffold all BCA folders:
-
-   ```bash
-   npm run scaffold:bca
-   ```
-
-2. Run the CDN pipeline:
-
-   ```bash
-   npm run sync            # build + upload
-   # or step by step:
-   npm run build           # exact copy → dist/, update folder assets.json manifests
-   npm run upload          # upload only dist/ assets that are new to R2
-   ```
-
-3. Folder-level manifests are created automatically:
-   ```
-   manifests/course/bca/fifth-semester/computer-networking/notes/chapter-1/assets.json
-   ```
-   Inside, it lists all asset CDN URLs, width, height, bytes, and keys for that chapter.
-
-### Commands
-
-| Command                         | What it does                                                                                        |
-| ------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `npm run build`                 | Sharp-minify raster source files to WebP, apply the watermark, and update folder manifests.         |
-| `npm run upload`                | Upload `dist/` objects that do not already exist in R2; existing keys are skipped.                  |
-| `npm run sync`                  | `build` then `upload`.                                                                              |
-| `npm run migrate:hashed-source` | Preview the one-time `dist` hashed-file migration into `source`; add `--apply` to copy.             |
-| `npm run scaffold:bca`          | Create all BCA semester/subject folders under `source/course/bca/`.                                 |
-| `npm run prune`                 | List bucket objects no longer referenced by any folder manifest (dry-run).                          |
-| `npm run typecheck`             | `tsc --noEmit`.                                                                                     |
-| `npm run lint`                  | ESLint over `src/`.                                                                                 |
-
-### Useful flags
-
-```bash
-npm run build -- --quality 78                         # smaller raster WebP output
-npm run build -- --max-width 1600                     # clamp oversized raster images
-npm run build -- --no-watermark                       # build without watermark
-npm run build -- --force                              # reprocess every image deliberately
-npm run migrate:hashed-source                        # verify migration status (preview)
-npm run migrate:hashed-source -- --apply             # copy any missing canonical hashed files
-npm run sync  -- --publish-manifest                  # also upload folder assets.json manifests to bucket
-npm run upload -- --dry-run -v                       # preview uploads
-npm run prune -- --yes                               # actually delete orphans (default is dry-run)
-```
+See the [syllabus implementation and publishing workflow](./docs/cdn.md#publish-and-update-syllabus-pdfs) for copy caching, manifests, upload, removal, and prune behavior.
 
 ## Eleventy integration
 
-Copy the two files under [`eleventy/`](./eleventy) into your site:
-
-- `eleventy/_data/cdn.js` → your site's `_src/_data/cdn.js`
-- `eleventy/cdnImg.eleventy.cjs` → register it in `.eleventy.js`
-
-Then in templates:
+Copy the data loader and register the shortcode from [`eleventy/`](./eleventy). Set `CDN_MANIFEST_DIR` to this project's `dist/` or to the directory containing copied folder manifests. [Installation and registration](./docs/cdn.md#eleventy-integration)
 
 ```njk
-{% cdnImg "course/bca/fifth-semester/computer-networking/notes/chapter-1/dda-vsbresenham-line.webp",
-          "DDA vs Bresenham Line", "rounded shadow" %}
+{% cdnImg "course/bca/second-semester/microprocessor/u2-8085-microprocessor/8085-addressing-modes.webp",
+          "8085 addressing modes", "rounded shadow" %}
 ```
 
 ## Project layout
 
-```
-src/
-  index.ts      CLI (commander): build | upload | sync | prune
-  config.ts     env loading + R2 client + constants
-  discover.ts   walk source/ → image list
-  optimize.ts   Sharp WebP minification + watermarking
-  keys.ts       source path → output key; recognize existing hashed filenames
-  upload.ts     R2 object upload with correct cache headers
-  manifest.ts   read / write folder-structured assets.json manifests
-  prune.ts      list & delete orphaned objects
-source/         canonical inputs: existing hash names + new normal names
-dist/           build outputs (gitignored); old hashed files are not cleaned by build
-manifests/      folder-structured assets.json manifests (commit these)
-eleventy/       drop-in consumer files for the Eleventy site
-```
-
-## I used to manually generate images, minify it and name it was a quite painful process.
-## I used to manually generate images, minify it and name it was a quite painful process.
-## I used to manually generate images, minify it and name it was a quite painful process.
-## I used to manually generate images, minify it and name it was a quite painful process.
-## I used to manually generate images, minify it and name it was a quite painful process.
-
-## I used to manually generate images, minify it and name it was a quite painful process.
-
-
+[`src/`](./src) contains the CLI, configuration, discovery, image processing, key generation, upload, manifests, URL lists, and prune code. [`scripts/`](./scripts) contains scaffolding, migration, and removal. `source/` holds canonical inputs, `dist/` holds build outputs and manifests, and `urls/` holds the link lists. Back up the gitignored syllabus PDFs outside the repository.

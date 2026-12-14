@@ -1,0 +1,51 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/ai-assisted-knowledge-engineering.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/data-to-knowledge-transformation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/healthcare-decision-support-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/knowledge-based-system-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/knowledge-engineering-development-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/knowledge-management-lifecycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u1-introduction/rule-based-explanation-trace.webp
+
+## Unit 2 - Knowledge Acquisition
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/constituency-parsing-sentence-tree.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/four-levels-of-language-analysis.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/information-retrieval-system-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/knowledge-gathering-and-validation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/named-entity-information-extraction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/nlp-knowledge-extraction-pipeline.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u2-knowledge-acquisition/part-of-speech-tagging.webp
+
+## Unit 3 - Machine Learning
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/classification-versus-clustering.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/decision-tree-classification-path.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/four-stage-cbr-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/linear-classifier-decision-boundary.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/nearest-neighbor-classification-example.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/neural-network-classification-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/random-forest-majority-voting.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u3-machine-learning/svm-maximum-margin-geometry.webp
+
+## Unit 4 - Knowledge Representation And Reasoning
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/bayesian-network-under-uncertainty.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/default-reasoning-and-exceptions.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/kapil-peanuts-resolution-proof.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/knowledge-representation-language-forms.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/predicate-logic-to-cnf.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u4-knowledge-representation-and-reasoning/proposition-and-predicate-representation.webp
+
+## Unit 5 - Ontology Engineering
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u5-ontology-engineering/ontology-and-language-relationship.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u5-ontology-engineering/ontology-classes-and-relationships.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u5-ontology-engineering/ontology-classification-by-scope.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u5-ontology-engineering/ontology-constraint-validation-example.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u5-ontology-engineering/ontology-development-methodology.webp
+
+## Unit 6 - Knowledge Sharing
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/description-logic-subsumption-example.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/distributed-knowledge-integration-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/linked-data-across-datasets.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/owl-property-restriction-reasoning.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/rdf-triple-and-graph.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/semantic-web-technology-layers.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/knowledge-engineering/u6-knowledge-sharing/social-web-semantic-graph.webp

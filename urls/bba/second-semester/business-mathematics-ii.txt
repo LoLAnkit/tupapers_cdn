@@ -1,0 +1,41 @@
+## Unit 1 - Integration And Applications
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/accumulation-and-antiderivative-link.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/area-bounded-by-curve-and-ordinates.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/consumer-and-producer-surplus.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/definite-integral-as-signed-area.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/integration-by-parts-relationship.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/marginal-to-total-economic-functions.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u1-integration-and-applications/substitution-method-flow.webp
+
+## Unit 2 - Linear Inequalities And Linear Programming
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u2-linear-inequalities-and-linear-programming/feasible-region-and-corner-points.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u2-linear-inequalities-and-linear-programming/linear-inequality-half-planes.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u2-linear-inequalities-and-linear-programming/objective-function-movement.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u2-linear-inequalities-and-linear-programming/primal-dual-relationship.webp
+
+## Unit 3 - Linear Algebra And Applications
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u3-linear-algebra-and-applications/elementary-row-operation-path.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u3-linear-algebra-and-applications/hawkins-simon-viability-check.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u3-linear-algebra-and-applications/minor-and-cofactor-selection.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u3-linear-algebra-and-applications/three-equation-geometric-interpretation.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u3-linear-algebra-and-applications/two-industry-input-output-flow.webp
+
+## Unit 4 - Functions Of Several Variables
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/contour-map-and-local-slopes.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/lagrange-tangency-condition.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/maximum-minimum-and-saddle-shapes.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/partial-derivatives-as-surface-slices.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/production-surface-and-marginal-products.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u4-functions-of-several-variables/utility-and-production-contours.webp
+
+## Unit 5 - First Order Differential Equations And Applications
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u5-first-order-differential-equations-and-applications/dynamic-market-price-adjustment.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u5-first-order-differential-equations-and-applications/exact-differential-equation-potential-map.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u5-first-order-differential-equations-and-applications/limited-and-unlimited-growth-paths.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u5-first-order-differential-equations-and-applications/slope-field-and-solution-curve.webp
+
+## Unit 6 - Dynamic Economic Analysis And Difference Equations
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u6-dynamic-economic-analysis-and-difference-equations/cobweb-model-adjustment.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u6-dynamic-economic-analysis-and-difference-equations/difference-equation-time-path.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u6-dynamic-economic-analysis-and-difference-equations/duopoly-price-reaction-cycle.webp
+https://cdn.tupapers.com/course/bba/second-semester/business-mathematics-ii/u6-dynamic-economic-analysis-and-difference-equations/lagged-keynesian-income-cycle.webp

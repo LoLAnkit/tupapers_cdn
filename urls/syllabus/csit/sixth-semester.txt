@@ -1,0 +1,9 @@
+## Syllabuses
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/applied-logic.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/automation-and-robotics.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/compiler-design-and-construction.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/e-commerce.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/e-governance.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/net-centric-computing.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/software-engineering.pdf
+https://cdn.tupapers.com/syllabus/csit/sixth-semester/technical-writing.pdf

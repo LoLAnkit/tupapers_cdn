@@ -1,0 +1,58 @@
+## Unit 1 - Basic Discrete Structures
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/arithmetic-and-geometric-sequences.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/cartesian-product-pair-grid.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/composition-and-inverse-mappings.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/floor-and-ceiling-step-graphs.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/fuzzy-membership-function-curves.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/fuzzy-set-operation-curves.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/inclusion-exclusion-overlap-counting.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/injective-surjective-bijective-mappings.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/power-set-inclusion-lattice.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u1-basic-discrete-structures/set-operations-venn-regions.webp
+
+## Unit 2 - Integers And Matrices
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/boolean-matrix-meet-join.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/boolean-matrix-product-mechanics.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/chinese-remainder-alignment.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/congruence-classes-on-number-lines.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/euclidean-algorithm-remainder-chain.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u2-integers-and-matrices/extended-euclidean-back-substitution.webp
+
+## Unit 3 - Logic And Proof Methods
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/contradiction-proof-reasoning-path.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/direct-proof-logical-chain.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/implication-and-contrapositive-regions.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/modus-ponens-and-tollens.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/nested-quantifier-dependency-scope.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u3-logic-and-proof-methods/truth-teller-logic-constraints.webp
+
+## Unit 4 - Induction And Recursion
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/induction-base-and-step.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/least-counterexample-well-ordering.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/recursive-algorithm-call-stack.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/recursive-correctness-induction-flow.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/strong-induction-premise-ladder.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u4-induction-and-recursion/structural-induction-expression-tree.webp
+
+## Unit 5 - Counting And Discrete Probability
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/characteristic-equation-solution-process.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/divide-conquer-recurrence-expansion.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/expected-value-distribution-balance.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/hash-collisions-and-probability.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/pascal-triangle-binomial-coefficients.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/permutation-combination-order-difference.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/pigeonhole-principle-last-digits.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/repeated-versus-distinct-roots.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u5-counting-and-discrete-probability/sum-product-rule-choices.webp
+
+## Unit 6 - Relations And Graphs
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/chromatic-number-vertex-coloring.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/dijkstra-shortest-path-relaxation.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/equivalence-classes-partition-set.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/euler-and-hamiltonian-walks.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/graph-isomorphism-vertex-matching.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/graph-lists-and-matrices.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/kruskal-minimum-spanning-tree.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/maximum-flow-minimum-cut.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/partial-order-hasse-structure.webp
+https://cdn.tupapers.com/course/csit/second-semester/discrete-structures/u6-relations-and-graphs/preorder-inorder-postorder-traversals.webp

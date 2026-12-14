@@ -1,0 +1,73 @@
+## Unit 1 - Overview Of Computer Security
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/active-and-passive-attacks.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/cia-triad-in-practice.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/computer-security-strategy-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/defense-in-depth-layers.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/security-requirements-to-controls.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/system-attack-surface-map.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u1-overview-of-computer-security/threat-asset-risk-relationship.webp
+
+## Unit 2 - Cryptographic Algorithms
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/aes-key-expansion-schedule.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/aes-round-transformation-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/des-round-function.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/feistel-cipher-round-structure.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/miller-rabin-primality-test.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/playfair-digraph-transformation-rules.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/rail-fence-zigzag-cipher.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u2-cryptographic-algorithms/rsa-key-generation-and-use.webp
+
+## Unit 3 - Message Authentication And Hash Functions
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/digital-signature-verification-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/dss-signature-approach-paths.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/hash-resistance-properties.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/hmac-inner-outer-hashes.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/md5-digest-processing.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/message-authentication-with-mac.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/sha-1-compression-round.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u3-message-authentication-and-hash-functions/sha-1-message-digest-generation.webp
+
+## Unit 4 - User Authentication
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/biometric-enrollment-and-matching.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/identification-authentication-authorization-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/kerberos-ticket-exchange.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/password-verification-and-aging.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/remote-challenge-response-authentication.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/token-based-authentication-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u4-user-authentication/two-factor-login-decision.webp
+
+## Unit 5 - Access Control
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/access-control-enforcement-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/access-matrix-and-lists.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/attribute-based-access-decision.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/discretionary-permission-delegation.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/identity-credential-access-lifecycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/role-based-access-mapping.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/subject-object-rights-relationship.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u5-access-control/trust-framework-core-components.webp
+
+## Unit 6 - Malicious Software And Intrusion
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/four-computer-virus-phases.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/honeypot-deployment-and-monitoring.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/host-and-network-ids.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/signature-and-anomaly-detection.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/trojan-horse-deceptive-execution.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/worm-propagation-across-hosts.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u6-malicious-software-and-intrusion/worm-propagation-growth-curve.webp
+
+## Unit 7 - Network Security
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/firewall-placement-and-types.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/ipsec-security-architecture.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/ipsec-transport-and-tunnel-modes.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/layered-network-security-controls.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/pgp-email-security-flow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/s-mime-signed-encrypted-email.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/ssl-tls-handshake-exchange.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u7-network-security/ssl-tls-protocol-stack.webp
+
+## Unit 8 - Security Auditing
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u8-security-auditing/audit-trail-analysis-workflow.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u8-security-auditing/secure-logging-function-pipeline.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u8-security-auditing/security-audit-assessment-cycle.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u8-security-auditing/security-audit-trail-reconstruction.webp
+https://cdn.tupapers.com/course/bca/eighth-semester/information-security/u8-security-auditing/security-auditing-system-architecture.webp

@@ -1,0 +1,67 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/factory-and-financial-claims.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/investment-process-in-action.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/investor-and-speculator-decisions.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/new-issue-and-resale.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/participants-in-a-trade.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/savings-through-a-bank.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u1-introduction/share-bond-and-deposit.webp
+
+## Unit 2 - Securities Markets
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/borrow-sell-and-repurchase.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/long-share-purchase.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/margin-call-threshold.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/margin-purchase-account.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/market-and-limit-orders.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/price-weighted-index-change.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/three-index-weighting-methods.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u2-securities-markets/trade-matching-and-execution.webp
+
+## Unit 3 - Risk And Return
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/compounding-a-half-year-return.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/holding-period-cash-flows.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/inflation-and-purchasing-power.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/return-dispersion-and-risk.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/returns-under-economic-scenarios.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u3-risk-and-return/risky-and-safe-allocation.webp
+
+## Unit 4 - Efficient Diversification And Capm
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/correlation-and-diversification-effects.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/diversification-reduces-portfolio-risk.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/efficient-frontier-and-dominance.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/optimal-capital-market-line.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/project-return-acceptance-test.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/security-market-line-pricing.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u4-efficient-diversification-and-capm/two-asset-portfolio-opportunity.webp
+
+## Unit 5 - Fixed Income Securities
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u5-fixed-income-securities/bond-certificate-and-payments.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u5-fixed-income-securities/bond-price-and-yield.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u5-fixed-income-securities/duration-as-cashflow-balance.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u5-fixed-income-securities/finite-coupon-bond-cashflows.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u5-fixed-income-securities/perpetual-bond-cash-flows.webp
+
+## Unit 6 - Common Stock Valuation
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/constant-growth-dividend-stream.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/earnings-retention-and-growth.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/flat-dividend-perpetuity.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/multistage-dividend-growth-path.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/price-earnings-multiple-comparison.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u6-common-stock-valuation/share-value-versus-price.webp
+
+## Unit 7 - Macroeconomic And Industry Analysis
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/business-cycle-in-nepal.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/cyclical-and-defensive-industries.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/economic-indicators-in-daily-life.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/economy-and-company-earnings.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/fiscal-policy-in-practice.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/industry-lifecycle-across-time.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u7-macroeconomic-and-industry-analysis/monetary-policy-transmission.webp
+
+## Unit 8 - Behaviroul Finance And Technical Analysis
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/breakout-with-trading-volume.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/crowd-sentiment-at-extremes.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/investor-bias-during-trading.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/price-momentum-and-averages.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/trend-and-reversal-patterns.webp
+https://cdn.tupapers.com/course/bbm/sixth-semester/security-analysis-and-portfolio-management/u8-behaviroul-finance-and-technical-analysis/two-ways-to-analyze-shares.webp

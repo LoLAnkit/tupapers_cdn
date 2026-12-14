@@ -1,0 +1,38 @@
+## Unit 1 - Introducing C And The Net Framework
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/clr-execution-pipeline.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/common-language-interoperability.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/framework-platform-support.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/garbage-collection-lifecycle.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/net-framework-architecture.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/object-oriented-class-relationships.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/shared-net-standard-contract.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u1-introducing-c-and-the-net-framework/type-safety-checks.webp
+
+## Unit 2 - The C Language Basics
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/boxing-and-unboxing.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/console-and-gui-execution.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/jagged-array-structure.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/operator-evaluation-order.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/statement-control-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/value-and-reference-parameters.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u2-the-c-language-basics/value-and-reference-semantics.webp
+
+## Unit 3 - Creating Types In C
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/abstract-class-implementation.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/generic-class-type-substitution.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/indexer-get-set-access.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/interface-multiple-inheritance.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/multilevel-inheritance-chain.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/overloaded-operator-dispatch.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/static-and-instance-construction.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u3-creating-types-in-c/virtual-method-dynamic-binding.webp
+
+## Unit 4 - Advanced C
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/ado-net-data-access-architecture.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/asp-net-form-request-cycle.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/asp-net-validation-pipeline.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/database-command-execution.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/delegate-invocation-chain.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/event-publisher-subscriber-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/exception-handling-control-flow.webp
+https://cdn.tupapers.com/course/bca/fifth-semester/dot-net-technology/u4-advanced-c/linq-query-processing.webp

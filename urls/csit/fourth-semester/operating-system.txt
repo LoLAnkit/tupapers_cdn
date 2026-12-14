@@ -1,0 +1,42 @@
+## Unit 1 - Operating System Overview
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/operating-system-definition-system-boundary-map.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/operating-system-structure-models.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/operating-system-types-taxonomy.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/shell-command-execution-path.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/system-call-control-flow.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u1-operating-system-overview/two-views-of-operating-system.webp
+
+## Unit 2 - Process Management
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u2-process-management/cpu-scheduling-timeline-and-ready-queue.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u2-process-management/critical-section-synchronization-flow.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u2-process-management/process-and-thread-memory-layout.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u2-process-management/process-state-transition-model.webp
+
+## Unit 3 - Process Deadlocks
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u3-process-deadlocks/bankers-safety-check.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u3-process-deadlocks/deadlock-handling-decision-map.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u3-process-deadlocks/four-deadlock-conditions-relationship.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u3-process-deadlocks/resource-allocation-graph.webp
+
+## Unit 4 - Memory Management
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u4-memory-management/memory-hole-allocation.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u4-memory-management/page-replacement-frame-timeline.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u4-memory-management/paging-address-translation-with-tlb.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u4-memory-management/segmentation-address-translation.webp
+
+## Unit 5 - File Management
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u5-file-management/directory-hierarchy-and-path-resolution.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u5-file-management/file-allocation-methods.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u5-file-management/file-system-layout-on-disk.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u5-file-management/free-space-management.webp
+
+## Unit 6 - Device Management
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u6-device-management/disk-geometry-and-formatting.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u6-device-management/disk-scheduling-head-movement-graph.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u6-device-management/io-data-path-with-interrupts-and-dma.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u6-device-management/raid-data-and-parity-layout.webp
+
+## Unit 7 - Linux Case Study
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u7-linux-case-study/linux-kernel-subsystems-map.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u7-linux-case-study/linux-processes-process-groups-and-ipc.webp
+https://cdn.tupapers.com/course/csit/fourth-semester/operating-system/u7-linux-case-study/linux-vfs-and-file-system-path.webp

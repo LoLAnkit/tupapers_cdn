@@ -1,0 +1,77 @@
+## Unit 1 - Data Representation
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/binary-gray-conversion.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/complement-arithmetic-flow.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/excess-three-complement-pairs.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/fixed-point-bit-layout.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/floating-point-fields.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/overflow-detection-logic.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/parity-generator-checker.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u1-data-representation/signed-number-encodings.webp
+
+## Unit 2 - Register Transfer And Microoperations
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u2-register-transfer-and-microoperations/arithmetic-circuit-functions.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u2-register-transfer-and-microoperations/controlled-register-transfer.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u2-register-transfer-and-microoperations/four-bit-adder-subtractor.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u2-register-transfer-and-microoperations/logic-microoperation-hardware.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u2-register-transfer-and-microoperations/shift-microoperation-paths.webp
+
+## Unit 3 - Basic Computer Organization And Design
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/basic-computer-register-set.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/basic-instruction-formats.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/common-bus-system.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/control-timing-sequence.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/instruction-cycle-flow.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/interrupt-cycle-flow.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u3-basic-computer-organization-and-design/stored-program-organization.webp
+
+## Unit 4 - Microprogrammed Control
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/conditional-branch-selection.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/control-memory-organization.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/control-unit-implementations.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/control-word-fields.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/microprogram-sequencer.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u4-microprogrammed-control/opcode-to-microprogram-map.webp
+
+## Unit 5 - Central Processing Unit
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/address-count-formats.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/addressing-mode-paths.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/cpu-major-components.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/overlapped-register-windows.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/risc-cisc-datapaths.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u5-central-processing-unit/subroutine-call-return.webp
+
+## Unit 6 - Pipelining
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/floating-point-pipeline.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/flynn-classification-matrix.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/four-segment-pipeline.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/matrix-multiplication-vectors.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/multiple-functional-units.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/pipeline-hazard-stalls.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/pipeline-speedup-curve.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u6-pipelining/vector-processing-flow.webp
+
+## Unit 7 - Computer Arithmetic
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u7-computer-arithmetic/booth-algorithm-flow.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u7-computer-arithmetic/booth-multiplier-hardware.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u7-computer-arithmetic/signed-division-sequence.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u7-computer-arithmetic/signed-magnitude-add-subtract.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u7-computer-arithmetic/twos-complement-add-subtract.webp
+
+## Unit 8 - Input Output Organization
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/dma-controller-transfer.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/dma-versus-iop.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/handshaking-transfer-sequence.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/input-output-interface-path.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/io-and-memory-buses.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/io-transfer-modes.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/isolated-memory-mapped-io.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u8-input-output-organization/priority-interrupt-methods.webp
+
+## Unit 9 - Memory Organization
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/associative-match-logic.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/cache-mapping-techniques.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/cache-write-policies.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/locality-of-reference.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/memory-address-map.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/memory-cpu-connection.webp
+https://cdn.tupapers.com/course/csit/third-semester/computer-architecture/u9-memory-organization/memory-hierarchy-levels.webp

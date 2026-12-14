@@ -1,0 +1,74 @@
+## Unit 1 - Introduction
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/good-software-quality-attributes.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/software-characteristics-and-constraints.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/software-engineering-challenge-balance.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/software-engineering-cost-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/systems-and-software-engineering-scope.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u1-introduction/types-of-software-families.webp
+
+## Unit 2 - Software Development Process Model
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/agile-development-iteration-loop.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/component-based-software-assembly.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/evolutionary-development-feedback-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/extreme-programming-feedback-practices.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/incremental-delivery-release-growth.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/rup-phases-and-iterations.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/software-prototype-feedback-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/spiral-risk-driven-development.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u2-software-development-process-model/waterfall-development-phase-flow.webp
+
+## Unit 3 - Software Requirement Analysis And Specification
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/feasibility-study-decision-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/functional-versus-nonfunctional-requirements.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/requirements-interview-feedback-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/requirements-levels-and-relationships.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/requirements-validation-review-loop.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/stakeholder-viewpoint-requirements-map.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/use-case-actor-interactions.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u3-software-requirement-analysis-and-specification/user-scenario-step-sequence.webp
+
+## Unit 4 - Software Design
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/client-server-request-path.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/cohesion-and-coupling-contrast.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/design-abstraction-refinement-ladder.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/human-computer-interaction-task-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/information-hiding-module-interface.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/interface-evaluation-improvement-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/layered-architecture-dependency-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/modular-decomposition-into-subsystems.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/repository-model-shared-data.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u4-software-design/structured-procedural-design-controls.webp
+
+## Unit 5 - Coding
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/choosing-languages-and-tools.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/clean-code-modular-responsibilities.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/language-selection-tradeoff-map.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/programming-development-toolchain-workflow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/readable-versus-tangled-logic.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u5-coding/review-test-refactor-cycle.webp
+
+## Unit 6 - Software Testing And Quality Assurance
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/alpha-beta-test-environments.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/black-box-white-box-paths.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/regression-test-impact-tracing.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/software-inspection-review-sequence.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/testing-levels-and-boundaries.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u6-software-testing-and-quality-assurance/verification-validation-v-model.webp
+
+## Unit 7 - Software Maintenance
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/configuration-item-dependency-network.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/fault-repair-verification-flow.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/maintenance-change-type-families.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/maintenance-prediction-signal-trends.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/software-adaptation-environment-change.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/software-evolution-across-releases.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/software-reengineering-transformation-steps.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u7-software-maintenance/version-branch-merge-history.webp
+
+## Unit 8 - Managing Software Projects
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/project-cost-estimation-components.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/project-management-control-cycle.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/project-risk-priority-matrix.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/project-schedule-dependency-timeline.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/software-project-work-breakdown.webp
+https://cdn.tupapers.com/course/bca/fourth-semester/software-engineering/u8-managing-software-projects/team-roles-and-task-ownership.webp
