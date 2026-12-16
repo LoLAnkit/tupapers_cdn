@@ -61,5 +61,7 @@ Copy the data loader and register the shortcode from [`eleventy/`](./eleventy). 
 ```
 
 ## Project layout
+## Project layout
+## Project layout
 
 [`src/`](./src) contains the CLI, configuration, discovery, image processing, key generation, upload, manifests, URL lists, and prune code. [`scripts/`](./scripts) contains scaffolding, migration, and removal. `source/` holds canonical inputs, `dist/` holds build outputs and manifests, and `urls/` holds the link lists. Back up the gitignored syllabus PDFs outside the repository.
